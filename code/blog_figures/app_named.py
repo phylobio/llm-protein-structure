@@ -8,11 +8,10 @@ against the same baseline searching only stretches followed by the named amino a
     uv run python blog/build/app_named.py
 """
 
-import json
-from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from dotchart import write
 
 RNG = np.random.default_rng(0)
 MODELS = [("claude-fable-5-2", "Fable 5.2", "fable"), ("claude-opus-5-5", "Opus 5.5", "opus55"), ("claude-opus-5", "Opus 5", "opus5"),
@@ -49,70 +48,17 @@ for m, label, var in MODELS:
     rows.append({"label": label, "color": var, "plain": ci(j, "psi"), "named": ci(j, "psi_named")})
 base = new.reset_index().drop_duplicates(["pdb", "k"])
 assert len(base) == 243
-data = {"n": int(base.pdb.nunique()), "base": [ci(base, "knn_psi_err"), ci(base, "knn_named_psi_err")],
-        "rows": sorted(rows, key=lambda r: r["plain"][0])}
-for r in data["rows"]:
+rows.sort(key=lambda r: r["plain"][0])
+for r in rows:
     print(f'{r["label"]:20s} {r["plain"]} -> {r["named"]}')
-print("baseline", data["base"])
-
-html = """<figure class="fig" id="app_named">
-<style>
-#app_named .an-head { font-size:13.5px; font-weight:600; color:var(--ink); margin:0 0 6px; }
-#app_named svg { display:block; width:100%; font-family:var(--sans); overflow:visible; }
-</style>
-<div class="an-head">Told the next amino acid, no model clearly improves</div>
-<div class="an-chart"><svg></svg></div>
-<figcaption></figcaption>
-<script>
-(() => {
-const D = DATA;
-const root = document.getElementById("app_named"), box = root.querySelector(".an-chart"), svg = box.querySelector("svg");
-const css = n => getComputedStyle(root).getPropertyValue("--" + n).trim();
-const NS = "http://www.w3.org/2000/svg";
-const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; };
-const XMAX = 30, TICKS = [0, 10, 20, 30];  // beyond 30 degrees, an arrow and the values
-const halo = () => ({ stroke: css("bg"), "stroke-width": 4, "paint-order": "stroke", "stroke-linejoin": "round" });
-function draw() {
-  svg.innerHTML = "";
-  const W = box.clientWidth, narrow = W < 560, L = narrow ? 134 : 150, R = narrow ? 74 : 84, rh = 26, top = 40;
-  const H = top + D.rows.length * rh + 30;
-  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("height", H);
-  const X = v => L + Math.min(v, XMAX) / XMAX * (W - L - R);
-  TICKS.forEach(t => {
-    el("line", { x1: X(t), x2: X(t), y1: top - 6, y2: H - 26, stroke: css("line") }, svg);
-    el("text", { x: X(t), y: H - 10, "text-anchor": "middle", "font-size": 11, fill: css("muted") }, svg).textContent = t + "°";
-  });
-  const [b0, b1] = D.base.map(v => v[0]);
-  el("line", { x1: X(b1), x2: X(b1), y1: top - 10, y2: H - 26, stroke: css("baseline"), "stroke-width": 1.6, "stroke-dasharray": "4 3" }, svg);
-  el("text", { x: X(b1) + 4, y: top - 14, "font-size": 11, fill: css("muted") }, svg).textContent = `baseline ${b0}° → ${b1}°`;
-  // key: open, not told; filled, told
-  el("circle", { cx: 6, cy: 6, r: 4.5, fill: css("bg"), stroke: css("muted"), "stroke-width": 1.5 }, svg);
-  el("text", { x: 15, y: 10, "font-size": 11.5, fill: css("muted") }, svg).textContent = "not told";
-  el("circle", { cx: 80, cy: 6, r: 4.5, fill: css("muted") }, svg);
-  el("text", { x: 89, y: 10, "font-size": 11.5, fill: css("muted") }, svg).textContent = "told the next amino acid";
-  D.rows.forEach((r, i) => {
-    const y = top + i * rh + rh / 2, col = css(r.color), [p, n] = [r.plain[0], r.named[0]];
-    el("text", { x: L - 12, y: y + 4, "text-anchor": "end", "font-size": narrow ? 11.5 : 12.5, fill: css("ink") }, svg).textContent = r.label;
-    el("line", { x1: X(r.named[1]), x2: X(r.named[2]), y1: y, y2: y, stroke: col, "stroke-width": 2, opacity: .35 }, svg);
-    if (p > XMAX && n > XMAX) {
-      const e = X(XMAX);
-      el("path", { d: `M${e - 8},${y - 5} L${e},${y} L${e - 8},${y + 5} Z`, fill: col }, svg);
-    } else {
-      el("line", { x1: X(p), x2: X(n), y1: y, y2: y, stroke: col, "stroke-width": 1.4 }, svg);
-      el("circle", { cx: X(p), cy: y, r: 4.5, fill: css("bg"), stroke: col, "stroke-width": 1.5 }, svg);
-      el("circle", { cx: X(n), cy: y, r: 4.5, fill: col }, svg);
-    }
-    el("text", { x: W - R + (narrow ? 6 : 10), y: y + 4, "font-size": narrow ? 10.5 : 11.5, fill: css("muted") }, svg).textContent = `${p.toFixed(1)} → ${n.toFixed(1)}`;
-  });
-  root.querySelector("figcaption").innerHTML =
-    `Next-residue ψ error, PDB, every structure rotated, on the ${D.n} obscure and new proteins; median over the same cuts with ` +
-    `the prompt naming no amino acid (open) and naming the next one, such as “which is GLU” (filled); bar: 95% interval over proteins ` +
-    `for the named prompt. Values in degrees on the right. Dashed: the fragment baseline, searching only stretches followed by the ` +
-    `same amino acid. Arrow: beyond 30°.`;
-}
-draw(); new ResizeObserver(() => draw()).observe(box);
-})();
-</script>
-</figure>
-""".replace("DATA", json.dumps(data, separators=(",", ":")), 1)
-Path("blog/figs/app_named.html").write_text(html)
+b0, b1 = ci(base, "knn_psi_err"), ci(base, "knn_named_psi_err")
+print("baseline", b0, "->", b1)
+write("app_named",
+      "<span><b>Told the next amino acid, no model clearly improves</b></span><span>Error in the next residue's ψ angle, lower is better</span>",
+      f"The same {len(base)} cuts of the {base.pdb.nunique()} obscure and new proteins, PDB, every structure rotated, with the prompt "
+      "naming no amino acid and naming the next one (“…then write residue <i>k</i>+1, which is GLU”). Median with a 95% interval over "
+      "proteins. Dashed: the fragment baseline, which in the right panel searches only stretches followed by the named amino acid. "
+      "Faded: not clearly better than the baseline. Arrows: beyond 30°, value given.",
+      {"cols": [{"title": "Not told", "base": b0}, {"title": "Told the next amino acid", "base": b1}],
+       "rows": [{"label": r["label"], "color": r["color"], "vals": [r["plain"], r["named"]], "bold": i < 2} for i, r in enumerate(rows)],
+       "left": 150, "rowh": 26, "xmax": 30, "ticks": [0, 5, 10, 15, 20, 25, 30]})

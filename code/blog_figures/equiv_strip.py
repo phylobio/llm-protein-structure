@@ -54,7 +54,7 @@ function draw() {
   [...pills.children].forEach((b, i) => b.classList.toggle("on", i === cur));
   const M = D.models[cur], col = css(M.color);
   svg.innerHTML = "";
-  const W = box.clientWidth, narrow = W < 560, L = narrow ? 10 : 172, R = narrow ? 88 : 96, top = narrow ? 22 : 8, band = 64, gapRow = narrow ? 22 : 8;
+  const W = box.clientWidth, narrow = W < 560, L = narrow ? 10 : 186, R = narrow ? 88 : 96, top = narrow ? 22 : 8, band = 64, gapRow = narrow ? 22 : 8;
   const H = top + 2 * (band + gapRow) + 34;
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("height", H);
   const X = v => L + Math.min(v, XMAX) / XMAX * (W - L - R);

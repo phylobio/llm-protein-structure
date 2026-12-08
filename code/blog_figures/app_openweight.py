@@ -15,6 +15,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from dotchart import write
 
 RNG = np.random.default_rng(0)
 FIG = Path("blog/figs/app_openweight.html")
@@ -77,10 +78,21 @@ for kind in ("raw", "inst"):
         if abs(got - want) > (0.05 if want < 20 else 0.5):
             print(f"differs from the appendix text: {kind} {name} PDB {got} (text {want})")
 
-html = FIG.read_text() if FIG.exists() else ""
-start, end = html.find("const DATA = "), html.find(";\n", html.find("const DATA = "))
-assert start > 0, "fragment missing"
-FIG.write_text(html[:start] + "const DATA = " + json.dumps(data, separators=(",", ":")) + html[end:])
+rows = [{"label": "Fable 5.2", "color": "fable", "vals": [None, data["ref"]["est"]["pdb"]], "bold": True}]
+for x in data["models"]:
+    rows.append({"label": x["name"], "color": "kimi", "vals": [x["raw"]["pdb"], x["inst"] and x["inst"]["pdb"]]})
+g = data["glm"]
+write("app_openweight",
+      "<span><b>Continuing the file as in pretraining helps, but no open-weight model beats the baseline</b></span>"
+      "<span>Error in the next residue's ψ angle, PDB, lower is better</span>",
+      f"Plain continuation: the cut file alone, continued as plain text, as in pretraining (first {data['n']['raw']} proteins). With the instruction: the same "
+      f"instruction every other model gets (all {data['n']['inst']} proteins); Fable 5.2 for reference. Median over three cuts per "
+      "protein with a 95% interval. Dashed: the fragment baseline on each set; faded: not clearly better than it. Arrows: beyond "
+      f"30°, value given. mmCIF gives the same picture. GLM 5.3 with the instruction was stopped after {g['proteins']} proteins: a "
+      f"thinking-only model, it used up its {g['limit']:,}-token output before answering in {g['cut']} of {g['replies']} replies.",
+      {"cols": [{"title": "Plain continuation", "base": data["base"]["raw"]},
+                {"title": "With the instruction", "base": data["base"]["inst"]}],
+       "rows": rows, "left": 150, "rowh": 26, "xmax": 30, "ticks": [0, 5, 10, 15, 20, 25, 30]})
 for x in data["models"]:
     print(f"{x['name']:20s}", {f: (x["raw"][f], x["inst"] and x["inst"][f]) for f, _ in FMTS})
 print("Fable", data["ref"], "baseline", data["base"], data["n"], "GLM partial", data["glm"])
