@@ -1,0 +1,42 @@
+model	pdb	tier	template	lddt	tm	rmsd	identity	aligned	seed_pairs
+template	10UT	recent		0.0	0.0				
+template	10UV	recent		0.0	0.0				
+template	10UW	recent		0.0	0.0				
+template	23AA	recent		0.0	0.0				
+template	24BT	recent	1XTY_1	0.6961868950789474	0.6626592114113792	6.359586025525564	0.405	116.0	19.0
+template	27JK	recent		0.0	0.0				
+template	31KJ	recent		0.0	0.0				
+template	32XB	recent		0.0	0.0				
+template	37TF	recent		0.0	0.0				
+template	9NVT	recent		0.0	0.0				
+template	9SMY	recent		0.0	0.0				
+template	9T9Z	recent	6Y0L_1	0.5499643112366773	0.6768850150917035	3.531760198734325	0.352	108.0	20.0
+template	9TA8	recent	2VUV_1	0.6107498545918728	0.7557350549363838	2.395031378406245	0.333	117.0	20.0
+template	9WIA	recent		0.0	0.0				
+template	9WU0	recent	1EO1_1	0.632339176290888	0.7343037864654282	2.5684734505052567	0.448	105.0	19.0
+template	9XBC	recent		0.0	0.0				
+template	9XKC	recent		0.0	0.0				
+template	9XPC	recent		0.0	0.0				
+template	9XZ9	recent	3VK0_1	0.9010240389151163	0.9203472093598585	0.7040697079120259	0.386	70.0	20.0
+template	9YMS	recent	1YBX_1	0.7638160749876161	0.8365794489678601	1.9762571309362604	0.38	79.0	20.0
+template	9ZAP	recent	7N10_2	0.554651052374976	0.6386357548907934	3.457048276106235	0.394	66.0	18.0
+template	9ZR2	recent		0.0	0.0				
+template	10IB	recent		0.0	0.0				
+template	11KP	recent		0.0	0.0				
+template	12TB	recent		0.0	0.0				
+template	13FC	recent		0.0	0.0				
+template	21CP	recent	2MHS_1	0.6812718192543508	0.7922003246533447	3.86663461417768	0.3	140.0	20.0
+template	33ZJ	recent		0.0	0.0				
+template	35SB	recent		0.0	0.0				
+template	35SL	recent		0.0	0.0				
+template	43QX	recent	4Q20_1	0.6140751362127425	0.7434906121165408	6.009030500384032	0.375	104.0	19.0
+template	9SCE	recent		0.0	0.0				
+template	9TFO	recent	9RSV_1	0.8051286648243728	0.8361478028888668	0.8856247878637151	0.4	70.0	19.0
+template	9TFP	recent		0.0	0.0				
+template	9TVB	recent		0.0	0.0				
+template	9WYY	recent	4C26_1	0.6172615644820381	0.6220356876200127	2.087871444358792	0.355	62.0	20.0
+template	9WYZ	recent	5YRZ_1	0.607704835888012	0.4694685038363473	9.122580833343523	0.392	130.0	20.0
+template	9XGP	recent		0.0	0.0				
+template	9XM8	recent	1YX3_1	0.7840329187473699	0.8053352636777135	2.121760826403242	0.477	107.0	20.0
+template	9Z31	recent		0.0	0.0				
+template	9ZXA	recent		0.0	0.0				

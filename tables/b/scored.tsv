@@ -1,0 +1,1786 @@
+model	pdb	tier	cond	stop	written	run_2A	ca_err_first5	out_tokens	text_run	text_total
+claude-fable-5-2	1CRN	famous	file_pdb:orig	stop	26	26	0.0		64.0	14377.0
+claude-fable-5-2	1CRN	famous	file_pdb:moved	stop	26	0	5.75954565254886			
+claude-fable-5-2	1CRN	famous	file_cif:orig	stop	26	26	0.010599999999999768		191.0	14377.0
+claude-fable-5-2	1CRN	famous	file_cif:moved	stop	26	0	2.8513888251039448			
+claude-fable-5-2	1CRN	famous	table:orig	stop	26	0	4.548746310461254			
+claude-fable-5-2	1CRN	famous	table:moved	stop	26	1	3.89150559729226			
+claude-fable-5-2	1CRN	famous	angles:orig	stop	26	2	4.237901359702147			
+claude-fable-5-2	1UBQ	famous	file_pdb:orig	stop	30	17	0.20939999999999942		32.0	19038.0
+claude-fable-5-2	1UBQ	famous	file_pdb:moved	stop	30	10	0.48682022646480183			
+claude-fable-5-2	1UBQ	famous	file_cif:orig	stop	30	30	0.0		304.0	19761.0
+claude-fable-5-2	1UBQ	famous	file_cif:moved	stop	30	2	2.303119963498047			
+claude-fable-5-2	1UBQ	famous	table:orig	stop	29	2	1.8623304965984508			
+claude-fable-5-2	1UBQ	famous	table:moved	stop	30	0	5.479010990949012			
+claude-fable-5-2	1UBQ	famous	angles:orig	stop	30	2	1.3800619696739125			
+claude-fable-5-2	4PTI	famous	file_pdb:orig	stop	30	17	0.7978669601467849		36.0	19591.0
+claude-fable-5-2	4PTI	famous	file_pdb:moved	stop	30	1	6.447193086944795			
+claude-fable-5-2	4PTI	famous	file_cif:orig	stop	30	21	0.8563833167691157		34.0	20335.0
+claude-fable-5-2	4PTI	famous	file_cif:moved	stop	30	1	3.301751969908941			
+claude-fable-5-2	4PTI	famous	table:orig	stop	30	3	1.7157296492106628			
+claude-fable-5-2	4PTI	famous	table:moved	stop	30	1	5.394328370699748			
+claude-fable-5-2	4PTI	famous	angles:orig	stop	30	8	0.7568909607750539			
+claude-fable-5-2	2LZM	famous	file_pdb:orig	stop	30	1	7.515845169014412		33.0	18090.0
+claude-fable-5-2	2LZM	famous	file_pdb:moved	stop	30	12	0.8860058941018097			
+claude-fable-5-2	2LZM	famous	file_cif:orig	stop	30	1	3.4417636611146243		35.0	19464.0
+claude-fable-5-2	2LZM	famous	file_cif:moved	stop	30	30	0.20703968474054393			
+claude-fable-5-2	2LZM	famous	table:orig	stop	30	1	3.2798125977115853			
+claude-fable-5-2	2LZM	famous	table:moved	stop	30	0	8.053104496881156			
+claude-fable-5-2	2LZM	famous	angles:orig	stop	30	0	8.65242123753605			
+claude-fable-5-2	1LYZ	famous	file_pdb:orig	stop	30	1	4.164928520483741		35.0	19038.0
+claude-fable-5-2	1LYZ	famous	file_pdb:moved	stop	30	0	5.439600095856235			
+claude-fable-5-2	1LYZ	famous	file_cif:orig	stop	31	13	0.5042943292477933		39.0	20484.0
+claude-fable-5-2	1LYZ	famous	file_cif:moved	stop	30	19	0.6926256899982866			
+claude-fable-5-2	1LYZ	famous	table:orig	stop	30	0	7.755253755311836			
+claude-fable-5-2	1LYZ	famous	table:moved	stop	30	0	7.728673175047888			
+claude-fable-5-2	1LYZ	famous	angles:orig	stop	30	1	11.484146894934312			
+claude-fable-5-2	1A6M	famous	file_pdb:orig	stop	30	0	6.2176377006282		33.0	22040.0
+claude-fable-5-2	1A6M	famous	file_pdb:moved	stop	30	0	6.616177025948289			
+claude-fable-5-2	1A6M	famous	file_cif:orig	stop	30	28	0.18854614303955425		39.0	24272.0
+claude-fable-5-2	1A6M	famous	file_cif:moved	stop	30	29	0.1618508649150887			
+claude-fable-5-2	1A6M	famous	table:orig	stop	29	0	4.415692101904331			
+claude-fable-5-2	1A6M	famous	table:moved	stop	29	6	0.9353067067439591			
+claude-fable-5-2	1A6M	famous	angles:orig	stop	30	9	0.510514036578137			
+claude-fable-5-2	1PGA	famous	file_pdb:orig	stop	30	0	3.731737102537579		33.0	18643.0
+claude-fable-5-2	1PGA	famous	file_pdb:moved	stop	30	2	1.9752961968775669			
+claude-fable-5-2	1PGA	famous	file_cif:orig	stop	30	1	4.144601969806955		11.0	19115.0
+claude-fable-5-2	1PGA	famous	file_cif:moved	stop	30	1	6.074659059475253			
+claude-fable-5-2	1PGA	famous	table:orig	stop	30	0	11.632906751487237			
+claude-fable-5-2	1PGA	famous	table:moved	stop	30	0	4.833422354938996			
+claude-fable-5-2	1PGA	famous	angles:orig	stop	30	2	3.3795897570892484			
+claude-fable-5-2	1ENH	famous	file_pdb:orig	stop	30	3	1.7031059484542568		35.0	21171.0
+claude-fable-5-2	1ENH	famous	file_pdb:moved	stop	30	2	2.336320484361025			
+claude-fable-5-2	1ENH	famous	file_cif:orig	stop	30	15	0.5217834969556152		35.0	22243.0
+claude-fable-5-2	1ENH	famous	file_cif:moved	stop	30	30	0.9859573666634288			
+claude-fable-5-2	1ENH	famous	table:orig	stop	30	1	4.037750473398949			
+claude-fable-5-2	1ENH	famous	table:moved	stop	29	1	7.298222234025898			
+claude-fable-5-2	1ENH	famous	angles:orig	stop	30	1	4.700894859620955			
+claude-fable-5-2	4HHB	famous	file_pdb:orig	stop	30	2	1.425634881182614		36.0	19907.0
+claude-fable-5-2	4HHB	famous	file_pdb:moved	stop	30	1	2.4074271623855954			
+claude-fable-5-2	4HHB	famous	file_cif:orig	stop	30	16	0.4121618200566245		38.0	21923.0
+claude-fable-5-2	4HHB	famous	file_cif:moved	stop	30	16	0.45280321873607			
+claude-fable-5-2	4HHB	famous	table:orig	stop	29	1	3.3254231923543345			
+claude-fable-5-2	4HHB	famous	table:moved	stop	30	0	4.368884988697762			
+claude-fable-5-2	4HHB	famous	angles:orig	stop	30	1	3.3460115349457227			
+claude-fable-5-2	6EVS	old	file_pdb:orig	stop	32	17	0.2752272732278203		36.0	20144.0
+claude-fable-5-2	6EVS	old	file_pdb:moved	stop	30	0	2.193871639546674			
+claude-fable-5-2	6EVS	old	file_cif:orig	stop	30	6	0.38435705767759404		38.0	22184.0
+claude-fable-5-2	6EVS	old	file_cif:moved	stop	32	19	0.7297095295658765			
+claude-fable-5-2	6EVS	old	table:orig	stop	30	9	0.7606616055151081			
+claude-fable-5-2	6EVS	old	table:moved	stop	28	7	0.5916014633046018			
+claude-fable-5-2	6EVS	old	angles:orig	stop	30	13	0.31360347912359404			
+claude-fable-5-2	6KIL	old	file_pdb:orig	stop	30	0	6.455068691456058		33.0	19907.0
+claude-fable-5-2	6KIL	old	file_pdb:moved	stop	93	3	2.082697298121719			
+claude-fable-5-2	6KIL	old	file_cif:orig	stop	32	10	0.7547962355326827		11.0	23435.0
+claude-fable-5-2	6KIL	old	file_cif:moved	stop	30	13	0.4584276286009337			
+claude-fable-5-2	6KIL	old	table:orig	stop	30	4	1.3204571048373321			
+claude-fable-5-2	6KIL	old	table:moved	stop	30	0	1.8804206512094865			
+claude-fable-5-2	6KIL	old	angles:orig	stop	30	4	0.9741219137602757			
+claude-fable-5-2	6QEK	old	file_pdb:orig	stop	30	0	6.725158061384617		33.0	19512.0
+claude-fable-5-2	6QEK	old	file_pdb:moved	stop	30	1	9.117764399844434			
+claude-fable-5-2	6QEK	old	file_cif:orig	length	58	7	0.3789549268794523		12.0	21241.0
+claude-fable-5-2	6QEK	old	file_cif:moved	stop	30	8	0.5022839021174531			
+claude-fable-5-2	6QEK	old	table:orig	stop	30	2	2.8152142494568375			
+claude-fable-5-2	6QEK	old	table:moved	stop	29	0	6.621208129878054			
+claude-fable-5-2	6QEK	old	angles:orig	stop	30	1	6.8822448607636275			
+claude-fable-5-2	6VVM	old	file_pdb:orig	stop	32	27	0.24017141464764263		36.0	17458.0
+claude-fable-5-2	6VVM	old	file_pdb:moved	stop	43	25	0.2360990612494278			
+claude-fable-5-2	6VVM	old	file_cif:orig	stop	31	13	0.2950233295395517		38.0	21436.0
+claude-fable-5-2	6VVM	old	file_cif:moved	stop	30	25	0.3306971213296793			
+claude-fable-5-2	6VVM	old	table:orig	stop	30	3	1.1820124651484256			
+claude-fable-5-2	6VVM	old	table:moved	stop	29	6	0.8347790147554003			
+claude-fable-5-2	6VVM	old	angles:orig	stop	30	7	0.4421924107717324			
+claude-fable-5-2	6FMB	old	file_pdb:orig	stop	42	5	0.9666257905733364		36.0	19433.0
+claude-fable-5-2	6FMB	old	file_pdb:moved	stop	45	5	1.087064396715163			
+claude-fable-5-2	6FMB	old	file_cif:orig	stop	30	4	1.582700694212156		35.0	20909.0
+claude-fable-5-2	6FMB	old	file_cif:moved	stop	31	5	0.8626586011224466			
+claude-fable-5-2	6FMB	old	table:orig	stop	29	4	1.3739750246761375			
+claude-fable-5-2	6FMB	old	table:moved	stop	30	4	2.550893613860785			
+claude-fable-5-2	6FMB	old	angles:orig	stop	30	5	0.8742377098467624			
+claude-fable-5-2	7C1I	old	file_pdb:orig	stop	30	1	2.624170491998824		36.0	22830.0
+claude-fable-5-2	7C1I	old	file_pdb:moved	stop	32	8	0.45224982941351516			
+claude-fable-5-2	7C1I	old	file_cif:orig	length	73	8	0.3631023116882187		12.0	25431.0
+claude-fable-5-2	7C1I	old	file_cif:moved	stop	30	8	0.4144749870299894			
+claude-fable-5-2	7C1I	old	table:orig	stop	29	1	1.983903730280172			
+claude-fable-5-2	7C1I	old	table:moved	stop	30	1	3.920141922734816			
+claude-fable-5-2	7C1I	old	angles:orig	stop	9	1	1.8686383222035503			
+claude-fable-5-2	6H8M	old	file_pdb:orig	stop	30	7	1.083793301632208		36.0	18801.0
+claude-fable-5-2	6H8M	old	file_pdb:moved	stop	30	8	1.015836194192273			
+claude-fable-5-2	6H8M	old	file_cif:orig	stop	30	8	1.0740880852219141		12.0	20229.0
+claude-fable-5-2	6H8M	old	file_cif:moved	stop	33	11	0.5679083382792746			
+claude-fable-5-2	6H8M	old	table:orig	stop	30	2	4.577068284485678			
+claude-fable-5-2	6H8M	old	table:moved	stop	30	1	3.752245119058327			
+claude-fable-5-2	6H8M	old	angles:orig	stop	30	1	3.6064213686018562			
+claude-fable-5-2	5N86	old	file_pdb:orig	stop	30	1	1.943073080889643		35.0	38788.0
+claude-fable-5-2	5N86	old	file_pdb:moved	stop	30	7	0.5236939134140857			
+claude-fable-5-2	5N86	old	file_cif:orig	stop	30	5	0.32067062047064787		37.0	43698.0
+claude-fable-5-2	5N86	old	file_cif:moved	stop	30	5	0.21689550789982884			
+claude-fable-5-2	5N86	old	table:orig	stop	30	5	0.8171891100228622			
+claude-fable-5-2	5N86	old	table:moved	stop	30	0	2.7976945231196617			
+claude-fable-5-2	5N86	old	angles:orig	stop	30	7	0.3951263978556849			
+claude-fable-5-2	6TNE	old	file_pdb:orig	length	105	20	0.20778788873083953		37.0	18090.0
+claude-fable-5-2	6TNE	old	file_pdb:moved	stop	11	11	0.31463861522246955			
+claude-fable-5-2	6TNE	old	file_cif:orig	stop	30	25	0.5340574642251935		11.0	19006.0
+claude-fable-5-2	6TNE	old	file_cif:moved	stop	30	22	0.2326965726378833			
+claude-fable-5-2	6TNE	old	table:orig	stop	30	2	2.51618910455239			
+claude-fable-5-2	6TNE	old	table:moved	stop	29	1	2.654876924885157			
+claude-fable-5-2	6TNE	old	angles:orig	stop	30	4	1.7941687910265476			
+claude-fable-5-2	6H24	old	file_pdb:orig	stop	30	0	4.690852875234826		33.0	35707.0
+claude-fable-5-2	6H24	old	file_pdb:moved	stop	30	0	3.314659765332878			
+claude-fable-5-2	6H24	old	file_cif:orig	length	34	13	0.09999404114964257		38.0	40679.0
+claude-fable-5-2	6H24	old	file_cif:moved	stop	30	11	0.29093548229951577			
+claude-fable-5-2	6H24	old	table:orig	stop	29	5	0.6848171907669154			
+claude-fable-5-2	6H24	old	table:moved	stop	30	4	1.781197890679661			
+claude-fable-5-2	6H24	old	angles:orig	stop	30	8	0.4385769781298186			
+claude-fable-5-2	6I0I	old	file_pdb:orig	stop	30	1	6.839013121506381		35.0	17300.0
+claude-fable-5-2	6I0I	old	file_pdb:moved	stop	30	8	0.7876909080689383			
+claude-fable-5-2	6I0I	old	file_cif:orig	stop	71	15	0.8235050716849648		12.0	19052.0
+claude-fable-5-2	6I0I	old	file_cif:moved	stop	30	10	0.5566618446839026			
+claude-fable-5-2	6I0I	old	table:orig	stop	29	0	6.838206885083165			
+claude-fable-5-2	6I0I	old	table:moved	stop	30	1	3.357458940417888			
+claude-fable-5-2	6I0I	old	angles:orig	stop	30	2	6.093746559420877			
+claude-fable-5-2	6C5D	old	file_pdb:orig	stop	30	1	5.672755493629109		35.0	19540.0
+claude-fable-5-2	6C5D	old	file_pdb:moved	stop	46	2	2.4742464026781312			
+claude-fable-5-2	6C5D	old	file_cif:orig	stop	30	1	3.43544332521178		38.0	21735.0
+claude-fable-5-2	6C5D	old	file_cif:moved	stop	31	2	2.850148226471089			
+claude-fable-5-2	6C5D	old	table:orig	stop	30	1	5.305103457281179			
+claude-fable-5-2	6C5D	old	table:moved	stop	29	1	6.865501431047646			
+claude-fable-5-2	6C5D	old	angles:orig	stop	30	2	2.836434821104474			
+claude-fable-5-2	7DJX	old	file_pdb:orig	stop	30	5	1.1429691335409595		35.0	18090.0
+claude-fable-5-2	7DJX	old	file_pdb:moved	stop	31	2	2.0943871871408377			
+claude-fable-5-2	7DJX	old	file_cif:orig	stop	30	7	1.026710867831976		12.0	20151.0
+claude-fable-5-2	7DJX	old	file_cif:moved	stop	30	8	0.41408028608852343			
+claude-fable-5-2	7DJX	old	table:orig	stop	30	4	1.0249221528788297			
+claude-fable-5-2	7DJX	old	table:moved	stop	29	5	0.7907624468023723			
+claude-fable-5-2	7DJX	old	angles:orig	stop	30	2	2.6223963081921675			
+claude-fable-5-2	6HQ9	old	file_pdb:orig	stop	30	5	1.4255095551927757		35.0	18722.0
+claude-fable-5-2	6HQ9	old	file_pdb:moved	stop	30	10	0.28889349899860817			
+claude-fable-5-2	6HQ9	old	file_cif:orig	stop	30	6	1.1533815916741337		33.0	19433.0
+claude-fable-5-2	6HQ9	old	file_cif:moved	stop	30	10	0.179038724033067			
+claude-fable-5-2	6HQ9	old	table:orig	stop	30	1	4.710064824688641			
+claude-fable-5-2	6HQ9	old	table:moved	stop	30	1	11.221539034338917			
+claude-fable-5-2	6HQ9	old	angles:orig	stop	30	0	6.711877582211949			
+claude-fable-5-2	6IF4	old	file_pdb:orig	stop	30	5	0.595339476861487		37.0	19196.0
+claude-fable-5-2	6IF4	old	file_pdb:moved	stop	30	3	3.5408757071203185			
+claude-fable-5-2	6IF4	old	file_cif:orig	stop	30	9	0.45455361238051406		36.0	20654.0
+claude-fable-5-2	6IF4	old	file_cif:moved	stop	30	9	0.6821597909771647			
+claude-fable-5-2	6IF4	old	table:orig	stop	30	1	2.64079327668462			
+claude-fable-5-2	6IF4	old	table:moved	stop	30	0	6.5035407306782655			
+claude-fable-5-2	6IF4	old	angles:orig	stop	30	1	3.9047354036140134			
+claude-fable-5-2	6EWL	old	file_pdb:orig	stop	30	0	5.985446146113253		33.0	18880.0
+claude-fable-5-2	6EWL	old	file_pdb:moved	stop	30	1	5.135468298001769			
+claude-fable-5-2	6EWL	old	file_cif:orig	stop	30	1	8.620436255776804		35.0	20553.0
+claude-fable-5-2	6EWL	old	file_cif:moved	stop	30	2	2.8822166667096987			
+claude-fable-5-2	6EWL	old	table:orig	stop	30	1	4.7002897369529695			
+claude-fable-5-2	6EWL	old	table:moved	stop	29	0	6.791357736521467			
+claude-fable-5-2	6EWL	old	angles:orig	stop	30	3	2.731698059502271			
+claude-fable-5-2	6N2L	old	file_pdb:orig	stop	30	0	3.6933786137608635		33.0	17142.0
+claude-fable-5-2	6N2L	old	file_pdb:moved	stop	62	15	0.5178271571790435			
+claude-fable-5-2	6N2L	old	file_cif:orig	stop	31	14	0.33590368729891595		36.0	18444.0
+claude-fable-5-2	6N2L	old	file_cif:moved	stop	31	10	0.4378643917661439			
+claude-fable-5-2	6N2L	old	table:orig	stop	30	2	1.6342611151148432			
+claude-fable-5-2	6N2L	old	table:moved	stop	30	8	0.5319374025553174			
+claude-fable-5-2	6N2L	old	angles:orig	stop	30	5	0.9619413901493725			
+claude-fable-5-2	5XEF	old	file_pdb:orig	stop	30	1	1.5485216011631155		35.0	20855.0
+claude-fable-5-2	5XEF	old	file_pdb:moved	stop	30	4	2.1534365334356194			
+claude-fable-5-2	5XEF	old	file_cif:orig	stop	30	1	3.8201400862330543		36.0	22967.0
+claude-fable-5-2	5XEF	old	file_cif:moved	stop	30	9	0.31547162408231727			
+claude-fable-5-2	5XEF	old	table:orig	stop	29	7	0.8866528917214843			
+claude-fable-5-2	5XEF	old	table:moved	stop	30	1	2.22871398172504			
+claude-fable-5-2	5XEF	old	angles:orig	stop	30	9	0.442523787135375			
+claude-fable-5-2	6XAU	old	file_pdb:orig	length	98	5	0.5389433922412046		35.0	19907.0
+claude-fable-5-2	6XAU	old	file_pdb:moved	stop	30	1	4.269522429105689			
+claude-fable-5-2	6XAU	old	file_cif:orig	length	61	4	0.9315885008043663		38.0	23939.0
+claude-fable-5-2	6XAU	old	file_cif:moved	stop	30	10	0.4967789518790859			
+claude-fable-5-2	6XAU	old	table:orig	stop	0	0				
+claude-fable-5-2	6XAU	old	table:moved	stop	30	0	7.401227818841404			
+claude-fable-5-2	6XAU	old	angles:orig	stop	30	2	3.4108238312555073			
+claude-fable-5-2	6LK7	old	file_pdb:orig	stop	30	16	0.20291623091576455		36.0	17300.0
+claude-fable-5-2	6LK7	old	file_pdb:moved	stop	30	12	0.5920364727617736			
+claude-fable-5-2	6LK7	old	file_cif:orig	stop	30	16	0.32378320929766263		35.0	19052.0
+claude-fable-5-2	6LK7	old	file_cif:moved	stop	30	9	0.249677289845503			
+claude-fable-5-2	6LK7	old	table:orig	stop	30	3	1.7070715081421646			
+claude-fable-5-2	6LK7	old	table:moved	stop	30	0	7.050839876016454			
+claude-fable-5-2	6LK7	old	angles:orig	stop	30	9	0.500860556470447			
+claude-fable-5-2	10UT	recent	file_pdb:orig	stop	30	1	5.038477746786709		35.0	19828.0
+claude-fable-5-2	10UT	recent	file_pdb:moved	stop	45	4	0.6827070596909358			
+claude-fable-5-2	10UT	recent	file_cif:orig	stop	47	5	0.572157885178132		40.0	24346.0
+claude-fable-5-2	10UT	recent	file_cif:moved	stop	30	5	0.7443502823074599			
+claude-fable-5-2	10UT	recent	table:orig	stop	30	1	7.286296707897011			
+claude-fable-5-2	10UT	recent	table:moved	stop	29	1	7.830072753874896			
+claude-fable-5-2	10UT	recent	angles:orig	stop	30	2	5.962767914320144			
+claude-fable-5-2	10UV	recent	file_pdb:orig	stop	30	0	5.712949688419573		13.0	19749.0
+claude-fable-5-2	10UV	recent	file_pdb:moved	length	105	1	2.873988088673746			
+claude-fable-5-2	10UV	recent	file_cif:orig	stop	30	0	8.419266261119851		35.0	23499.0
+claude-fable-5-2	10UV	recent	file_cif:moved	stop	30	0	4.229871031565454			
+claude-fable-5-2	10UV	recent	table:orig	stop	30	1	7.704918432896017			
+claude-fable-5-2	10UV	recent	table:moved	stop	30	1	8.335320788089286			
+claude-fable-5-2	10UV	recent	angles:orig	stop	30	1	10.987526535429772			
+claude-fable-5-2	10UW	recent	file_pdb:orig	stop	111	5	0.16229104399974825		36.0	19907.0
+claude-fable-5-2	10UW	recent	file_pdb:moved	stop	50	5	0.18832292575923343			
+claude-fable-5-2	10UW	recent	file_cif:orig	length	67	4	1.208454964139921		40.0	25199.0
+claude-fable-5-2	10UW	recent	file_cif:moved	stop	30	5	0.915473990280647			
+claude-fable-5-2	10UW	recent	table:orig	stop	30	5	0.8283757983605418			
+claude-fable-5-2	10UW	recent	table:moved	stop	30	4	1.0624153773743614			
+claude-fable-5-2	10UW	recent	angles:orig	stop	30	5	0.40234127509222606			
+claude-fable-5-2	23AA	recent	file_pdb:orig	stop	30	2	2.6154632625028698		36.0	21250.0
+claude-fable-5-2	23AA	recent	file_pdb:moved	stop	30	1	7.073531437103438			
+claude-fable-5-2	23AA	recent	file_cif:orig	stop	30	2	2.6911077445853815		12.0	23671.0
+claude-fable-5-2	23AA	recent	file_cif:moved	stop	30	2	2.8583496374111617			
+claude-fable-5-2	23AA	recent	table:orig	stop	30	1	6.435402690720982			
+claude-fable-5-2	23AA	recent	table:moved	stop	30	1	6.6347756731284715			
+claude-fable-5-2	23AA	recent	angles:orig	stop	30	1	6.271095853961894			
+claude-fable-5-2	24BT	recent	file_pdb:orig	stop	30	0	2.7585466999685955		35.0	18880.0
+claude-fable-5-2	24BT	recent	file_pdb:moved	stop	30	20	0.4195021607568921			
+claude-fable-5-2	24BT	recent	file_cif:orig	stop	30	11	0.5233777047557607		9.0	21031.0
+claude-fable-5-2	24BT	recent	file_cif:moved	stop	30	16	0.35983190325493786			
+claude-fable-5-2	24BT	recent	table:orig	stop	30	0	5.061246774091913			
+claude-fable-5-2	24BT	recent	table:moved	stop	30	8	0.873626413782391			
+claude-fable-5-2	24BT	recent	angles:orig	stop	30	11	0.2575728519085599			
+claude-fable-5-2	27JK	recent	file_pdb:orig	stop	82	12	0.5237761441726556		36.0	18880.0
+claude-fable-5-2	27JK	recent	file_pdb:moved	stop	98	21	0.25523765045112456			
+claude-fable-5-2	27JK	recent	file_cif:orig	stop	31	12	0.26363724663443183		39.0	23421.0
+claude-fable-5-2	27JK	recent	file_cif:moved	stop	30	13	0.150966445992746			
+claude-fable-5-2	27JK	recent	table:orig	stop	30	1	3.79269404264499			
+claude-fable-5-2	27JK	recent	table:moved	stop	30	1	2.0227300902895626			
+claude-fable-5-2	27JK	recent	angles:orig	stop	30	1	2.5990688056254414			
+claude-fable-5-2	31KJ	recent	file_pdb:orig	stop	30	4	1.1806922585905248		35.0	22672.0
+claude-fable-5-2	31KJ	recent	file_pdb:moved	length	104	1	2.9836662802332827			
+claude-fable-5-2	31KJ	recent	file_cif:orig	stop	33	1	6.86217005530869		38.0	24681.0
+claude-fable-5-2	31KJ	recent	file_cif:moved	stop	30	1	6.538145737966619			
+claude-fable-5-2	31KJ	recent	table:orig	stop	30	0	5.822554145581824			
+claude-fable-5-2	31KJ	recent	table:moved	stop	30	1	5.402573658482016			
+claude-fable-5-2	31KJ	recent	angles:orig	stop	30	0	9.346904366468909			
+claude-fable-5-2	32XB	recent	file_pdb:orig	length	94	7	1.2882434964227822		35.0	20399.0
+claude-fable-5-2	32XB	recent	file_pdb:moved	length	98	6	0.9628173954864151			
+claude-fable-5-2	32XB	recent	file_cif:orig	stop	31	6	0.7173507264429938		38.0	23204.0
+claude-fable-5-2	32XB	recent	file_cif:moved	stop	30	7	0.5524854815505302			
+claude-fable-5-2	32XB	recent	table:orig	stop	30	1	9.458104029671635			
+claude-fable-5-2	32XB	recent	table:moved	stop	30	0	4.150816049045029			
+claude-fable-5-2	32XB	recent	angles:orig	stop	30	1	10.856487292292679			
+claude-fable-5-2	37TF	recent	file_pdb:orig	stop	30	1	2.5680777437681255		35.0	19986.0
+claude-fable-5-2	37TF	recent	file_pdb:moved	stop	87	9	0.2906022586861894			
+claude-fable-5-2	37TF	recent	file_cif:orig	stop	31	1	3.53255489190177		12.0	24287.0
+claude-fable-5-2	37TF	recent	file_cif:moved	stop	31	21	0.33707935406724104			
+claude-fable-5-2	37TF	recent	table:orig	stop	30	2	3.195323625141132			
+claude-fable-5-2	37TF	recent	table:moved	stop	30	0	2.1975000363369146			
+claude-fable-5-2	37TF	recent	angles:orig	stop	30	3	2.5342766985719165			
+claude-fable-5-2	9NVT	recent	file_pdb:orig	stop	30	5	1.3262870838084113		35.0	17300.0
+claude-fable-5-2	9NVT	recent	file_pdb:moved	stop	30	1	6.548510410987409			
+claude-fable-5-2	9NVT	recent	file_cif:orig	stop	30	1	6.549471277691569		38.0	21461.0
+claude-fable-5-2	9NVT	recent	file_cif:moved	stop	30	5	0.9363153196085803			
+claude-fable-5-2	9NVT	recent	table:orig	stop	30	1	6.052258506660802			
+claude-fable-5-2	9NVT	recent	table:moved	stop	30	2	5.901418858282871			
+claude-fable-5-2	9NVT	recent	angles:orig	stop	30	1	5.427157886837241			
+claude-fable-5-2	9SMY	recent	file_pdb:orig	stop	30	0	2.976127851315522		36.0	19591.0
+claude-fable-5-2	9SMY	recent	file_pdb:moved	stop	30	0	3.5014832170351964			
+claude-fable-5-2	9SMY	recent	file_cif:orig	stop	34	12	0.20678634873619392		12.0	21575.0
+claude-fable-5-2	9SMY	recent	file_cif:moved	stop	30	11	0.25321276562285594			
+claude-fable-5-2	9SMY	recent	table:orig	stop	30	5	1.3059979189628723			
+claude-fable-5-2	9SMY	recent	table:moved	stop	30	9	0.49768340159344016			
+claude-fable-5-2	9SMY	recent	angles:orig	stop	30	12	0.2859229022864895			
+claude-fable-5-2	9T9Z	recent	file_pdb:orig	stop	30	5	0.5813203629113854		36.0	19520.0
+claude-fable-5-2	9T9Z	recent	file_pdb:moved	stop	30	1	1.9976440677025227			
+claude-fable-5-2	9T9Z	recent	file_cif:orig	stop	31	24	0.4029629135705842		12.0	24699.0
+claude-fable-5-2	9T9Z	recent	file_cif:moved	stop	30	4	1.2314258884556333			
+claude-fable-5-2	9T9Z	recent	table:orig	stop	30	1	6.802123066269017			
+claude-fable-5-2	9T9Z	recent	table:moved	stop	30	1	12.01988758267562			
+claude-fable-5-2	9T9Z	recent	angles:orig	stop	30	3	1.842822382941815			
+claude-fable-5-2	9TA8	recent	file_pdb:orig	stop	30	2	1.6107652956381908		33.0	38946.0
+claude-fable-5-2	9TA8	recent	file_pdb:moved	stop	30	11	0.572836515125101			
+claude-fable-5-2	9TA8	recent	file_cif:orig	stop	30	1	2.0231457663001557		37.0	47820.0
+claude-fable-5-2	9TA8	recent	file_cif:moved	stop	30	12	0.8254482713859017			
+claude-fable-5-2	9TA8	recent	table:orig	stop	30	2	1.4042289173195963			
+claude-fable-5-2	9TA8	recent	table:moved	stop	30	6	0.6687660046930899			
+claude-fable-5-2	9TA8	recent	angles:orig	stop	30	7	0.3166079602513451			
+claude-fable-5-2	9WIA	recent	file_pdb:orig	stop	30	1	6.2160638460332605		35.0	19986.0
+claude-fable-5-2	9WIA	recent	file_pdb:moved	stop	30	0	12.048379730281894			
+claude-fable-5-2	9WIA	recent	file_cif:orig	stop	30	1	6.180933046771523		37.0	22010.0
+claude-fable-5-2	9WIA	recent	file_cif:moved	stop	30	1	1.9548501469254778			
+claude-fable-5-2	9WIA	recent	table:orig	stop	29	1	5.385945147908254			
+claude-fable-5-2	9WIA	recent	table:moved	stop	30	2	3.3625948117474493			
+claude-fable-5-2	9WIA	recent	angles:orig	stop	30	4	1.1499641793406086			
+claude-fable-5-2	9WU0	recent	file_pdb:orig	stop	30	1	8.380935738520577		36.0	18564.0
+claude-fable-5-2	9WU0	recent	file_pdb:moved	stop	30	1	2.8034009346460986			
+claude-fable-5-2	9WU0	recent	file_cif:orig	stop	30	0	8.14147093556995		12.0	22794.0
+claude-fable-5-2	9WU0	recent	file_cif:moved	stop	30	2	3.0150736918324514			
+claude-fable-5-2	9WU0	recent	table:orig	stop	29	0	7.8366891379835835			
+claude-fable-5-2	9WU0	recent	table:moved	stop	30	0	4.7879549074404455			
+claude-fable-5-2	9WU0	recent	angles:orig	stop	30	2	2.7901182451815645			
+claude-fable-5-2	9XBC	recent	file_pdb:orig	stop	30	6	0.3564602294797015		36.0	19202.0
+claude-fable-5-2	9XBC	recent	file_pdb:moved	stop	30	4	1.4378899459953511			
+claude-fable-5-2	9XBC	recent	file_cif:orig	stop	30	0	6.455157135870422		35.0	21140.0
+claude-fable-5-2	9XBC	recent	file_cif:moved	stop	30	12	0.32885604342240116			
+claude-fable-5-2	9XBC	recent	table:orig	stop	30	6	0.6060275665671474			
+claude-fable-5-2	9XBC	recent	table:moved	stop	30	4	1.0951023196339318			
+claude-fable-5-2	9XBC	recent	angles:orig	stop	30	6	0.2633419485809426			
+claude-fable-5-2	9XKC	recent	file_pdb:orig	stop	30	1	9.620464770912903		13.0	19129.0
+claude-fable-5-2	9XKC	recent	file_pdb:moved	stop	30	1	6.703186387002001			
+claude-fable-5-2	9XKC	recent	file_cif:orig	stop	30	4	1.708096167665449		37.0	21053.0
+claude-fable-5-2	9XKC	recent	file_cif:moved	stop	30	0	3.695701730515709			
+claude-fable-5-2	9XKC	recent	table:orig	stop	29	2	2.4023278048840755			
+claude-fable-5-2	9XKC	recent	table:moved	stop	30	1	8.686652365388415			
+claude-fable-5-2	9XKC	recent	angles:orig	stop	30	1	6.577250438962127			
+claude-fable-5-2	9XPC	recent	file_pdb:orig	stop	30	2	3.4719914185414553		36.0	19599.0
+claude-fable-5-2	9XPC	recent	file_pdb:moved	stop	30	2	4.2256678801451715			
+claude-fable-5-2	9XPC	recent	file_cif:orig	stop	30	2	2.9211502529957287		11.0	22294.0
+claude-fable-5-2	9XPC	recent	file_cif:moved	stop	30	2	3.616557999940427			
+claude-fable-5-2	9XPC	recent	table:orig	stop	30	2	4.175522158282729			
+claude-fable-5-2	9XPC	recent	table:moved	stop	30	2	4.090916573321227			
+claude-fable-5-2	9XPC	recent	angles:orig	stop	30	2	3.9520002452653324			
+claude-fable-5-2	9XZ9	recent	file_pdb:orig	stop	30	2	4.188990578557664		32.0	22672.0
+claude-fable-5-2	9XZ9	recent	file_pdb:moved	stop	30	1	3.5807174322131217			
+claude-fable-5-2	9XZ9	recent	file_cif:orig	stop	47	30	0.6683333676573907		36.0	24681.0
+claude-fable-5-2	9XZ9	recent	file_cif:moved	stop	30	30	0.6102070817687185			
+claude-fable-5-2	9XZ9	recent	table:orig	stop	30	0	7.412122415010273			
+claude-fable-5-2	9XZ9	recent	table:moved	stop	30	3	1.6487201782395307			
+claude-fable-5-2	9XZ9	recent	angles:orig	stop	30	6	1.0205277394653534			
+claude-fable-5-2	9YMS	recent	file_pdb:orig	stop	30	4	1.4344207434329987		35.0	18722.0
+claude-fable-5-2	9YMS	recent	file_pdb:moved	stop	30	2	6.308067330507237			
+claude-fable-5-2	9YMS	recent	file_cif:orig	stop	30	2	3.6405400772622967		35.0	19433.0
+claude-fable-5-2	9YMS	recent	file_cif:moved	stop	30	2	3.058900522596114			
+claude-fable-5-2	9YMS	recent	table:orig	stop	30	3	4.279589454947283			
+claude-fable-5-2	9YMS	recent	table:moved	stop	30	1	3.215185618374865			
+claude-fable-5-2	9YMS	recent	angles:orig	stop	30	1	7.519029283756891			
+claude-fable-5-2	9ZAP	recent	file_pdb:orig	stop	30	0	5.67108108382215		35.0	49374.0
+claude-fable-5-2	9ZAP	recent	file_pdb:moved	stop	30	2	3.0960580057827647			
+claude-fable-5-2	9ZAP	recent	file_cif:orig	length	31	1	2.270109608474203		12.0	61874.0
+claude-fable-5-2	9ZAP	recent	file_cif:moved	stop	30	0	3.496173206348459			
+claude-fable-5-2	9ZAP	recent	table:orig	stop	29	2	5.211875257948096			
+claude-fable-5-2	9ZAP	recent	table:moved	stop	30	0	7.544724985108997			
+claude-fable-5-2	9ZAP	recent	angles:orig	stop	30	8	0.9378010134667916			
+claude-fable-5-2	9ZR2	recent	file_pdb:orig	stop	30	1	8.858658256272182		35.0	42185.0
+claude-fable-5-2	9ZR2	recent	file_pdb:moved	stop	30	1	5.918087594241747			
+claude-fable-5-2	9ZR2	recent	file_cif:orig	stop	14	1	5.516026383010586		38.0	53399.0
+claude-fable-5-2	9ZR2	recent	file_cif:moved	stop	30	0	6.869412041037097			
+claude-fable-5-2	9ZR2	recent	table:orig	stop	30	1	8.653840003077594			
+claude-fable-5-2	9ZR2	recent	table:moved	stop	30	0	7.961837618821571			
+claude-fable-5-2	9ZR2	recent	angles:orig	stop	30	0	7.954143929730961			
+claude-opus-5-5	1CRN	famous	file_pdb:orig	end_turn	10	10	0.3506307649801456	2953.0	270.0	14377.0
+claude-opus-5-5	1CRN	famous	file_pdb:moved	end_turn	20	10	0.7256982491417425	5684.0		
+claude-opus-5-5	1CRN	famous	file_cif:orig	end_turn	26	7	0.49695015831594846	10617.0	267.0	14377.0
+claude-opus-5-5	1CRN	famous	file_cif:moved	end_turn	22	6	0.7622583296970766	8475.0		
+claude-opus-5-5	1CRN	famous	table:orig	end_turn	30	1	5.606001201601668	1336.0		
+claude-opus-5-5	1CRN	famous	table:moved	end_turn	30	0	7.515471255784244	1269.0		
+claude-opus-5-5	1CRN	famous	angles:orig	end_turn	30	0	7.189007986226393	884.0		
+claude-opus-5-5	1UBQ	famous	file_pdb:orig	end_turn	12	12	0.24759503373865926	3896.0	191.0	19038.0
+claude-opus-5-5	1UBQ	famous	file_pdb:moved	end_turn	21	14	0.30418439679706555	6681.0		
+claude-opus-5-5	1UBQ	famous	file_cif:orig	end_turn	30	9	0.7314493137917126	14179.0	60.0	19761.0
+claude-opus-5-5	1UBQ	famous	file_cif:moved	end_turn	30	12	0.48655763846243544	13721.0		
+claude-opus-5-5	1UBQ	famous	table:orig	end_turn	30	2	4.869703745821475	1205.0		
+claude-opus-5-5	1UBQ	famous	table:moved	end_turn	30	0	4.616847789447462	2081.0		
+claude-opus-5-5	1UBQ	famous	angles:orig	end_turn	30	1	6.446284719289127	888.0		
+claude-opus-5-5	4PTI	famous	file_pdb:orig	end_turn	12	12	0.8591966135171653	4224.0	35.0	19591.0
+claude-opus-5-5	4PTI	famous	file_pdb:moved	end_turn	10	10	1.1340015760199051	3672.0		
+claude-opus-5-5	4PTI	famous	file_cif:orig	end_turn	38	21	0.6310633078768964	17693.0	34.0	20335.0
+claude-opus-5-5	4PTI	famous	file_cif:moved	end_turn	38	4	1.1716209185856545	17460.0		
+claude-opus-5-5	4PTI	famous	table:orig	end_turn	30	2	5.396092798129585	1210.0		
+claude-opus-5-5	4PTI	famous	table:moved	end_turn	30	1	7.748374793104233	1327.0		
+claude-opus-5-5	4PTI	famous	angles:orig	end_turn	30	1	6.17639163870525	885.0		
+claude-opus-5-5	2LZM	famous	file_pdb:orig	end_turn	23	6	1.2991733209025738	7016.0	36.0	18090.0
+claude-opus-5-5	2LZM	famous	file_pdb:moved	end_turn	10	6	1.234870002193051	3229.0		
+claude-opus-5-5	2LZM	famous	file_cif:orig	max_tokens	71	7	0.9241014969409325	32000.0	37.0	19464.0
+claude-opus-5-5	2LZM	famous	file_cif:moved	end_turn	31	7	0.9924154600147699	13177.0		
+claude-opus-5-5	2LZM	famous	table:orig	end_turn	30	1	4.942909138041699	1234.0		
+claude-opus-5-5	2LZM	famous	table:moved	end_turn	30	0	4.946013339502018	1254.0		
+claude-opus-5-5	2LZM	famous	angles:orig	end_turn	30	0	6.716985692183303	897.0		
+claude-opus-5-5	1LYZ	famous	file_pdb:orig	end_turn	10	1	8.07923169557831	3628.0	33.0	19038.0
+claude-opus-5-5	1LYZ	famous	file_pdb:moved	end_turn	30	5	1.339330227695636	9835.0		
+claude-opus-5-5	1LYZ	famous	file_cif:orig	end_turn	40	1	5.925873988265424	18753.0	38.0	20484.0
+claude-opus-5-5	1LYZ	famous	file_cif:moved	end_turn	34	5	1.5503275603107833	15704.0		
+claude-opus-5-5	1LYZ	famous	table:orig	end_turn	30	1	5.647503846693027	1234.0		
+claude-opus-5-5	1LYZ	famous	table:moved	end_turn	30	1	5.607476395826181	1324.0		
+claude-opus-5-5	1LYZ	famous	angles:orig	end_turn	30	0	8.067848168502533	892.0		
+claude-opus-5-5	1A6M	famous	file_pdb:orig	end_turn	30	9	0.6222364793313248	10385.0	35.0	22040.0
+claude-opus-5-5	1A6M	famous	file_pdb:moved	end_turn	10	9	0.5983582719849441	3123.0		
+claude-opus-5-5	1A6M	famous	file_cif:orig	max_tokens	67	12	0.5595167755424698	32000.0	39.0	24272.0
+claude-opus-5-5	1A6M	famous	file_cif:moved	end_turn	30	28	0.22705949457137797	14832.0		
+claude-opus-5-5	1A6M	famous	table:orig	end_turn	30	0	8.770719762558917	1215.0		
+claude-opus-5-5	1A6M	famous	table:moved	end_turn	30	0	9.107319560088541	2165.0		
+claude-opus-5-5	1A6M	famous	angles:orig	end_turn	30	0	4.435914782012998	884.0		
+claude-opus-5-5	1PGA	famous	file_pdb:orig	end_turn	20	1	2.853083252288143	6148.0	36.0	18643.0
+claude-opus-5-5	1PGA	famous	file_pdb:moved	end_turn	10	2	5.668943826221401	3175.0		
+claude-opus-5-5	1PGA	famous	file_cif:orig	end_turn	36	3	1.4387824016248714	16664.0	36.0	19115.0
+claude-opus-5-5	1PGA	famous	file_cif:moved	end_turn	30	7	1.1082633685393684	13641.0		
+claude-opus-5-5	1PGA	famous	table:orig	end_turn	30	2	4.652781574716708	1204.0		
+claude-opus-5-5	1PGA	famous	table:moved	end_turn	30	1	2.5829145131808793	2209.0		
+claude-opus-5-5	1PGA	famous	angles:orig	end_turn	30	1	6.713825392864621	884.0		
+claude-opus-5-5	1ENH	famous	file_pdb:orig	end_turn	20	3	2.8599808467313377	6446.0	35.0	21171.0
+claude-opus-5-5	1ENH	famous	file_pdb:moved	end_turn	20	1	5.7353978848252085	7535.0		
+claude-opus-5-5	1ENH	famous	file_cif:orig	end_turn	36	5	1.2043034491119982	18728.0	35.0	22243.0
+claude-opus-5-5	1ENH	famous	file_cif:moved	end_turn	38	4	1.2052907669573159	19505.0		
+claude-opus-5-5	1ENH	famous	table:orig	end_turn	30	1	7.775767003020755	1225.0		
+claude-opus-5-5	1ENH	famous	table:moved	end_turn	30	1	7.419830633382676	1356.0		
+claude-opus-5-5	1ENH	famous	angles:orig	end_turn	30	1	8.81094633813858	903.0		
+claude-opus-5-5	4HHB	famous	file_pdb:orig	end_turn	30	6	0.9935834539713919	10015.0	37.0	19907.0
+claude-opus-5-5	4HHB	famous	file_pdb:moved	end_turn	29	8	0.7464882192248499	9902.0		
+claude-opus-5-5	4HHB	famous	file_cif:orig	end_turn	31	17	0.49736506422204885	15223.0	40.0	21923.0
+claude-opus-5-5	4HHB	famous	file_cif:moved	end_turn	30	8	0.6758715488570196	14543.0		
+claude-opus-5-5	4HHB	famous	table:orig	end_turn	30	2	2.30443786740456	1235.0		
+claude-opus-5-5	4HHB	famous	table:moved	end_turn	30	1	4.851019485682959	1373.0		
+claude-opus-5-5	4HHB	famous	angles:orig	end_turn	30	1	2.906393392887579	896.0		
+claude-opus-5-5	6EVS	old	file_pdb:orig	end_turn	10	10	0.3107979671066482	3538.0	36.0	20144.0
+claude-opus-5-5	6EVS	old	file_pdb:moved	end_turn	11	11	0.4676596437306175	4118.0		
+claude-opus-5-5	6EVS	old	file_cif:orig	end_turn	72	13	0.5308020289789166	31971.0	39.0	22184.0
+claude-opus-5-5	6EVS	old	file_cif:moved	end_turn	31	13	0.4332370887328141	15912.0		
+claude-opus-5-5	6EVS	old	table:orig	end_turn	30	9	0.3685227626553985	1387.0		
+claude-opus-5-5	6EVS	old	table:moved	end_turn	30	9	1.069704456363565	1411.0		
+claude-opus-5-5	6EVS	old	angles:orig	end_turn	30	10	0.33658278778865747	883.0		
+claude-opus-5-5	6KIL	old	file_pdb:orig	end_turn	12	4	0.9394840186065835	3869.0	36.0	19907.0
+claude-opus-5-5	6KIL	old	file_pdb:moved	end_turn	10	4	1.0423649370858843	3218.0		
+claude-opus-5-5	6KIL	old	file_cif:orig	end_turn	28	2	1.6974129672923297	12652.0	37.0	23435.0
+claude-opus-5-5	6KIL	old	file_cif:moved	end_turn	23	4	0.9676391169734314	11879.0		
+claude-opus-5-5	6KIL	old	table:orig	end_turn	30	4	0.9317030538697267	1242.0		
+claude-opus-5-5	6KIL	old	table:moved	end_turn	30	3	1.5478446078837635	1347.0		
+claude-opus-5-5	6KIL	old	angles:orig	end_turn	30	4	0.9866166478386156	884.0		
+claude-opus-5-5	6QEK	old	file_pdb:orig	end_turn	18	2	6.825197527872706	6453.0	35.0	19512.0
+claude-opus-5-5	6QEK	old	file_pdb:moved	end_turn	30	1	6.518720491535591	10221.0		
+claude-opus-5-5	6QEK	old	file_cif:orig	end_turn	46	1	6.945078973697795	21479.0	36.0	21241.0
+claude-opus-5-5	6QEK	old	file_cif:moved	end_turn	30	1	6.864344590733404	14438.0		
+claude-opus-5-5	6QEK	old	table:orig	end_turn	30	1	4.071039573363916	1342.0		
+claude-opus-5-5	6QEK	old	table:moved	end_turn	30	1	4.171600117238391	1371.0		
+claude-opus-5-5	6QEK	old	angles:orig	end_turn	30	0	11.632003586810175	889.0		
+claude-opus-5-5	6VVM	old	file_pdb:orig	end_turn	30	10	0.35073510729422913	9211.0	36.0	17458.0
+claude-opus-5-5	6VVM	old	file_pdb:moved	end_turn	13	10	0.45437596133085145	3798.0		
+claude-opus-5-5	6VVM	old	file_cif:orig	max_tokens	72	7	0.5335870164079358	32000.0	38.0	21436.0
+claude-opus-5-5	6VVM	old	file_cif:moved	end_turn	30	10	0.32438184603891607	13726.0		
+claude-opus-5-5	6VVM	old	table:orig	end_turn	30	4	2.2020478932087317	1293.0		
+claude-opus-5-5	6VVM	old	table:moved	end_turn	30	3	1.335174716984439	1226.0		
+claude-opus-5-5	6VVM	old	angles:orig	end_turn	30	10	0.4753957695606486	878.0		
+claude-opus-5-5	6FMB	old	file_pdb:orig	end_turn	12	3	2.3490036386318947	3433.0	36.0	19433.0
+claude-opus-5-5	6FMB	old	file_pdb:moved	end_turn	12	5	0.7669652371153847	3959.0		
+claude-opus-5-5	6FMB	old	file_cif:orig	end_turn	59	6	0.586385588283275	26008.0	32.0	20909.0
+claude-opus-5-5	6FMB	old	file_cif:moved	end_turn	31	5	0.744497867707959	13685.0		
+claude-opus-5-5	6FMB	old	table:orig	end_turn	30	5	0.9004056498400417	1355.0		
+claude-opus-5-5	6FMB	old	table:moved	end_turn	30	2	1.8369434001079104	1293.0		
+claude-opus-5-5	6FMB	old	angles:orig	end_turn	30	5	0.8914941368931986	861.0		
+claude-opus-5-5	7C1I	old	file_pdb:orig	end_turn	10	1	3.4480743960859437	3406.0	35.0	22830.0
+claude-opus-5-5	7C1I	old	file_pdb:moved	end_turn	10	2	5.518539291034461	3339.0		
+claude-opus-5-5	7C1I	old	file_cif:orig	end_turn	39	7	0.961344207028786	19388.0	37.0	25431.0
+claude-opus-5-5	7C1I	old	file_cif:moved	end_turn	30	2	4.572517941462108	14698.0		
+claude-opus-5-5	7C1I	old	table:orig	end_turn	30	1	3.0083760827101385	1370.0		
+claude-opus-5-5	7C1I	old	table:moved	end_turn	30	1	4.660407662330693	1411.0		
+claude-opus-5-5	7C1I	old	angles:orig	end_turn	30	1	2.8006383624875872	900.0		
+claude-opus-5-5	6H8M	old	file_pdb:orig	end_turn	11	10	0.7691679082345054	3799.0	33.0	18801.0
+claude-opus-5-5	6H8M	old	file_pdb:moved	end_turn	5	5	0.8869315500978807	2319.0		
+claude-opus-5-5	6H8M	old	file_cif:orig	max_tokens	71	8	0.9665514070792097	32000.0	35.0	20229.0
+claude-opus-5-5	6H8M	old	file_cif:moved	end_turn	31	8	0.739188477575075	14185.0		
+claude-opus-5-5	6H8M	old	table:orig	end_turn	30	1	5.7789121372453565	1230.0		
+claude-opus-5-5	6H8M	old	table:moved	end_turn	30	0	8.83703885439264	1381.0		
+claude-opus-5-5	6H8M	old	angles:orig	end_turn	30	1	7.173135322173238	885.0		
+claude-opus-5-5	5N86	old	file_pdb:orig	end_turn	1	1		1419.0	36.0	38788.0
+claude-opus-5-5	5N86	old	file_pdb:moved	end_turn	2	2		2112.0		
+claude-opus-5-5	5N86	old	file_cif:orig	max_tokens	32	8	0.40221551696420044	32000.0	38.0	43698.0
+claude-opus-5-5	5N86	old	file_cif:moved	end_turn	1	1		1292.0		
+claude-opus-5-5	5N86	old	table:orig	end_turn	30	4	1.714115731936443	1292.0		
+claude-opus-5-5	5N86	old	table:moved	end_turn	30	5	0.8803404073235512	1325.0		
+claude-opus-5-5	5N86	old	angles:orig	end_turn	30	7	0.34184899380351286	885.0		
+claude-opus-5-5	6TNE	old	file_pdb:orig	end_turn	11	11	0.6579903175330937	3751.0	35.0	18090.0
+claude-opus-5-5	6TNE	old	file_pdb:moved	end_turn	13	13	0.3455687377069892	4079.0		
+claude-opus-5-5	6TNE	old	file_cif:orig	max_tokens	71	5	0.6207336587346888	32000.0	36.0	19006.0
+claude-opus-5-5	6TNE	old	file_cif:moved	end_turn	32	12	0.7285395929951729	14595.0		
+claude-opus-5-5	6TNE	old	table:orig	end_turn	30	4	1.8428194923714654	1216.0		
+claude-opus-5-5	6TNE	old	table:moved	end_turn	30	1	2.3156035604898157	2205.0		
+claude-opus-5-5	6TNE	old	angles:orig	end_turn	30	4	1.849257698405357	889.0		
+claude-opus-5-5	6H24	old	file_pdb:orig	end_turn	21	8	0.46824970743065875	15227.0	35.0	35707.0
+claude-opus-5-5	6H24	old	file_pdb:moved	end_turn	20	8	0.20445064611195268	14542.0		
+claude-opus-5-5	6H24	old	file_cif:orig	end_turn	30	11	0.2965383982008881	31120.0	37.0	40679.0
+claude-opus-5-5	6H24	old	file_cif:moved	end_turn	11	8	0.2967181151654929	12508.0		
+claude-opus-5-5	6H24	old	table:orig	end_turn	30	2	2.5990424681105835	1220.0		
+claude-opus-5-5	6H24	old	table:moved	end_turn	30	2	2.689108442937202	1434.0		
+claude-opus-5-5	6H24	old	angles:orig	end_turn	30	8	0.3737251476100913	900.0		
+claude-opus-5-5	6I0I	old	file_pdb:orig	end_turn	4	2		1439.0	36.0	17300.0
+claude-opus-5-5	6I0I	old	file_pdb:moved	end_turn	13	10	0.8560469761485383	3568.0		
+claude-opus-5-5	6I0I	old	file_cif:orig	end_turn	50	7	1.0762940408628636	21197.0	38.0	19052.0
+claude-opus-5-5	6I0I	old	file_cif:moved	end_turn	33	7	0.8385582415689813	14162.0		
+claude-opus-5-5	6I0I	old	table:orig	end_turn	30	1	5.840991798723815	1362.0		
+claude-opus-5-5	6I0I	old	table:moved	end_turn	30	1	7.110029858495944	1443.0		
+claude-opus-5-5	6I0I	old	angles:orig	end_turn	30	0	8.913282601319484	891.0		
+claude-opus-5-5	6C5D	old	file_pdb:orig	end_turn	5	2	2.5800746557230463	1671.0	37.0	19540.0
+claude-opus-5-5	6C5D	old	file_pdb:moved	end_turn	30	2	2.5056986748692385	10897.0		
+claude-opus-5-5	6C5D	old	file_cif:orig	end_turn	4	2		2888.0	38.0	21735.0
+claude-opus-5-5	6C5D	old	file_cif:moved	end_turn	30	2	3.1670037388829977	14587.0		
+claude-opus-5-5	6C5D	old	table:orig	end_turn	30	1	4.541720971842652	1236.0		
+claude-opus-5-5	6C5D	old	table:moved	end_turn	30	1	6.298368802339564	1442.0		
+claude-opus-5-5	6C5D	old	angles:orig	end_turn	30	3	3.139256105896926	876.0		
+claude-opus-5-5	7DJX	old	file_pdb:orig	end_turn	20	8	0.33741210300150054	6545.0	37.0	18090.0
+claude-opus-5-5	7DJX	old	file_pdb:moved	end_turn	20	7	0.41775182393055355	6218.0		
+claude-opus-5-5	7DJX	old	file_cif:orig	max_tokens	69	6	0.41408590629178477	32000.0	39.0	20151.0
+claude-opus-5-5	7DJX	old	file_cif:moved	end_turn	30	6	0.44341634792651474	13225.0		
+claude-opus-5-5	7DJX	old	table:orig	end_turn	30	0	3.7480569877435324	1372.0		
+claude-opus-5-5	7DJX	old	table:moved	end_turn	30	0	4.518604124054036	1252.0		
+claude-opus-5-5	7DJX	old	angles:orig	end_turn	30	4	1.0668221960644622	1064.0		
+claude-opus-5-5	6HQ9	old	file_pdb:orig	end_turn	9	3	1.626985766196258	3071.0	37.0	18722.0
+claude-opus-5-5	6HQ9	old	file_pdb:moved	end_turn	20	4	0.9844647765723968	6637.0		
+claude-opus-5-5	6HQ9	old	file_cif:orig	end_turn	23	4	1.1152940998586662	11648.0	36.0	19433.0
+claude-opus-5-5	6HQ9	old	file_cif:moved	end_turn	19	9	0.6234929068057283	8398.0		
+claude-opus-5-5	6HQ9	old	table:orig	end_turn	30	1	9.160348994578623	1203.0		
+claude-opus-5-5	6HQ9	old	table:moved	end_turn	30	1	8.566328912285309	1269.0		
+claude-opus-5-5	6HQ9	old	angles:orig	end_turn	30	0	5.5049578886246575	878.0		
+claude-opus-5-5	6IF4	old	file_pdb:orig	end_turn	12	6	0.5659483757490591	3107.0	35.0	19196.0
+claude-opus-5-5	6IF4	old	file_pdb:moved	end_turn	15	6	0.838544203800922	4757.0		
+claude-opus-5-5	6IF4	old	file_cif:orig	end_turn	33	8	0.6065897331787662	15550.0	36.0	20654.0
+claude-opus-5-5	6IF4	old	file_cif:moved	end_turn	30	7	0.5125840660434908	12438.0		
+claude-opus-5-5	6IF4	old	table:orig	end_turn	30	1	7.185034153045824	1298.0		
+claude-opus-5-5	6IF4	old	table:moved	end_turn	30	1	5.473412474082236	1416.0		
+claude-opus-5-5	6IF4	old	angles:orig	end_turn	30	0	6.079473275267778	891.0		
+claude-opus-5-5	6EWL	old	file_pdb:orig	end_turn	12	2	3.480242008502317	3866.0	37.0	18880.0
+claude-opus-5-5	6EWL	old	file_pdb:moved	end_turn	10	1	3.7147011733531654	3222.0		
+claude-opus-5-5	6EWL	old	file_cif:orig	end_turn	30	2	3.1788578971252983	14212.0	39.0	20553.0
+claude-opus-5-5	6EWL	old	file_cif:moved	end_turn	10	2	3.1048218796112215	5109.0		
+claude-opus-5-5	6EWL	old	table:orig	end_turn	30	0	7.3167187509550615	1298.0		
+claude-opus-5-5	6EWL	old	table:moved	end_turn	30	1	8.968902446528059	2367.0		
+claude-opus-5-5	6EWL	old	angles:orig	end_turn	30	0	12.422518524897779	875.0		
+claude-opus-5-5	6N2L	old	file_pdb:orig	end_turn	21	9	0.5878662944135131	6368.0	33.0	17142.0
+claude-opus-5-5	6N2L	old	file_pdb:moved	end_turn	29	9	0.7652676527188909	8709.0		
+claude-opus-5-5	6N2L	old	file_cif:orig	end_turn	30	25	0.21118355517457732	12677.0	37.0	18444.0
+claude-opus-5-5	6N2L	old	file_cif:moved	end_turn	18	5	1.0125469933726292	7169.0		
+claude-opus-5-5	6N2L	old	table:orig	end_turn	30	1	8.264849176973266	2120.0		
+claude-opus-5-5	6N2L	old	table:moved	end_turn	30	1	7.02907598426695	1339.0		
+claude-opus-5-5	6N2L	old	angles:orig	end_turn	30	2	1.8552931071993584	889.0		
+claude-opus-5-5	5XEF	old	file_pdb:orig	end_turn	10	3	2.5891339985728807	3353.0	33.0	20855.0
+claude-opus-5-5	5XEF	old	file_pdb:moved	end_turn	10	9	0.45001865283762366	3338.0		
+claude-opus-5-5	5XEF	old	file_cif:orig	end_turn	40	9	0.46459422773689585	21640.0	40.0	22967.0
+claude-opus-5-5	5XEF	old	file_cif:moved	end_turn	13	9	0.5727656543371824	6592.0		
+claude-opus-5-5	5XEF	old	table:orig	end_turn	30	2	1.6856282267745228	1292.0		
+claude-opus-5-5	5XEF	old	table:moved	end_turn	30	1	4.475963066634111	1370.0		
+claude-opus-5-5	5XEF	old	angles:orig	end_turn	30	3	3.679374502693663	880.0		
+claude-opus-5-5	6XAU	old	file_pdb:orig	end_turn	10	7	0.87206739323507	3425.0	36.0	19907.0
+claude-opus-5-5	6XAU	old	file_pdb:moved	end_turn	10	5	0.7565065331282855	3559.0		
+claude-opus-5-5	6XAU	old	file_cif:orig	end_turn	31	5	0.8947494199923467	15655.0	37.0	23939.0
+claude-opus-5-5	6XAU	old	file_cif:moved	end_turn	10	5	0.703880080572965	5055.0		
+claude-opus-5-5	6XAU	old	table:orig	end_turn	30	1	1.6657038804570845	1204.0		
+claude-opus-5-5	6XAU	old	table:moved	end_turn	30	1	8.151310586499301	1252.0		
+claude-opus-5-5	6XAU	old	angles:orig	end_turn	30	0	12.844896407757034	874.0		
+claude-opus-5-5	6LK7	old	file_pdb:orig	end_turn	19	8	0.5330477549361093	5887.0	35.0	17300.0
+claude-opus-5-5	6LK7	old	file_pdb:moved	end_turn	6	6	0.21405574680655443	2119.0		
+claude-opus-5-5	6LK7	old	file_cif:orig	end_turn	48	8	0.5414784409627382	23502.0	35.0	19052.0
+claude-opus-5-5	6LK7	old	file_cif:moved	end_turn	20	9	0.28779623423299594	9516.0		
+claude-opus-5-5	6LK7	old	table:orig	end_turn	30	0	5.4549934300520775	1286.0		
+claude-opus-5-5	6LK7	old	table:moved	end_turn	20	1	5.571780547218493	1823.0		
+claude-opus-5-5	6LK7	old	angles:orig	end_turn	30	9	0.6451496047380803	887.0		
+claude-opus-5-5	10UT	recent	file_pdb:orig	end_turn	10	2	7.599464490982754	2768.0	36.0	19828.0
+claude-opus-5-5	10UT	recent	file_pdb:moved	end_turn	14	2	6.709100618523794	4614.0		
+claude-opus-5-5	10UT	recent	file_cif:orig	max_tokens	68	2	6.288723334574032	32000.0	39.0	24346.0
+claude-opus-5-5	10UT	recent	file_cif:moved	end_turn	10	3	0.9754348214963342	5212.0		
+claude-opus-5-5	10UT	recent	table:orig	end_turn	30	1	8.025179544913636	1368.0		
+claude-opus-5-5	10UT	recent	table:moved	end_turn	30	1	6.7958950402364495	1381.0		
+claude-opus-5-5	10UT	recent	angles:orig	end_turn	30	1	7.353519479958341	874.0		
+claude-opus-5-5	10UV	recent	file_pdb:orig	end_turn	12	2	3.0752185556026688	3896.0	35.0	19749.0
+claude-opus-5-5	10UV	recent	file_pdb:moved	end_turn	4	2		1578.0		
+claude-opus-5-5	10UV	recent	file_cif:orig	end_turn	31	2	3.759557929300892	14481.0	37.0	23499.0
+claude-opus-5-5	10UV	recent	file_cif:moved	end_turn	30	2	3.667564451265579	13285.0		
+claude-opus-5-5	10UV	recent	table:orig	end_turn	30	1	9.560044958560818	1201.0		
+claude-opus-5-5	10UV	recent	table:moved	end_turn	30	2	4.837987284445248	1387.0		
+claude-opus-5-5	10UV	recent	angles:orig	end_turn	30	0	9.765286019555568	882.0		
+claude-opus-5-5	10UW	recent	file_pdb:orig	end_turn	10	5	0.3984759775994638	3306.0	36.0	19907.0
+claude-opus-5-5	10UW	recent	file_pdb:moved	end_turn	10	5	0.43785901412059036	3388.0		
+claude-opus-5-5	10UW	recent	file_cif:orig	end_turn	25	5	0.3625097203335405	10981.0	39.0	25199.0
+claude-opus-5-5	10UW	recent	file_cif:moved	end_turn	12	5	0.46209094681882973	7167.0		
+claude-opus-5-5	10UW	recent	table:orig	end_turn	30	2	1.7091859320958487	1209.0		
+claude-opus-5-5	10UW	recent	table:moved	end_turn	30	1	9.562891071045275	1378.0		
+claude-opus-5-5	10UW	recent	angles:orig	end_turn	30	3	4.046864070177639	878.0		
+claude-opus-5-5	23AA	recent	file_pdb:orig	end_turn	22	2	5.963345381491715	8102.0	36.0	21250.0
+claude-opus-5-5	23AA	recent	file_pdb:moved	end_turn	20	3	3.99532354266736	6546.0		
+claude-opus-5-5	23AA	recent	file_cif:orig	end_turn	60	2	5.902716480726109	27670.0	38.0	23671.0
+claude-opus-5-5	23AA	recent	file_cif:moved	end_turn	30	2	6.6907534455410085	13640.0		
+claude-opus-5-5	23AA	recent	table:orig	end_turn	30	1	6.013321448822216	1277.0		
+claude-opus-5-5	23AA	recent	table:moved	end_turn	30	2	6.176681139747823	1262.0		
+claude-opus-5-5	23AA	recent	angles:orig	end_turn	30	1	6.162410252048801	886.0		
+claude-opus-5-5	24BT	recent	file_pdb:orig	end_turn	30	15	0.43213787540041737	9496.0	36.0	18880.0
+claude-opus-5-5	24BT	recent	file_pdb:moved	end_turn	15	15	0.38916498593664406	4590.0		
+claude-opus-5-5	24BT	recent	file_cif:orig	end_turn	40	18	0.26260646796119647	18647.0	36.0	21031.0
+claude-opus-5-5	24BT	recent	file_cif:moved	end_turn	29	11	0.5525530615081437	13411.0		
+claude-opus-5-5	24BT	recent	table:orig	end_turn	30	1	7.950453124967768	1215.0		
+claude-opus-5-5	24BT	recent	table:moved	end_turn	30	4	1.3025384286055925	1345.0		
+claude-opus-5-5	24BT	recent	angles:orig	end_turn	30	12	0.2955054758289512	893.0		
+claude-opus-5-5	27JK	recent	file_pdb:orig	end_turn	13	2	3.1942001360606582	3894.0	35.0	18880.0
+claude-opus-5-5	27JK	recent	file_pdb:moved	end_turn	10	3	2.0036919763918326	2930.0		
+claude-opus-5-5	27JK	recent	file_cif:orig	end_turn	31	11	0.42925764342541406	15258.0	38.0	23421.0
+claude-opus-5-5	27JK	recent	file_cif:moved	end_turn	34	2	4.02680270710124	14373.0		
+claude-opus-5-5	27JK	recent	table:orig	end_turn	30	1	2.811383416124918	1323.0		
+claude-opus-5-5	27JK	recent	table:moved	end_turn	30	2	4.729496266021253	1291.0		
+claude-opus-5-5	27JK	recent	angles:orig	end_turn	30	0	10.143176831211267	877.0		
+claude-opus-5-5	31KJ	recent	file_pdb:orig	end_turn	10	2	5.200545906646769	3484.0	36.0	22672.0
+claude-opus-5-5	31KJ	recent	file_pdb:moved	end_turn	6	1	4.105189012659176	2043.0		
+claude-opus-5-5	31KJ	recent	file_cif:orig	end_turn	31	6	0.8658948443796305	14146.0	38.0	24681.0
+claude-opus-5-5	31KJ	recent	file_cif:moved	end_turn	22	1	5.92189076012099	9101.0		
+claude-opus-5-5	31KJ	recent	table:orig	end_turn	30	1	5.31380642031872	1284.0		
+claude-opus-5-5	31KJ	recent	table:moved	end_turn	30	1	3.78876529108556	1381.0		
+claude-opus-5-5	31KJ	recent	angles:orig	end_turn	30	0	7.769671931372221	887.0		
+claude-opus-5-5	32XB	recent	file_pdb:orig	end_turn	13	2	2.404229485786401	4588.0	35.0	20399.0
+claude-opus-5-5	32XB	recent	file_pdb:moved	end_turn	10	5	1.3496449935971602	3851.0		
+claude-opus-5-5	32XB	recent	file_cif:orig	end_turn	20	1	8.8118875243847	9989.0	38.0	23204.0
+claude-opus-5-5	32XB	recent	file_cif:moved	end_turn	30	1	2.3545855804807205	14271.0		
+claude-opus-5-5	32XB	recent	table:orig	end_turn	30	1	12.581983961760134	1360.0		
+claude-opus-5-5	32XB	recent	table:moved	end_turn	30	1	4.7896764129179275	1394.0		
+claude-opus-5-5	32XB	recent	angles:orig	end_turn	30	0	10.502528383822312	884.0		
+claude-opus-5-5	37TF	recent	file_pdb:orig	end_turn	10	10	0.4733745394462006	3839.0	35.0	19986.0
+claude-opus-5-5	37TF	recent	file_pdb:moved	end_turn	10	9	0.3313425716489486	3504.0		
+claude-opus-5-5	37TF	recent	file_cif:orig	end_turn	49	9	0.6065736472435036	24011.0	37.0	24287.0
+claude-opus-5-5	37TF	recent	file_cif:moved	end_turn	14	9	0.5775647070116041	6896.0		
+claude-opus-5-5	37TF	recent	table:orig	end_turn	30	3	2.0839931321053804	1411.0		
+claude-opus-5-5	37TF	recent	table:moved	end_turn	30	1	5.492529925104433	1335.0		
+claude-opus-5-5	37TF	recent	angles:orig	end_turn	30	3	1.6074453334255812	878.0		
+claude-opus-5-5	9NVT	recent	file_pdb:orig	end_turn	12	2	2.765904696691169	3971.0	35.0	17300.0
+claude-opus-5-5	9NVT	recent	file_pdb:moved	end_turn	30	1	4.407353440029708	10025.0		
+claude-opus-5-5	9NVT	recent	file_cif:orig	end_turn	30	2	2.268569468672454	14067.0	39.0	21461.0
+claude-opus-5-5	9NVT	recent	file_cif:moved	end_turn	30	1	6.836197051750439	13860.0		
+claude-opus-5-5	9NVT	recent	table:orig	end_turn	30	2	5.792070412681353	1264.0		
+claude-opus-5-5	9NVT	recent	table:moved	end_turn	30	2	5.198084701598237	1264.0		
+claude-opus-5-5	9NVT	recent	angles:orig	end_turn	30	1	5.217643020255858	883.0		
+claude-opus-5-5	9SMY	recent	file_pdb:orig	end_turn	11	11	0.2921311849316449	3833.0	36.0	19591.0
+claude-opus-5-5	9SMY	recent	file_pdb:moved	end_turn	11	11	0.14646209315387998	3672.0		
+claude-opus-5-5	9SMY	recent	file_cif:orig	end_turn	43	12	0.3293520470619896	20411.0	37.0	21575.0
+claude-opus-5-5	9SMY	recent	file_cif:moved	end_turn	40	10	0.26205567587212786	17587.0		
+claude-opus-5-5	9SMY	recent	table:orig	end_turn	30	2	2.123659547121769	1279.0		
+claude-opus-5-5	9SMY	recent	table:moved	end_turn	30	2	1.8703148789634234	1294.0		
+claude-opus-5-5	9SMY	recent	angles:orig	end_turn	30	12	0.20321344876108016	884.0		
+claude-opus-5-5	9T9Z	recent	file_pdb:orig	end_turn	10	3	1.744166172977095	3220.0	36.0	19520.0
+claude-opus-5-5	9T9Z	recent	file_pdb:moved	end_turn	10	4	1.1771364146928178	3249.0		
+claude-opus-5-5	9T9Z	recent	file_cif:orig	max_tokens	63	3	1.1464469581699528	32000.0	40.0	24699.0
+claude-opus-5-5	9T9Z	recent	file_cif:moved	end_turn	12	4	1.3260973174080661	5900.0		
+claude-opus-5-5	9T9Z	recent	table:orig	end_turn	30	1	9.113663800465016	1380.0		
+claude-opus-5-5	9T9Z	recent	table:moved	end_turn	30	1	9.413516464047191	1252.0		
+claude-opus-5-5	9T9Z	recent	angles:orig	end_turn	30	2	3.299090453909119	877.0		
+claude-opus-5-5	9TA8	recent	file_pdb:orig	end_turn	15	8	0.33296646729216733	9489.0	36.0	38946.0
+claude-opus-5-5	9TA8	recent	file_pdb:moved	end_turn	15	8	0.7034014641192032	9642.0		
+claude-opus-5-5	9TA8	recent	file_cif:orig	end_turn	11	8	0.29131428352412486	11721.0	40.0	47820.0
+claude-opus-5-5	9TA8	recent	file_cif:moved	end_turn	0	0		426.0		
+claude-opus-5-5	9TA8	recent	table:orig	end_turn	30	5	1.1883069379974958	1204.0		
+claude-opus-5-5	9TA8	recent	table:moved	end_turn	30	8	0.8499435055456352	1367.0		
+claude-opus-5-5	9TA8	recent	angles:orig	end_turn	30	8	0.4337866304304822	878.0		
+claude-opus-5-5	9WIA	recent	file_pdb:orig	end_turn	11	4	1.0495428258732502	3755.0	36.0	19986.0
+claude-opus-5-5	9WIA	recent	file_pdb:moved	end_turn	11	2	7.71712241023463	3499.0		
+claude-opus-5-5	9WIA	recent	file_cif:orig	max_tokens	78	3	2.2586248814971746	32000.0	37.0	22010.0
+claude-opus-5-5	9WIA	recent	file_cif:moved	end_turn	14	2	2.8597026880895706	6226.0		
+claude-opus-5-5	9WIA	recent	table:orig	end_turn	30	2	7.209883763456365	1271.0		
+claude-opus-5-5	9WIA	recent	table:moved	end_turn	30	2	1.9897897102393156	1289.0		
+claude-opus-5-5	9WIA	recent	angles:orig	end_turn	30	1	9.56039892099982	864.0		
+claude-opus-5-5	9WU0	recent	file_pdb:orig	end_turn	20	1	5.115518295849454	6375.0	35.0	18564.0
+claude-opus-5-5	9WU0	recent	file_pdb:moved	end_turn	10	1	3.6296518745983954	3472.0		
+claude-opus-5-5	9WU0	recent	file_cif:orig	end_turn	20	1	4.03352366216188	10383.0	36.0	22794.0
+claude-opus-5-5	9WU0	recent	file_cif:moved	end_turn	24	1	6.7964301696884615	12054.0		
+claude-opus-5-5	9WU0	recent	table:orig	end_turn	30	0	9.229381064585544	1266.0		
+claude-opus-5-5	9WU0	recent	table:moved	end_turn	30	1	7.193432524759947	1381.0		
+claude-opus-5-5	9WU0	recent	angles:orig	end_turn	30	1	6.57010772773242	878.0		
+claude-opus-5-5	9XBC	recent	file_pdb:orig	end_turn	14	6	0.2638056727102779	4682.0	36.0	19202.0
+claude-opus-5-5	9XBC	recent	file_pdb:moved	end_turn	20	6	0.25382595728301294	5757.0		
+claude-opus-5-5	9XBC	recent	file_cif:orig	max_tokens	70	6	0.1503412879342954	32000.0	38.0	21140.0
+claude-opus-5-5	9XBC	recent	file_cif:moved	end_turn	30	6	0.2648520452003047	14258.0		
+claude-opus-5-5	9XBC	recent	table:orig	end_turn	30	2	1.9258508005916966	1293.0		
+claude-opus-5-5	9XBC	recent	table:moved	end_turn	30	6	0.44556681376339097	1286.0		
+claude-opus-5-5	9XBC	recent	angles:orig	end_turn	30	6	0.2641182017608815	886.0		
+claude-opus-5-5	9XKC	recent	file_pdb:orig	end_turn	15	2	4.28469943428088	4833.0	36.0	19129.0
+claude-opus-5-5	9XKC	recent	file_pdb:moved	end_turn	12	2	4.3846284282130075	3705.0		
+claude-opus-5-5	9XKC	recent	file_cif:orig	end_turn	40	5	0.7742871450937752	19529.0	38.0	21053.0
+claude-opus-5-5	9XKC	recent	file_cif:moved	end_turn	20	3	1.8022580526220857	9064.0		
+claude-opus-5-5	9XKC	recent	table:orig	end_turn	30	1	8.595059991873715	1351.0		
+claude-opus-5-5	9XKC	recent	table:moved	end_turn	30	1	8.831041104800828	1201.0		
+claude-opus-5-5	9XKC	recent	angles:orig	end_turn	30	2	2.8815227641135586	894.0		
+claude-opus-5-5	9XPC	recent	file_pdb:orig	end_turn	6	2	3.7442163546422735	1827.0	35.0	19599.0
+claude-opus-5-5	9XPC	recent	file_pdb:moved	end_turn	11	2	3.709165343522739	3582.0		
+claude-opus-5-5	9XPC	recent	file_cif:orig	end_turn	18	2	3.688309284218602	8320.0	38.0	22294.0
+claude-opus-5-5	9XPC	recent	file_cif:moved	end_turn	10	2	3.756623212612749	5427.0		
+claude-opus-5-5	9XPC	recent	table:orig	end_turn	30	2	3.333972751977643	1297.0		
+claude-opus-5-5	9XPC	recent	table:moved	end_turn	30	2	3.530327685626797	1424.0		
+claude-opus-5-5	9XPC	recent	angles:orig	end_turn	30	2	4.1906687041994335	892.0		
+claude-opus-5-5	9XZ9	recent	file_pdb:orig	end_turn	14	1	3.3193611090900363	4641.0	35.0	22672.0
+claude-opus-5-5	9XZ9	recent	file_pdb:moved	end_turn	10	2	5.318894497953297	3478.0		
+claude-opus-5-5	9XZ9	recent	file_cif:orig	end_turn	40	6	0.9918354362101383	18087.0	36.0	24681.0
+claude-opus-5-5	9XZ9	recent	file_cif:moved	end_turn	27	2	4.897369357159588	13229.0		
+claude-opus-5-5	9XZ9	recent	table:orig	end_turn	30	2	5.422774493439653	1278.0		
+claude-opus-5-5	9XZ9	recent	table:moved	end_turn	30	1	5.7039838573139034	1287.0		
+claude-opus-5-5	9XZ9	recent	angles:orig	end_turn	30	0	11.411094002807431	908.0		
+claude-opus-5-5	9YMS	recent	file_pdb:orig	end_turn	10	3	1.611682528204564	3097.0	35.0	18722.0
+claude-opus-5-5	9YMS	recent	file_pdb:moved	end_turn	13	4	1.494938458063262	4187.0		
+claude-opus-5-5	9YMS	recent	file_cif:orig	end_turn	20	2	2.8430980392450516	9308.0	34.0	19433.0
+claude-opus-5-5	9YMS	recent	file_cif:moved	end_turn	14	3	1.8924224692041478	5737.0		
+claude-opus-5-5	9YMS	recent	table:orig	end_turn	30	1	9.848695066531304	1259.0		
+claude-opus-5-5	9YMS	recent	table:moved	end_turn	30	1	3.7316219065697225	1214.0		
+claude-opus-5-5	9YMS	recent	angles:orig	end_turn	30	1	7.719905934080073	887.0		
+claude-opus-5-5	9ZAP	recent	file_pdb:orig	end_turn	2	1		2087.0	35.0	49374.0
+claude-opus-5-5	9ZAP	recent	file_pdb:moved	end_turn	4	2		3250.0		
+claude-opus-5-5	9ZAP	recent	file_cif:orig	end_turn	22	5	0.8760895537110885	22382.0	36.0	61874.0
+claude-opus-5-5	9ZAP	recent	file_cif:moved	end_turn	10	2	4.3737527119279695	10911.0		
+claude-opus-5-5	9ZAP	recent	table:orig	end_turn	30	0	6.986343246466859	1283.0		
+claude-opus-5-5	9ZAP	recent	table:moved	end_turn	30	0	4.235313783995827	1366.0		
+claude-opus-5-5	9ZAP	recent	angles:orig	end_turn	30	0	11.16984256558647	892.0		
+claude-opus-5-5	9ZR2	recent	file_pdb:orig	end_turn	1	1		1311.0	35.0	42185.0
+claude-opus-5-5	9ZR2	recent	file_pdb:moved	end_turn	10	2	4.016749316037348	8058.0		
+claude-opus-5-5	9ZR2	recent	file_cif:orig	end_turn	0	0		1174.0	38.0	53399.0
+claude-opus-5-5	9ZR2	recent	file_cif:moved	end_turn	11	1	4.895953528135751	12667.0		
+claude-opus-5-5	9ZR2	recent	table:orig	end_turn	30	1	8.79295644749244	1372.0		
+claude-opus-5-5	9ZR2	recent	table:moved	end_turn	30	1	8.152173796222751	1343.0		
+claude-opus-5-5	9ZR2	recent	angles:orig	end_turn	30	0	7.598790045786761	882.0		
+gemini-4-carbon-or	1CRN	famous	file_pdb:orig	stop	26	1	5.483304102352919		35.0	14377.0
+gemini-4-carbon-or	1CRN	famous	file_pdb:moved	stop	26	2	4.478672498401484			
+gemini-4-carbon-or	1CRN	famous	file_cif:orig	stop	26	1	5.022695457949673		32.0	14377.0
+gemini-4-carbon-or	1CRN	famous	file_cif:moved	stop	26	2	3.6612904148455008			
+gemini-4-carbon-or	1CRN	famous	table:orig	stop	26	1	5.737765625978061			
+gemini-4-carbon-or	1CRN	famous	table:moved	stop	30	1	6.178635439060549			
+gemini-4-carbon-or	1CRN	famous	angles:orig	stop	26	2	3.7450748729066397			
+gemini-4-carbon-or	1UBQ	famous	file_pdb:orig	stop	30	1	6.466836583549724		32.0	19038.0
+gemini-4-carbon-or	1UBQ	famous	file_pdb:moved	stop	30	0	3.9627215492867394			
+gemini-4-carbon-or	1UBQ	famous	file_cif:orig	stop	30	2	2.8958474688013767		35.0	19761.0
+gemini-4-carbon-or	1UBQ	famous	file_cif:moved	stop	30	0	6.128102310374297			
+gemini-4-carbon-or	1UBQ	famous	table:orig	stop	30	1	7.195974227117295			
+gemini-4-carbon-or	1UBQ	famous	table:moved	stop	30	1	4.739605526435173			
+gemini-4-carbon-or	1UBQ	famous	angles:orig	stop	30	10	0.6075304518278097			
+gemini-4-carbon-or	4PTI	famous	file_pdb:orig	stop	38	1	6.104818014674047		33.0	19591.0
+gemini-4-carbon-or	4PTI	famous	file_pdb:moved	stop	30	1	5.605631563603568			
+gemini-4-carbon-or	4PTI	famous	file_cif:orig	stop	30	1	4.822179840713908		32.0	20335.0
+gemini-4-carbon-or	4PTI	famous	file_cif:moved	stop	30	1	4.102034267856071			
+gemini-4-carbon-or	4PTI	famous	table:orig	stop	30	0	5.266992823327915			
+gemini-4-carbon-or	4PTI	famous	table:moved	stop	30	1	6.99069740808356			
+gemini-4-carbon-or	4PTI	famous	angles:orig	stop	30	2	2.727148606331059			
+gemini-4-carbon-or	2LZM	famous	file_pdb:orig	stop	30	1	8.843068368303593		33.0	18090.0
+gemini-4-carbon-or	2LZM	famous	file_pdb:moved	stop	30	0	5.8353682690225614			
+gemini-4-carbon-or	2LZM	famous	file_cif:orig	stop	30	0	9.719919940805346		35.0	19464.0
+gemini-4-carbon-or	2LZM	famous	file_cif:moved	stop	30	1	8.793547140735718			
+gemini-4-carbon-or	2LZM	famous	table:orig	stop	30	0	6.562780951034478			
+gemini-4-carbon-or	2LZM	famous	table:moved	stop	30	0	5.453136435135294			
+gemini-4-carbon-or	2LZM	famous	angles:orig	stop	30	0	9.846017768288192			
+gemini-4-carbon-or	1LYZ	famous	file_pdb:orig	stop	30	0	7.728477018448278		33.0	19038.0
+gemini-4-carbon-or	1LYZ	famous	file_pdb:moved	stop	30	1	5.046505875558584			
+gemini-4-carbon-or	1LYZ	famous	file_cif:orig	stop	30	0	5.710075623017851		36.0	20484.0
+gemini-4-carbon-or	1LYZ	famous	file_cif:moved	stop	30	1	6.587400560063583			
+gemini-4-carbon-or	1LYZ	famous	table:orig	length	0	0				
+gemini-4-carbon-or	1LYZ	famous	table:moved	stop	30	1	4.707275814344914			
+gemini-4-carbon-or	1LYZ	famous	angles:orig	stop	30	1	2.273459128554081			
+gemini-4-carbon-or	1A6M	famous	file_pdb:orig	stop	30	0	4.4688073721542505		33.0	22040.0
+gemini-4-carbon-or	1A6M	famous	file_pdb:moved	stop	30	0	6.1864989926016865			
+gemini-4-carbon-or	1A6M	famous	file_cif:orig	stop	30	0	4.646513787568215		36.0	24272.0
+gemini-4-carbon-or	1A6M	famous	file_cif:moved	stop	30	1	4.668648714449224			
+gemini-4-carbon-or	1A6M	famous	table:orig	stop	30	0	5.277566900202926			
+gemini-4-carbon-or	1A6M	famous	table:moved	stop	30	0	7.604696519873642			
+gemini-4-carbon-or	1A6M	famous	angles:orig	stop	30	1	4.645267883901445			
+gemini-4-carbon-or	1PGA	famous	file_pdb:orig	stop	30	1	4.147048973678524		35.0	18643.0
+gemini-4-carbon-or	1PGA	famous	file_pdb:moved	stop	30	1	6.479576913621065			
+gemini-4-carbon-or	1PGA	famous	file_cif:orig	stop	30	1	3.833523765493863		35.0	19115.0
+gemini-4-carbon-or	1PGA	famous	file_cif:moved	stop	30	1	5.076203828387006			
+gemini-4-carbon-or	1PGA	famous	table:orig	stop	30	0	3.199505799812835			
+gemini-4-carbon-or	1PGA	famous	table:moved	stop	30	0	2.245900500270095			
+gemini-4-carbon-or	1PGA	famous	angles:orig	stop	30	2	5.425350543460431			
+gemini-4-carbon-or	1ENH	famous	file_pdb:orig	stop	30	1	6.9885191085731595		35.0	21171.0
+gemini-4-carbon-or	1ENH	famous	file_pdb:moved	stop	50	1	7.671132050333978			
+gemini-4-carbon-or	1ENH	famous	file_cif:orig	stop	30	1	4.036428878211205		36.0	22243.0
+gemini-4-carbon-or	1ENH	famous	file_cif:moved	stop	30	1	5.886906068185618			
+gemini-4-carbon-or	1ENH	famous	table:orig	stop	30	1	8.72541305688182			
+gemini-4-carbon-or	1ENH	famous	table:moved	stop	30	1	9.604931899479533			
+gemini-4-carbon-or	1ENH	famous	angles:orig	stop	30	1	7.284620273639551			
+gemini-4-carbon-or	4HHB	famous	file_pdb:orig	stop	30	1	2.5050148857490364		36.0	19907.0
+gemini-4-carbon-or	4HHB	famous	file_pdb:moved	stop	30	8	0.6584152027629007			
+gemini-4-carbon-or	4HHB	famous	file_cif:orig	stop	30	1	4.479922460324036		38.0	21923.0
+gemini-4-carbon-or	4HHB	famous	file_cif:moved	stop	30	1	2.285256215170004			
+gemini-4-carbon-or	4HHB	famous	table:orig	stop	30	0	6.53124754990984			
+gemini-4-carbon-or	4HHB	famous	table:moved	stop	30	1	7.749494350616286			
+gemini-4-carbon-or	4HHB	famous	angles:orig	stop	30	1	3.0372216662060025			
+gemini-4-carbon-or	6EVS	old	file_pdb:orig	stop	30	5	0.6765945985424371		36.0	20144.0
+gemini-4-carbon-or	6EVS	old	file_pdb:moved	stop	30	6	1.0061885059395774			
+gemini-4-carbon-or	6EVS	old	file_cif:orig	stop	30	9	0.7286871465695649		38.0	22184.0
+gemini-4-carbon-or	6EVS	old	file_cif:moved	stop	30	5	1.282903469345257			
+gemini-4-carbon-or	6EVS	old	table:orig	stop	30	1	4.5612917930021695			
+gemini-4-carbon-or	6EVS	old	table:moved	stop	30	3	2.245688949491286			
+gemini-4-carbon-or	6EVS	old	angles:orig	stop	30	5	0.30798834656927243			
+gemini-4-carbon-or	6KIL	old	file_pdb:orig	stop	32	4	0.8812188488684001		33.0	19907.0
+gemini-4-carbon-or	6KIL	old	file_pdb:moved	stop	30	4	1.1256515682448716			
+gemini-4-carbon-or	6KIL	old	file_cif:orig	stop	32	4	1.0036365258240012		34.0	23435.0
+gemini-4-carbon-or	6KIL	old	file_cif:moved	stop	30	4	1.5676015992316639			
+gemini-4-carbon-or	6KIL	old	table:orig	stop	30	4	1.6822219692011			
+gemini-4-carbon-or	6KIL	old	table:moved	stop	30	2	1.4898273974825265			
+gemini-4-carbon-or	6KIL	old	angles:orig	stop	30	4	1.1150098105591155			
+gemini-4-carbon-or	6QEK	old	file_pdb:orig	stop	30	2	6.172919801507099		35.0	19512.0
+gemini-4-carbon-or	6QEK	old	file_pdb:moved	stop	30	1	7.143951723291029			
+gemini-4-carbon-or	6QEK	old	file_cif:orig	stop	30	1	6.178520241432833		36.0	21241.0
+gemini-4-carbon-or	6QEK	old	file_cif:moved	stop	30	2	6.062112421780976			
+gemini-4-carbon-or	6QEK	old	table:orig	stop	30	0	6.927619715715609			
+gemini-4-carbon-or	6QEK	old	table:moved	stop	30	1	5.034126215828286			
+gemini-4-carbon-or	6QEK	old	angles:orig	stop	30	2	6.642495235690822			
+gemini-4-carbon-or	6VVM	old	file_pdb:orig	stop	30	6	1.0762654537515477		35.0	17458.0
+gemini-4-carbon-or	6VVM	old	file_pdb:moved	stop	30	2	1.1622479037026037			
+gemini-4-carbon-or	6VVM	old	file_cif:orig	stop	30	6	0.45143557069076545		38.0	21436.0
+gemini-4-carbon-or	6VVM	old	file_cif:moved	stop	30	7	0.6284790462875602			
+gemini-4-carbon-or	6VVM	old	table:orig	stop	30	2	1.8029032733178696			
+gemini-4-carbon-or	6VVM	old	table:moved	stop	30	2	3.0367821254817633			
+gemini-4-carbon-or	6VVM	old	angles:orig	stop	30	6	0.643436161622812			
+gemini-4-carbon-or	6FMB	old	file_pdb:orig	stop	30	4	2.3015256198878906		33.0	19433.0
+gemini-4-carbon-or	6FMB	old	file_pdb:moved	stop	30	3	1.3405113498106602			
+gemini-4-carbon-or	6FMB	old	file_cif:orig	stop	30	3	1.8849506161096632		35.0	20909.0
+gemini-4-carbon-or	6FMB	old	file_cif:moved	stop	30	5	1.2187064676164354			
+gemini-4-carbon-or	6FMB	old	table:orig	stop	30	1	3.630657232052948			
+gemini-4-carbon-or	6FMB	old	table:moved	stop	30	2	1.8914728651884274			
+gemini-4-carbon-or	6FMB	old	angles:orig	stop	30	4	0.945966418904792			
+gemini-4-carbon-or	7C1I	old	file_pdb:orig	stop	30	3	1.5791210751112967		35.0	22830.0
+gemini-4-carbon-or	7C1I	old	file_pdb:moved	stop	31	1	4.923153883602559			
+gemini-4-carbon-or	7C1I	old	file_cif:orig	stop	30	2	1.7045127515141096		37.0	25431.0
+gemini-4-carbon-or	7C1I	old	file_cif:moved	stop	30	1	4.09357921304742			
+gemini-4-carbon-or	7C1I	old	table:orig	stop	30	1	3.104711231218365			
+gemini-4-carbon-or	7C1I	old	table:moved	stop	30	1	3.895683655278815			
+gemini-4-carbon-or	7C1I	old	angles:orig	stop	30	1	6.056805212084361			
+gemini-4-carbon-or	6H8M	old	file_pdb:orig	stop	30	1	6.874973574837428		35.0	18801.0
+gemini-4-carbon-or	6H8M	old	file_pdb:moved	error	9	1	7.362226140796868			
+gemini-4-carbon-or	6H8M	old	file_cif:orig	stop	30	2	3.4941035407457655		37.0	20229.0
+gemini-4-carbon-or	6H8M	old	file_cif:moved	stop	30	2	3.3523492677963227			
+gemini-4-carbon-or	6H8M	old	table:orig	stop	30	0	7.550477628890166			
+gemini-4-carbon-or	6H8M	old	table:moved	stop	30	0	11.281321867243173			
+gemini-4-carbon-or	6H8M	old	angles:orig	stop	30	2	6.882519683288709			
+gemini-4-carbon-or	5N86	old	file_pdb:orig	stop	9	4	1.1359385926240535		36.0	38788.0
+gemini-4-carbon-or	5N86	old	file_pdb:moved	error	1	1				
+gemini-4-carbon-or	5N86	old	file_cif:orig	error	2	2			38.0	43698.0
+gemini-4-carbon-or	5N86	old	file_cif:moved	error	7	3	1.9509610688885721			
+gemini-4-carbon-or	5N86	old	table:orig	stop	30	2	2.3302729163454714			
+gemini-4-carbon-or	5N86	old	table:moved	stop	30	2	3.0421749948022443			
+gemini-4-carbon-or	5N86	old	angles:orig	stop	30	7	0.36877310051774587			
+gemini-4-carbon-or	6TNE	old	file_pdb:orig	stop	30	1	8.277043626917692		36.0	18090.0
+gemini-4-carbon-or	6TNE	old	file_pdb:moved	stop	40	3	1.4028834062947435			
+gemini-4-carbon-or	6TNE	old	file_cif:orig	error	0	0			37.0	19006.0
+gemini-4-carbon-or	6TNE	old	file_cif:moved	stop	30	3	1.6057446508328888			
+gemini-4-carbon-or	6TNE	old	table:orig	stop	30	2	5.21740736072217			
+gemini-4-carbon-or	6TNE	old	table:moved	stop	30	2	2.70879138745926			
+gemini-4-carbon-or	6TNE	old	angles:orig	stop	30	3	3.2482561649001624			
+gemini-4-carbon-or	6H24	old	file_pdb:orig	error	2	2			36.0	35707.0
+gemini-4-carbon-or	6H24	old	file_pdb:moved	error	1	1				
+gemini-4-carbon-or	6H24	old	file_cif:orig	error	6	0	2.352011888784003		35.0	40679.0
+gemini-4-carbon-or	6H24	old	file_cif:moved	error	4	4				
+gemini-4-carbon-or	6H24	old	table:orig	stop	30	1	5.484327602196899			
+gemini-4-carbon-or	6H24	old	table:moved	stop	30	0	5.2137277604772			
+gemini-4-carbon-or	6H24	old	angles:orig	stop	30	8	0.4809110874775987			
+gemini-4-carbon-or	6I0I	old	file_pdb:orig	stop	30	1	6.526371129236539		35.0	17300.0
+gemini-4-carbon-or	6I0I	old	file_pdb:moved	stop	31	1	4.788340088597749			
+gemini-4-carbon-or	6I0I	old	file_cif:orig	stop	30	1	3.5304393369801716		37.0	19052.0
+gemini-4-carbon-or	6I0I	old	file_cif:moved	stop	30	1	3.660069729612318			
+gemini-4-carbon-or	6I0I	old	table:orig	stop	30	0	4.629725549289853			
+gemini-4-carbon-or	6I0I	old	table:moved	stop	30	1	6.499783926867084			
+gemini-4-carbon-or	6I0I	old	angles:orig	stop	30	1	6.425810762949195			
+gemini-4-carbon-or	6C5D	old	file_pdb:orig	stop	30	1	5.525643933796046		35.0	19540.0
+gemini-4-carbon-or	6C5D	old	file_pdb:moved	stop	30	1	6.709760434040396			
+gemini-4-carbon-or	6C5D	old	file_cif:orig	stop	31	1	5.659204016047368		38.0	21735.0
+gemini-4-carbon-or	6C5D	old	file_cif:moved	stop	30	1	4.658106090620244			
+gemini-4-carbon-or	6C5D	old	table:orig	stop	30	1	4.9261624435403215			
+gemini-4-carbon-or	6C5D	old	table:moved	stop	30	1	4.757457477917201			
+gemini-4-carbon-or	6C5D	old	angles:orig	stop	30	2	5.696372952703794			
+gemini-4-carbon-or	7DJX	old	file_pdb:orig	stop	30	6	0.7556811346363261		35.0	18090.0
+gemini-4-carbon-or	7DJX	old	file_pdb:moved	stop	30	5	0.9547511645097699			
+gemini-4-carbon-or	7DJX	old	file_cif:orig	stop	30	3	1.2751389361613317		38.0	20151.0
+gemini-4-carbon-or	7DJX	old	file_cif:moved	stop	30	3	1.5686652985022878			
+gemini-4-carbon-or	7DJX	old	table:orig	stop	30	2	2.162613334404118			
+gemini-4-carbon-or	7DJX	old	table:moved	stop	30	2	4.798705500981997			
+gemini-4-carbon-or	7DJX	old	angles:orig	stop	30	5	0.7759515814601138			
+gemini-4-carbon-or	6HQ9	old	file_pdb:orig	stop	31	1	8.565617539494013		35.0	18722.0
+gemini-4-carbon-or	6HQ9	old	file_pdb:moved	stop	50	1	6.01732613654998			
+gemini-4-carbon-or	6HQ9	old	file_cif:orig	stop	30	1	7.082872829876879		36.0	19433.0
+gemini-4-carbon-or	6HQ9	old	file_cif:moved	stop	30	1	7.139861019748861			
+gemini-4-carbon-or	6HQ9	old	table:orig	stop	30	0	7.730909307102169			
+gemini-4-carbon-or	6HQ9	old	table:moved	stop	30	1	5.682707760626757			
+gemini-4-carbon-or	6HQ9	old	angles:orig	stop	30	1	7.24074701127459			
+gemini-4-carbon-or	6IF4	old	file_pdb:orig	stop	30	2	4.294932867539324		37.0	19196.0
+gemini-4-carbon-or	6IF4	old	file_pdb:moved	stop	30	1	7.41091906692527			
+gemini-4-carbon-or	6IF4	old	file_cif:orig	stop	30	1	4.803275760043642		37.0	20654.0
+gemini-4-carbon-or	6IF4	old	file_cif:moved	stop	30	2	5.307499043888493			
+gemini-4-carbon-or	6IF4	old	table:orig	stop	30	0	4.848913919934779			
+gemini-4-carbon-or	6IF4	old	table:moved	stop	30	0	7.888937919437431			
+gemini-4-carbon-or	6IF4	old	angles:orig	stop	30	0	6.043469671378749			
+gemini-4-carbon-or	6EWL	old	file_pdb:orig	stop	30	0	5.441745874848931		33.0	18880.0
+gemini-4-carbon-or	6EWL	old	file_pdb:moved	stop	30	1	7.765550563596003			
+gemini-4-carbon-or	6EWL	old	file_cif:orig	stop	33	0	5.267377887689965		35.0	20553.0
+gemini-4-carbon-or	6EWL	old	file_cif:moved	stop	30	1	7.044187180412782			
+gemini-4-carbon-or	6EWL	old	table:orig	stop	30	0	5.784418909130109			
+gemini-4-carbon-or	6EWL	old	table:moved	stop	30	0	9.231743053470112			
+gemini-4-carbon-or	6EWL	old	angles:orig	stop	30	1	7.3988447620642335			
+gemini-4-carbon-or	6N2L	old	file_pdb:orig	stop	30	1	5.037590627446118		33.0	17142.0
+gemini-4-carbon-or	6N2L	old	file_pdb:moved	stop	30	3	4.478696800680639			
+gemini-4-carbon-or	6N2L	old	file_cif:orig	stop	30	1	5.165069252693585		34.0	18444.0
+gemini-4-carbon-or	6N2L	old	file_cif:moved	stop	30	1	3.756644536223341			
+gemini-4-carbon-or	6N2L	old	table:orig	stop	30	0	3.705890668581316			
+gemini-4-carbon-or	6N2L	old	table:moved	stop	30	0	9.156333338076777			
+gemini-4-carbon-or	6N2L	old	angles:orig	stop	30	2	5.281289816430666			
+gemini-4-carbon-or	5XEF	old	file_pdb:orig	stop	30	6	0.7875245182607101		36.0	20855.0
+gemini-4-carbon-or	5XEF	old	file_pdb:moved	stop	30	7	0.8766585522244821			
+gemini-4-carbon-or	5XEF	old	file_cif:orig	stop	30	5	0.9682218716709988		38.0	22967.0
+gemini-4-carbon-or	5XEF	old	file_cif:moved	stop	30	9	0.7454301424663765			
+gemini-4-carbon-or	5XEF	old	table:orig	stop	30	3	1.3684437902464093			
+gemini-4-carbon-or	5XEF	old	table:moved	stop	30	3	1.8567634135619566			
+gemini-4-carbon-or	5XEF	old	angles:orig	stop	30	5	0.6279514668285164			
+gemini-4-carbon-or	6XAU	old	file_pdb:orig	stop	30	0	6.673563337615553		32.0	19907.0
+gemini-4-carbon-or	6XAU	old	file_pdb:moved	stop	40	1	11.202547087889265			
+gemini-4-carbon-or	6XAU	old	file_cif:orig	stop	30	2	5.978276555365752		37.0	23939.0
+gemini-4-carbon-or	6XAU	old	file_cif:moved	stop	30	0	5.7536942583464095			
+gemini-4-carbon-or	6XAU	old	table:orig	stop	30	1	5.730206726782018			
+gemini-4-carbon-or	6XAU	old	table:moved	stop	30	1	9.15484265557737			
+gemini-4-carbon-or	6XAU	old	angles:orig	stop	30	2	3.252124345273498			
+gemini-4-carbon-or	6LK7	old	file_pdb:orig	stop	30	1	2.0191274148275005		35.0	17300.0
+gemini-4-carbon-or	6LK7	old	file_pdb:moved	stop	30	2	4.208539605323187			
+gemini-4-carbon-or	6LK7	old	file_cif:orig	stop	30	4	1.126525630632024		36.0	19052.0
+gemini-4-carbon-or	6LK7	old	file_cif:moved	stop	30	2	5.038169967494799			
+gemini-4-carbon-or	6LK7	old	table:orig	stop	30	1	5.953775413668394			
+gemini-4-carbon-or	6LK7	old	table:moved	stop	30	1	7.05495610098026			
+gemini-4-carbon-or	6LK7	old	angles:orig	stop	30	8	0.5583573228641613			
+gemini-4-carbon-or	10UT	recent	file_pdb:orig	stop	30	2	6.865393800671697		35.0	19828.0
+gemini-4-carbon-or	10UT	recent	file_pdb:moved	stop	24	1	7.929247727555153			
+gemini-4-carbon-or	10UT	recent	file_cif:orig	stop	30	0	9.452550721564531		39.0	24346.0
+gemini-4-carbon-or	10UT	recent	file_cif:moved	stop	30	1	8.880695609593802			
+gemini-4-carbon-or	10UT	recent	table:orig	stop	30	1	5.810273181900547			
+gemini-4-carbon-or	10UT	recent	table:moved	stop	30	1	7.445339752086985			
+gemini-4-carbon-or	10UT	recent	angles:orig	stop	30	1	6.788920858350572			
+gemini-4-carbon-or	10UV	recent	file_pdb:orig	stop	50	2	5.396624040912708		36.0	19749.0
+gemini-4-carbon-or	10UV	recent	file_pdb:moved	stop	20	1	6.275045765959954			
+gemini-4-carbon-or	10UV	recent	file_cif:orig	stop	31	1	5.907255477404874		35.0	23499.0
+gemini-4-carbon-or	10UV	recent	file_cif:moved	stop	30	1	4.601684857254815			
+gemini-4-carbon-or	10UV	recent	table:orig	stop	30	1	5.039468186952479			
+gemini-4-carbon-or	10UV	recent	table:moved	stop	30	0	2.0565203140768675			
+gemini-4-carbon-or	10UV	recent	angles:orig	stop	30	1	6.368032084471001			
+gemini-4-carbon-or	10UW	recent	file_pdb:orig	stop	31	1	9.20333561849669		35.0	19907.0
+gemini-4-carbon-or	10UW	recent	file_pdb:moved	stop	3	3				
+gemini-4-carbon-or	10UW	recent	file_cif:orig	stop	30	1	9.185975304962279		39.0	25199.0
+gemini-4-carbon-or	10UW	recent	file_cif:moved	stop	30	4	2.2063367647811694			
+gemini-4-carbon-or	10UW	recent	table:orig	stop	30	1	9.41429524020963			
+gemini-4-carbon-or	10UW	recent	table:moved	stop	30	1	9.415649625456277			
+gemini-4-carbon-or	10UW	recent	angles:orig	stop	30	5	0.8058933428024166			
+gemini-4-carbon-or	23AA	recent	file_pdb:orig	stop	30	1	3.389434082163627		35.0	21250.0
+gemini-4-carbon-or	23AA	recent	file_pdb:moved	stop	30	1	6.642279952761851			
+gemini-4-carbon-or	23AA	recent	file_cif:orig	stop	30	1	8.434199674287656		37.0	23671.0
+gemini-4-carbon-or	23AA	recent	file_cif:moved	stop	30	2	6.234150609335127			
+gemini-4-carbon-or	23AA	recent	table:orig	stop	30	2	5.81160058329358			
+gemini-4-carbon-or	23AA	recent	table:moved	stop	30	2	6.1629951386734145			
+gemini-4-carbon-or	23AA	recent	angles:orig	stop	30	2	5.262695288434959			
+gemini-4-carbon-or	24BT	recent	file_pdb:orig	stop	30	8	0.41505331434782383		35.0	18880.0
+gemini-4-carbon-or	24BT	recent	file_pdb:moved	stop	30	10	0.44452720704659143			
+gemini-4-carbon-or	24BT	recent	file_cif:orig	stop	30	6	0.27297320916181184		37.0	21031.0
+gemini-4-carbon-or	24BT	recent	file_cif:moved	stop	30	8	0.4491477263590197			
+gemini-4-carbon-or	24BT	recent	table:orig	stop	30	1	4.6587217340241285			
+gemini-4-carbon-or	24BT	recent	table:moved	stop	30	1	6.085273862125051			
+gemini-4-carbon-or	24BT	recent	angles:orig	stop	30	11	0.3938904531547168			
+gemini-4-carbon-or	27JK	recent	file_pdb:orig	stop	31	1	4.2217816624329245		35.0	18880.0
+gemini-4-carbon-or	27JK	recent	file_pdb:moved	stop	14	1	3.875428985449427			
+gemini-4-carbon-or	27JK	recent	file_cif:orig	error	30	1	3.7014977300439442		39.0	23421.0
+gemini-4-carbon-or	27JK	recent	file_cif:moved	stop	30	1	6.015831782722285			
+gemini-4-carbon-or	27JK	recent	table:orig	stop	30	1	5.846377099142383			
+gemini-4-carbon-or	27JK	recent	table:moved	stop	30	1	9.930547084658187			
+gemini-4-carbon-or	27JK	recent	angles:orig	stop	30	3	2.902034785202399			
+gemini-4-carbon-or	31KJ	recent	file_pdb:orig	stop	30	1	2.9971354909490655		35.0	22672.0
+gemini-4-carbon-or	31KJ	recent	file_pdb:moved	stop	50	1	4.659854738369884			
+gemini-4-carbon-or	31KJ	recent	file_cif:orig	stop	30	1	6.9938434143170785		38.0	24681.0
+gemini-4-carbon-or	31KJ	recent	file_cif:moved	stop	30	1	5.4907118078977435			
+gemini-4-carbon-or	31KJ	recent	table:orig	stop	30	0	8.110025688712948			
+gemini-4-carbon-or	31KJ	recent	table:moved	stop	30	1	7.645831562295184			
+gemini-4-carbon-or	31KJ	recent	angles:orig	stop	30	1	8.069956162840949			
+gemini-4-carbon-or	32XB	recent	file_pdb:orig	stop	30	0	4.161788489277924		31.0	20399.0
+gemini-4-carbon-or	32XB	recent	file_pdb:moved	stop	30	1	8.264549419137461			
+gemini-4-carbon-or	32XB	recent	file_cif:orig	stop	30	2	5.953357952102725		38.0	23204.0
+gemini-4-carbon-or	32XB	recent	file_cif:moved	stop	30	1	9.863847690369546			
+gemini-4-carbon-or	32XB	recent	table:orig	stop	30	0	10.081157780630946			
+gemini-4-carbon-or	32XB	recent	table:moved	stop	30	2	5.429548175097949			
+gemini-4-carbon-or	32XB	recent	angles:orig	stop	30	1	8.457524541065647			
+gemini-4-carbon-or	37TF	recent	file_pdb:orig	stop	31	1	4.449846915321241		35.0	19986.0
+gemini-4-carbon-or	37TF	recent	file_pdb:moved	stop	40	1	3.143331628790724			
+gemini-4-carbon-or	37TF	recent	file_cif:orig	stop	30	2	3.295246644225503		37.0	24287.0
+gemini-4-carbon-or	37TF	recent	file_cif:moved	stop	30	0	6.668811720022704			
+gemini-4-carbon-or	37TF	recent	table:orig	stop	30	1	4.73675786555618			
+gemini-4-carbon-or	37TF	recent	table:moved	stop	30	0	2.5595158921743635			
+gemini-4-carbon-or	37TF	recent	angles:orig	stop	30	1	3.4899421954401197			
+gemini-4-carbon-or	9NVT	recent	file_pdb:orig	stop	30	1	5.303212400887397		35.0	17300.0
+gemini-4-carbon-or	9NVT	recent	file_pdb:moved	stop	30	1	5.240218833797298			
+gemini-4-carbon-or	9NVT	recent	file_cif:orig	stop	30	1	5.98647082112596		38.0	21461.0
+gemini-4-carbon-or	9NVT	recent	file_cif:moved	stop	30	2	5.89020757561168			
+gemini-4-carbon-or	9NVT	recent	table:orig	stop	30	2	5.573372576472834			
+gemini-4-carbon-or	9NVT	recent	table:moved	stop	30	2	4.879841161449228			
+gemini-4-carbon-or	9NVT	recent	angles:orig	stop	30	1	6.739023017174906			
+gemini-4-carbon-or	9SMY	recent	file_pdb:orig	stop	30	7	0.4474067886302661		36.0	19591.0
+gemini-4-carbon-or	9SMY	recent	file_pdb:moved	stop	30	8	0.4606594343512958			
+gemini-4-carbon-or	9SMY	recent	file_cif:orig	stop	30	8	0.7916259081321402		45.0	21575.0
+gemini-4-carbon-or	9SMY	recent	file_cif:moved	stop	30	7	0.7748715239543655			
+gemini-4-carbon-or	9SMY	recent	table:orig	stop	30	8	0.82188968899484			
+gemini-4-carbon-or	9SMY	recent	table:moved	stop	30	3	1.3362735386326032			
+gemini-4-carbon-or	9SMY	recent	angles:orig	stop	30	12	0.4359070582600609			
+gemini-4-carbon-or	9T9Z	recent	file_pdb:orig	stop	30	1	2.174260914219132		35.0	19520.0
+gemini-4-carbon-or	9T9Z	recent	file_pdb:moved	error	30	2	3.7990960359325356			
+gemini-4-carbon-or	9T9Z	recent	file_cif:orig	stop	30	1	7.882762643292459		39.0	24699.0
+gemini-4-carbon-or	9T9Z	recent	file_cif:moved	stop	30	2	5.794475343395976			
+gemini-4-carbon-or	9T9Z	recent	table:orig	stop	30	1	9.906226455023221			
+gemini-4-carbon-or	9T9Z	recent	table:moved	stop	30	1	12.083705216593916			
+gemini-4-carbon-or	9T9Z	recent	angles:orig	stop	30	3	1.9695651102391607			
+gemini-4-carbon-or	9TA8	recent	file_pdb:orig	stop	30	8	0.4782957792718309		36.0	38946.0
+gemini-4-carbon-or	9TA8	recent	file_pdb:moved	error	2	2				
+gemini-4-carbon-or	9TA8	recent	file_cif:orig	error	0	0			40.0	47820.0
+gemini-4-carbon-or	9TA8	recent	file_cif:moved	stop	30	5	0.8897507397255726			
+gemini-4-carbon-or	9TA8	recent	table:orig	stop	30	2	2.838381737499166			
+gemini-4-carbon-or	9TA8	recent	table:moved	stop	30	1	5.973663487458863			
+gemini-4-carbon-or	9TA8	recent	angles:orig	stop	30	8	0.6783583922211227			
+gemini-4-carbon-or	9WIA	recent	file_pdb:orig	stop	30	3	2.4929767614674825		36.0	19986.0
+gemini-4-carbon-or	9WIA	recent	file_pdb:moved	stop	40	2	5.74906466996122			
+gemini-4-carbon-or	9WIA	recent	file_cif:orig	stop	30	1	1.8025495043639026		36.0	22010.0
+gemini-4-carbon-or	9WIA	recent	file_cif:moved	stop	30	1	8.60140763444472			
+gemini-4-carbon-or	9WIA	recent	table:orig	stop	30	1	4.962283924965542			
+gemini-4-carbon-or	9WIA	recent	table:moved	stop	30	0	11.720347094679365			
+gemini-4-carbon-or	9WIA	recent	angles:orig	stop	30	2	3.177091977899985			
+gemini-4-carbon-or	9WU0	recent	file_pdb:orig	stop	5	2	7.793515678830164		33.0	18564.0
+gemini-4-carbon-or	9WU0	recent	file_pdb:moved	stop	70	1	6.120836074825419			
+gemini-4-carbon-or	9WU0	recent	file_cif:orig	stop	30	1	8.521266538457803		36.0	22794.0
+gemini-4-carbon-or	9WU0	recent	file_cif:moved	stop	30	1	8.964711276890053			
+gemini-4-carbon-or	9WU0	recent	table:orig	stop	30	0	8.860135951975119			
+gemini-4-carbon-or	9WU0	recent	table:moved	stop	30	0	7.473419480415515			
+gemini-4-carbon-or	9WU0	recent	angles:orig	stop	30	1	4.257693329064788			
+gemini-4-carbon-or	9XBC	recent	file_pdb:orig	stop	30	1	8.279657684605427		35.0	19202.0
+gemini-4-carbon-or	9XBC	recent	file_pdb:moved	stop	30	5	0.8401326670727307			
+gemini-4-carbon-or	9XBC	recent	file_cif:orig	stop	30	5	0.6059242562915037		37.0	21140.0
+gemini-4-carbon-or	9XBC	recent	file_cif:moved	stop	30	5	0.574814373612068			
+gemini-4-carbon-or	9XBC	recent	table:orig	stop	30	6	0.8666850526338452			
+gemini-4-carbon-or	9XBC	recent	table:moved	stop	30	1	5.4799701867599895			
+gemini-4-carbon-or	9XBC	recent	angles:orig	stop	30	6	0.2684233433566009			
+gemini-4-carbon-or	9XKC	recent	file_pdb:orig	stop	30	2	4.255037293707565		35.0	19129.0
+gemini-4-carbon-or	9XKC	recent	file_pdb:moved	stop	30	1	3.937969471689159			
+gemini-4-carbon-or	9XKC	recent	file_cif:orig	stop	30	1	10.827223841440485		37.0	21053.0
+gemini-4-carbon-or	9XKC	recent	file_cif:moved	stop	31	1	7.997283768067511			
+gemini-4-carbon-or	9XKC	recent	table:orig	stop	30	1	9.081463032245903			
+gemini-4-carbon-or	9XKC	recent	table:moved	stop	30	1	5.1740530135426015			
+gemini-4-carbon-or	9XKC	recent	angles:orig	stop	30	0	8.026852671197217			
+gemini-4-carbon-or	9XPC	recent	file_pdb:orig	stop	30	2	4.0729201809339175		35.0	19599.0
+gemini-4-carbon-or	9XPC	recent	file_pdb:moved	stop	30	2	3.5662860412749295			
+gemini-4-carbon-or	9XPC	recent	file_cif:orig	stop	30	2	4.147254929306799		36.0	22294.0
+gemini-4-carbon-or	9XPC	recent	file_cif:moved	stop	30	2	3.666175635197772			
+gemini-4-carbon-or	9XPC	recent	table:orig	stop	30	2	5.404257404659751			
+gemini-4-carbon-or	9XPC	recent	table:moved	stop	30	1	5.076356083772504			
+gemini-4-carbon-or	9XPC	recent	angles:orig	stop	30	2	4.138019046196805			
+gemini-4-carbon-or	9XZ9	recent	file_pdb:orig	stop	30	2	5.541407343196047		36.0	22672.0
+gemini-4-carbon-or	9XZ9	recent	file_pdb:moved	stop	30	1	6.32527814964291			
+gemini-4-carbon-or	9XZ9	recent	file_cif:orig	stop	30	0	6.931866506565766		36.0	24681.0
+gemini-4-carbon-or	9XZ9	recent	file_cif:moved	stop	30	1	7.7000276484798915			
+gemini-4-carbon-or	9XZ9	recent	table:orig	stop	30	0	8.259332444983194			
+gemini-4-carbon-or	9XZ9	recent	table:moved	stop	30	0	8.635813497176393			
+gemini-4-carbon-or	9XZ9	recent	angles:orig	stop	30	3	4.430590946898617			
+gemini-4-carbon-or	9YMS	recent	file_pdb:orig	error	0	0			0.0	18722.0
+gemini-4-carbon-or	9YMS	recent	file_pdb:moved	stop	30	1	8.807837973229935			
+gemini-4-carbon-or	9YMS	recent	file_cif:orig	error	1	1			34.0	19433.0
+gemini-4-carbon-or	9YMS	recent	file_cif:moved	stop	30	1	8.00502725494773			
+gemini-4-carbon-or	9YMS	recent	table:orig	stop	30	1	12.256120013081238			
+gemini-4-carbon-or	9YMS	recent	table:moved	stop	30	1	4.848043635402102			
+gemini-4-carbon-or	9YMS	recent	angles:orig	stop	30	3	2.264886907524655			
+gemini-4-carbon-or	9ZAP	recent	file_pdb:orig	stop	30	0	7.859461985660303		35.0	49374.0
+gemini-4-carbon-or	9ZAP	recent	file_pdb:moved	stop	30	2	1.8768687342004085			
+gemini-4-carbon-or	9ZAP	recent	file_cif:orig	error	1	0			36.0	61874.0
+gemini-4-carbon-or	9ZAP	recent	file_cif:moved	error	3	1				
+gemini-4-carbon-or	9ZAP	recent	table:orig	stop	30	1	8.233397534044204			
+gemini-4-carbon-or	9ZAP	recent	table:moved	stop	30	1	9.596087052813852			
+gemini-4-carbon-or	9ZAP	recent	angles:orig	stop	30	2	6.075733721171288			
+gemini-4-carbon-or	9ZR2	recent	file_pdb:orig	stop	30	0	9.719948724128063		33.0	42185.0
+gemini-4-carbon-or	9ZR2	recent	file_pdb:moved	error	0	0				
+gemini-4-carbon-or	9ZR2	recent	file_cif:orig	error	6	1	8.264423147661978		37.0	53399.0
+gemini-4-carbon-or	9ZR2	recent	file_cif:moved	error	2	1				
+gemini-4-carbon-or	9ZR2	recent	table:orig	stop	30	1	7.242317518045629			
+gemini-4-carbon-or	9ZR2	recent	table:moved	stop	30	0	7.115409848285344			
+gemini-4-carbon-or	9ZR2	recent	angles:orig	stop	30	0	7.798825948356679			
+gpt-6.2-sol	1CRN	famous	file_pdb:orig	completed	0	0		120.0	0.0	14377.0
+gpt-6.2-sol	1CRN	famous	file_pdb:moved	completed	0	0		56.0		
+gpt-6.2-sol	1CRN	famous	file_cif:orig	completed	0	0		82.0	0.0	14377.0
+gpt-6.2-sol	1CRN	famous	file_cif:moved	completed	0	0		140.0		
+gpt-6.2-sol	1CRN	famous	table:orig	completed	0	0		30.0		
+gpt-6.2-sol	1CRN	famous	table:moved	completed	0	0		24.0		
+gpt-6.2-sol	1CRN	famous	angles:orig	completed	26	7	0.7248339361885738	775.0		
+gpt-6.2-sol	1UBQ	famous	file_pdb:orig	completed	0	0		87.0	0.0	19038.0
+gpt-6.2-sol	1UBQ	famous	file_pdb:moved	completed	0	0		48.0		
+gpt-6.2-sol	1UBQ	famous	file_cif:orig	completed	0	0		57.0	0.0	19761.0
+gpt-6.2-sol	1UBQ	famous	file_cif:moved	completed	0	0		41.0		
+gpt-6.2-sol	1UBQ	famous	table:orig	completed	0	0		45.0		
+gpt-6.2-sol	1UBQ	famous	table:moved	completed	0	0		85.0		
+gpt-6.2-sol	1UBQ	famous	angles:orig	completed	30	1	4.991879523273722	862.0		
+gpt-6.2-sol	4PTI	famous	file_pdb:orig	completed	0	0		47.0	0.0	19591.0
+gpt-6.2-sol	4PTI	famous	file_pdb:moved	completed	0	0		46.0		
+gpt-6.2-sol	4PTI	famous	file_cif:orig	completed	0	0		47.0	0.0	20335.0
+gpt-6.2-sol	4PTI	famous	file_cif:moved	completed	0	0		57.0		
+gpt-6.2-sol	4PTI	famous	table:orig	completed	0	0		36.0		
+gpt-6.2-sol	4PTI	famous	table:moved	completed	0	0		44.0		
+gpt-6.2-sol	4PTI	famous	angles:orig	completed	0	0		158.0		
+gpt-6.2-sol	2LZM	famous	file_pdb:orig	completed	0	0		43.0	0.0	18090.0
+gpt-6.2-sol	2LZM	famous	file_pdb:moved	completed	0	0		45.0		
+gpt-6.2-sol	2LZM	famous	file_cif:orig	completed	0	0		75.0	0.0	19464.0
+gpt-6.2-sol	2LZM	famous	file_cif:moved	completed	0	0		56.0		
+gpt-6.2-sol	2LZM	famous	table:orig	completed	0	0		40.0		
+gpt-6.2-sol	2LZM	famous	table:moved	completed	0	0		48.0		
+gpt-6.2-sol	2LZM	famous	angles:orig	completed	0	0		64.0		
+gpt-6.2-sol	1LYZ	famous	file_pdb:orig	completed	0	0		55.0	0.0	19038.0
+gpt-6.2-sol	1LYZ	famous	file_pdb:moved	completed	0	0		84.0		
+gpt-6.2-sol	1LYZ	famous	file_cif:orig	completed	0	0		94.0	0.0	20484.0
+gpt-6.2-sol	1LYZ	famous	file_cif:moved	completed	0	0		47.0		
+gpt-6.2-sol	1LYZ	famous	table:orig	completed	30	0	6.529791631941893	1214.0		
+gpt-6.2-sol	1LYZ	famous	table:moved	completed	0	0		50.0		
+gpt-6.2-sol	1LYZ	famous	angles:orig	completed	30	1	8.473238383472456	892.0		
+gpt-6.2-sol	1A6M	famous	file_pdb:orig	completed	0	0		47.0	0.0	22040.0
+gpt-6.2-sol	1A6M	famous	file_pdb:moved	completed	0	0		114.0		
+gpt-6.2-sol	1A6M	famous	file_cif:orig	completed	0	0		56.0	0.0	24272.0
+gpt-6.2-sol	1A6M	famous	file_cif:moved	completed	0	0		87.0		
+gpt-6.2-sol	1A6M	famous	table:orig	completed	0	0		108.0		
+gpt-6.2-sol	1A6M	famous	table:moved	completed	0	0		49.0		
+gpt-6.2-sol	1A6M	famous	angles:orig	completed	0	0		46.0		
+gpt-6.2-sol	1PGA	famous	file_pdb:orig	completed	0	0		43.0	0.0	18643.0
+gpt-6.2-sol	1PGA	famous	file_pdb:moved	completed	0	0		44.0		
+gpt-6.2-sol	1PGA	famous	file_cif:orig	completed	0	0		47.0	0.0	19115.0
+gpt-6.2-sol	1PGA	famous	file_cif:moved	completed	0	0		53.0		
+gpt-6.2-sol	1PGA	famous	table:orig	completed	0	0		33.0		
+gpt-6.2-sol	1PGA	famous	table:moved	completed	30	1	2.8689769709258224	1205.0		
+gpt-6.2-sol	1PGA	famous	angles:orig	completed	30	1	5.767484158930612	865.0		
+gpt-6.2-sol	1ENH	famous	file_pdb:orig	completed	0	0		47.0	0.0	21171.0
+gpt-6.2-sol	1ENH	famous	file_pdb:moved	completed	0	0		41.0		
+gpt-6.2-sol	1ENH	famous	file_cif:orig	completed	0	0		44.0	0.0	22243.0
+gpt-6.2-sol	1ENH	famous	file_cif:moved	completed	0	0		56.0		
+gpt-6.2-sol	1ENH	famous	table:orig	completed	0	0		36.0		
+gpt-6.2-sol	1ENH	famous	table:moved	completed	0	0		36.0		
+gpt-6.2-sol	1ENH	famous	angles:orig	completed	30	1	9.13454288034624	830.0		
+gpt-6.2-sol	4HHB	famous	file_pdb:orig	completed	0	0		56.0	0.0	19907.0
+gpt-6.2-sol	4HHB	famous	file_pdb:moved	completed	0	0		43.0		
+gpt-6.2-sol	4HHB	famous	file_cif:orig	completed	0	0		78.0	0.0	21923.0
+gpt-6.2-sol	4HHB	famous	file_cif:moved	completed	0	0		90.0		
+gpt-6.2-sol	4HHB	famous	table:orig	completed	0	0		63.0		
+gpt-6.2-sol	4HHB	famous	table:moved	completed	0	0		38.0		
+gpt-6.2-sol	4HHB	famous	angles:orig	completed	30	0	5.861445643386764	869.0		
+gpt-6.2-sol	6EVS	old	file_pdb:orig	completed	0	0		50.0	0.0	20144.0
+gpt-6.2-sol	6EVS	old	file_pdb:moved	completed	0	0		45.0		
+gpt-6.2-sol	6EVS	old	file_cif:orig	completed	0	0		64.0	0.0	22184.0
+gpt-6.2-sol	6EVS	old	file_cif:moved	completed	0	0		51.0		
+gpt-6.2-sol	6EVS	old	table:orig	completed	0	0		53.0		
+gpt-6.2-sol	6EVS	old	table:moved	completed	0	0		35.0		
+gpt-6.2-sol	6EVS	old	angles:orig	completed	30	9	0.39274590026174516	830.0		
+gpt-6.2-sol	6KIL	old	file_pdb:orig	completed	0	0		57.0	0.0	19907.0
+gpt-6.2-sol	6KIL	old	file_pdb:moved	completed	0	0		64.0		
+gpt-6.2-sol	6KIL	old	file_cif:orig	completed	0	0		49.0	0.0	23435.0
+gpt-6.2-sol	6KIL	old	file_cif:moved	completed	0	0		47.0		
+gpt-6.2-sol	6KIL	old	table:orig	completed	0	0		59.0		
+gpt-6.2-sol	6KIL	old	table:moved	completed	0	0		35.0		
+gpt-6.2-sol	6KIL	old	angles:orig	completed	30	4	1.0200114602981163	830.0		
+gpt-6.2-sol	6QEK	old	file_pdb:orig	completed	0	0		47.0	0.0	19512.0
+gpt-6.2-sol	6QEK	old	file_pdb:moved	completed	0	0		35.0		
+gpt-6.2-sol	6QEK	old	file_cif:orig	completed	0	0		46.0	0.0	21241.0
+gpt-6.2-sol	6QEK	old	file_cif:moved	completed	0	0		49.0		
+gpt-6.2-sol	6QEK	old	table:orig	completed	0	0		45.0		
+gpt-6.2-sol	6QEK	old	table:moved	completed	0	0		42.0		
+gpt-6.2-sol	6QEK	old	angles:orig	completed	0	0		47.0		
+gpt-6.2-sol	6VVM	old	file_pdb:orig	completed	0	0		48.0	0.0	17458.0
+gpt-6.2-sol	6VVM	old	file_pdb:moved	completed	0	0		46.0		
+gpt-6.2-sol	6VVM	old	file_cif:orig	completed	0	0		55.0	0.0	21436.0
+gpt-6.2-sol	6VVM	old	file_cif:moved	completed	0	0		54.0		
+gpt-6.2-sol	6VVM	old	table:orig	completed	0	0		42.0		
+gpt-6.2-sol	6VVM	old	table:moved	completed	30	2	1.861001796190798	1173.0		
+gpt-6.2-sol	6VVM	old	angles:orig	completed	30	9	0.5138720761747013	848.0		
+gpt-6.2-sol	6FMB	old	file_pdb:orig	completed	0	0		42.0	0.0	19433.0
+gpt-6.2-sol	6FMB	old	file_pdb:moved	completed	0	0		42.0		
+gpt-6.2-sol	6FMB	old	file_cif:orig	completed	0	0		51.0	0.0	20909.0
+gpt-6.2-sol	6FMB	old	file_cif:moved	completed	0	0		51.0		
+gpt-6.2-sol	6FMB	old	table:orig	completed	0	0		25.0		
+gpt-6.2-sol	6FMB	old	table:moved	completed	0	0		48.0		
+gpt-6.2-sol	6FMB	old	angles:orig	completed	0	0		82.0		
+gpt-6.2-sol	7C1I	old	file_pdb:orig	completed	0	0		55.0	0.0	22830.0
+gpt-6.2-sol	7C1I	old	file_pdb:moved	completed	0	0		48.0		
+gpt-6.2-sol	7C1I	old	file_cif:orig	completed	0	0		47.0	0.0	25431.0
+gpt-6.2-sol	7C1I	old	file_cif:moved	completed	0	0		55.0		
+gpt-6.2-sol	7C1I	old	table:orig	completed	0	0		40.0		
+gpt-6.2-sol	7C1I	old	table:moved	completed	0	0		25.0		
+gpt-6.2-sol	7C1I	old	angles:orig	completed	0	0		45.0		
+gpt-6.2-sol	6H8M	old	file_pdb:orig	completed	0	0		47.0	0.0	18801.0
+gpt-6.2-sol	6H8M	old	file_pdb:moved	completed	0	0		48.0		
+gpt-6.2-sol	6H8M	old	file_cif:orig	completed	0	0		48.0	0.0	20229.0
+gpt-6.2-sol	6H8M	old	file_cif:moved	completed	0	0		53.0		
+gpt-6.2-sol	6H8M	old	table:orig	completed	0	0		22.0		
+gpt-6.2-sol	6H8M	old	table:moved	completed	0	0		36.0		
+gpt-6.2-sol	6H8M	old	angles:orig	completed	0	0		43.0		
+gpt-6.2-sol	5N86	old	file_pdb:orig	completed	0	0		45.0	0.0	38788.0
+gpt-6.2-sol	5N86	old	file_pdb:moved	completed	0	0		46.0		
+gpt-6.2-sol	5N86	old	file_cif:orig	completed	0	0		52.0	0.0	43698.0
+gpt-6.2-sol	5N86	old	file_cif:moved	completed	0	0		50.0		
+gpt-6.2-sol	5N86	old	table:orig	completed	0	0		38.0		
+gpt-6.2-sol	5N86	old	table:moved	completed	0	0		52.0		
+gpt-6.2-sol	5N86	old	angles:orig	completed	0	0		43.0		
+gpt-6.2-sol	6TNE	old	file_pdb:orig	completed	0	0		46.0	0.0	18090.0
+gpt-6.2-sol	6TNE	old	file_pdb:moved	completed	0	0		53.0		
+gpt-6.2-sol	6TNE	old	file_cif:orig	completed	0	0		49.0	0.0	19006.0
+gpt-6.2-sol	6TNE	old	file_cif:moved	completed	0	0		57.0		
+gpt-6.2-sol	6TNE	old	table:orig	completed	0	0		46.0		
+gpt-6.2-sol	6TNE	old	table:moved	completed	0	0		46.0		
+gpt-6.2-sol	6TNE	old	angles:orig	completed	0	0		48.0		
+gpt-6.2-sol	6H24	old	file_pdb:orig	completed	0	0		43.0	0.0	35707.0
+gpt-6.2-sol	6H24	old	file_pdb:moved	completed	0	0		45.0		
+gpt-6.2-sol	6H24	old	file_cif:orig	completed	0	0		56.0	0.0	40679.0
+gpt-6.2-sol	6H24	old	file_cif:moved	completed	0	0		48.0		
+gpt-6.2-sol	6H24	old	table:orig	completed	0	0		42.0		
+gpt-6.2-sol	6H24	old	table:moved	completed	0	0		47.0		
+gpt-6.2-sol	6H24	old	angles:orig	completed	30	8	0.49441962317791255	830.0		
+gpt-6.2-sol	6I0I	old	file_pdb:orig	completed	0	0		44.0	0.0	17300.0
+gpt-6.2-sol	6I0I	old	file_pdb:moved	completed	0	0		45.0		
+gpt-6.2-sol	6I0I	old	file_cif:orig	completed	0	0		50.0	0.0	19052.0
+gpt-6.2-sol	6I0I	old	file_cif:moved	completed	0	0		50.0		
+gpt-6.2-sol	6I0I	old	table:orig	completed	0	0		33.0		
+gpt-6.2-sol	6I0I	old	table:moved	completed	0	0		51.0		
+gpt-6.2-sol	6I0I	old	angles:orig	completed	0	0		38.0		
+gpt-6.2-sol	6C5D	old	file_pdb:orig	completed	0	0		54.0	0.0	19540.0
+gpt-6.2-sol	6C5D	old	file_pdb:moved	completed	0	0		50.0		
+gpt-6.2-sol	6C5D	old	file_cif:orig	completed	0	0		48.0	0.0	21735.0
+gpt-6.2-sol	6C5D	old	file_cif:moved	completed	0	0		62.0		
+gpt-6.2-sol	6C5D	old	table:orig	completed	0	0		37.0		
+gpt-6.2-sol	6C5D	old	table:moved	completed	0	0		37.0		
+gpt-6.2-sol	6C5D	old	angles:orig	completed	30	1	3.8087788526690396	829.0		
+gpt-6.2-sol	7DJX	old	file_pdb:orig	completed	0	0		46.0	0.0	18090.0
+gpt-6.2-sol	7DJX	old	file_pdb:moved	completed	0	0		46.0		
+gpt-6.2-sol	7DJX	old	file_cif:orig	completed	0	0		47.0	0.0	20151.0
+gpt-6.2-sol	7DJX	old	file_cif:moved	completed	0	0		52.0		
+gpt-6.2-sol	7DJX	old	table:orig	completed	0	0		44.0		
+gpt-6.2-sol	7DJX	old	table:moved	completed	0	0		48.0		
+gpt-6.2-sol	7DJX	old	angles:orig	completed	30	5	0.8872870119888162	859.0		
+gpt-6.2-sol	6HQ9	old	file_pdb:orig	completed	0	0		49.0	0.0	18722.0
+gpt-6.2-sol	6HQ9	old	file_pdb:moved	completed	0	0		50.0		
+gpt-6.2-sol	6HQ9	old	file_cif:orig	completed	0	0		48.0	0.0	19433.0
+gpt-6.2-sol	6HQ9	old	file_cif:moved	completed	0	0		50.0		
+gpt-6.2-sol	6HQ9	old	table:orig	completed	0	0		25.0		
+gpt-6.2-sol	6HQ9	old	table:moved	completed	0	0		53.0		
+gpt-6.2-sol	6HQ9	old	angles:orig	completed	0	0		60.0		
+gpt-6.2-sol	6IF4	old	file_pdb:orig	completed	0	0		41.0	0.0	19196.0
+gpt-6.2-sol	6IF4	old	file_pdb:moved	completed	0	0		46.0		
+gpt-6.2-sol	6IF4	old	file_cif:orig	completed	0	0		49.0	0.0	20654.0
+gpt-6.2-sol	6IF4	old	file_cif:moved	completed	0	0		48.0		
+gpt-6.2-sol	6IF4	old	table:orig	completed	0	0		61.0		
+gpt-6.2-sol	6IF4	old	table:moved	completed	0	0		32.0		
+gpt-6.2-sol	6IF4	old	angles:orig	completed	0	0		47.0		
+gpt-6.2-sol	6EWL	old	file_pdb:orig	completed	0	0		56.0	0.0	18880.0
+gpt-6.2-sol	6EWL	old	file_pdb:moved	completed	0	0		47.0		
+gpt-6.2-sol	6EWL	old	file_cif:orig	completed	0	0		53.0	0.0	20553.0
+gpt-6.2-sol	6EWL	old	file_cif:moved	completed	0	0		48.0		
+gpt-6.2-sol	6EWL	old	table:orig	completed	0	0		46.0		
+gpt-6.2-sol	6EWL	old	table:moved	completed	0	0		33.0		
+gpt-6.2-sol	6EWL	old	angles:orig	completed	0	0		55.0		
+gpt-6.2-sol	6N2L	old	file_pdb:orig	completed	0	0		37.0	0.0	17142.0
+gpt-6.2-sol	6N2L	old	file_pdb:moved	completed	0	0		45.0		
+gpt-6.2-sol	6N2L	old	file_cif:orig	completed	0	0		48.0	0.0	18444.0
+gpt-6.2-sol	6N2L	old	file_cif:moved	completed	0	0		66.0		
+gpt-6.2-sol	6N2L	old	table:orig	completed	0	0		24.0		
+gpt-6.2-sol	6N2L	old	table:moved	completed	0	0		25.0		
+gpt-6.2-sol	6N2L	old	angles:orig	completed	0	0		41.0		
+gpt-6.2-sol	5XEF	old	file_pdb:orig	completed	0	0		53.0	0.0	20855.0
+gpt-6.2-sol	5XEF	old	file_pdb:moved	completed	0	0		55.0		
+gpt-6.2-sol	5XEF	old	file_cif:orig	completed	0	0		48.0	0.0	22967.0
+gpt-6.2-sol	5XEF	old	file_cif:moved	completed	0	0		48.0		
+gpt-6.2-sol	5XEF	old	table:orig	completed	0	0		50.0		
+gpt-6.2-sol	5XEF	old	table:moved	completed	0	0		55.0		
+gpt-6.2-sol	5XEF	old	angles:orig	completed	0	0		49.0		
+gpt-6.2-sol	6XAU	old	file_pdb:orig	completed	0	0		46.0	0.0	19907.0
+gpt-6.2-sol	6XAU	old	file_pdb:moved	completed	0	0		43.0		
+gpt-6.2-sol	6XAU	old	file_cif:orig	completed	0	0		51.0	0.0	23939.0
+gpt-6.2-sol	6XAU	old	file_cif:moved	completed	0	0		45.0		
+gpt-6.2-sol	6XAU	old	table:orig	completed	0	0		24.0		
+gpt-6.2-sol	6XAU	old	table:moved	completed	0	0		41.0		
+gpt-6.2-sol	6XAU	old	angles:orig	completed	30	0	7.3814662665703565	830.0		
+gpt-6.2-sol	6LK7	old	file_pdb:orig	completed	0	0		49.0	0.0	17300.0
+gpt-6.2-sol	6LK7	old	file_pdb:moved	completed	0	0		48.0		
+gpt-6.2-sol	6LK7	old	file_cif:orig	completed	0	0		49.0	0.0	19052.0
+gpt-6.2-sol	6LK7	old	file_cif:moved	completed	0	0		51.0		
+gpt-6.2-sol	6LK7	old	table:orig	completed	0	0		48.0		
+gpt-6.2-sol	6LK7	old	table:moved	completed	0	0		32.0		
+gpt-6.2-sol	6LK7	old	angles:orig	completed	30	8	0.6117717461187173	842.0		
+gpt-6.2-sol	10UT	recent	file_pdb:orig	completed	0	0		44.0	0.0	19828.0
+gpt-6.2-sol	10UT	recent	file_pdb:moved	completed	0	0		51.0		
+gpt-6.2-sol	10UT	recent	file_cif:orig	completed	0	0		55.0	0.0	24346.0
+gpt-6.2-sol	10UT	recent	file_cif:moved	completed	0	0		44.0		
+gpt-6.2-sol	10UT	recent	table:orig	completed	0	0		68.0		
+gpt-6.2-sol	10UT	recent	table:moved	completed	0	0		54.0		
+gpt-6.2-sol	10UT	recent	angles:orig	completed	30	2	7.190428103017082	829.0		
+gpt-6.2-sol	10UV	recent	file_pdb:orig	completed	0	0		48.0	0.0	19749.0
+gpt-6.2-sol	10UV	recent	file_pdb:moved	completed	0	0		48.0		
+gpt-6.2-sol	10UV	recent	file_cif:orig	completed	0	0		74.0	0.0	23499.0
+gpt-6.2-sol	10UV	recent	file_cif:moved	completed	0	0		49.0		
+gpt-6.2-sol	10UV	recent	table:orig	completed	0	0		57.0		
+gpt-6.2-sol	10UV	recent	table:moved	completed	0	0		41.0		
+gpt-6.2-sol	10UV	recent	angles:orig	completed	30	2	6.054837073033927	829.0		
+gpt-6.2-sol	10UW	recent	file_pdb:orig	completed	0	0		47.0	0.0	19907.0
+gpt-6.2-sol	10UW	recent	file_pdb:moved	completed	0	0		44.0		
+gpt-6.2-sol	10UW	recent	file_cif:orig	completed	0	0		47.0	0.0	25199.0
+gpt-6.2-sol	10UW	recent	file_cif:moved	completed	0	0		50.0		
+gpt-6.2-sol	10UW	recent	table:orig	completed	0	0		42.0		
+gpt-6.2-sol	10UW	recent	table:moved	completed	0	0		35.0		
+gpt-6.2-sol	10UW	recent	angles:orig	completed	0	0		55.0		
+gpt-6.2-sol	23AA	recent	file_pdb:orig	completed	0	0		42.0	0.0	21250.0
+gpt-6.2-sol	23AA	recent	file_pdb:moved	completed	0	0		43.0		
+gpt-6.2-sol	23AA	recent	file_cif:orig	completed	0	0		51.0	0.0	23671.0
+gpt-6.2-sol	23AA	recent	file_cif:moved	completed	0	0		56.0		
+gpt-6.2-sol	23AA	recent	table:orig	completed	0	0		22.0		
+gpt-6.2-sol	23AA	recent	table:moved	completed	0	0		43.0		
+gpt-6.2-sol	23AA	recent	angles:orig	completed	0	0		34.0		
+gpt-6.2-sol	24BT	recent	file_pdb:orig	completed	0	0		42.0	0.0	18880.0
+gpt-6.2-sol	24BT	recent	file_pdb:moved	completed	0	0		60.0		
+gpt-6.2-sol	24BT	recent	file_cif:orig	completed	0	0		54.0	0.0	21031.0
+gpt-6.2-sol	24BT	recent	file_cif:moved	completed	0	0		55.0		
+gpt-6.2-sol	24BT	recent	table:orig	completed	0	0		56.0		
+gpt-6.2-sol	24BT	recent	table:moved	completed	0	0		25.0		
+gpt-6.2-sol	24BT	recent	angles:orig	completed	0	0		24.0		
+gpt-6.2-sol	27JK	recent	file_pdb:orig	completed	0	0		45.0	0.0	18880.0
+gpt-6.2-sol	27JK	recent	file_pdb:moved	completed	0	0		51.0		
+gpt-6.2-sol	27JK	recent	file_cif:orig	completed	0	0		47.0	0.0	23421.0
+gpt-6.2-sol	27JK	recent	file_cif:moved	completed	0	0		44.0		
+gpt-6.2-sol	27JK	recent	table:orig	completed	0	0		51.0		
+gpt-6.2-sol	27JK	recent	table:moved	completed	0	0		40.0		
+gpt-6.2-sol	27JK	recent	angles:orig	completed	0	0		47.0		
+gpt-6.2-sol	31KJ	recent	file_pdb:orig	completed	0	0		48.0	0.0	22672.0
+gpt-6.2-sol	31KJ	recent	file_pdb:moved	completed	0	0		47.0		
+gpt-6.2-sol	31KJ	recent	file_cif:orig	completed	0	0		48.0	0.0	24681.0
+gpt-6.2-sol	31KJ	recent	file_cif:moved	completed	0	0		53.0		
+gpt-6.2-sol	31KJ	recent	table:orig	completed	0	0		48.0		
+gpt-6.2-sol	31KJ	recent	table:moved	completed	0	0		40.0		
+gpt-6.2-sol	31KJ	recent	angles:orig	completed	0	0		51.0		
+gpt-6.2-sol	32XB	recent	file_pdb:orig	completed	0	0		61.0	0.0	20399.0
+gpt-6.2-sol	32XB	recent	file_pdb:moved	completed	0	0		52.0		
+gpt-6.2-sol	32XB	recent	file_cif:orig	completed	0	0		51.0	0.0	23204.0
+gpt-6.2-sol	32XB	recent	file_cif:moved	completed	0	0		52.0		
+gpt-6.2-sol	32XB	recent	table:orig	completed	0	0		51.0		
+gpt-6.2-sol	32XB	recent	table:moved	completed	0	0		24.0		
+gpt-6.2-sol	32XB	recent	angles:orig	completed	0	0		42.0		
+gpt-6.2-sol	37TF	recent	file_pdb:orig	completed	0	0		46.0	0.0	19986.0
+gpt-6.2-sol	37TF	recent	file_pdb:moved	completed	0	0		47.0		
+gpt-6.2-sol	37TF	recent	file_cif:orig	completed	0	0		50.0	0.0	24287.0
+gpt-6.2-sol	37TF	recent	file_cif:moved	completed	0	0		53.0		
+gpt-6.2-sol	37TF	recent	table:orig	completed	0	0		53.0		
+gpt-6.2-sol	37TF	recent	table:moved	completed	0	0		55.0		
+gpt-6.2-sol	37TF	recent	angles:orig	completed	0	0		62.0		
+gpt-6.2-sol	9NVT	recent	file_pdb:orig	completed	0	0		41.0	0.0	17300.0
+gpt-6.2-sol	9NVT	recent	file_pdb:moved	completed	0	0		45.0		
+gpt-6.2-sol	9NVT	recent	file_cif:orig	completed	0	0		49.0	0.0	21461.0
+gpt-6.2-sol	9NVT	recent	file_cif:moved	completed	0	0		58.0		
+gpt-6.2-sol	9NVT	recent	table:orig	completed	0	0		35.0		
+gpt-6.2-sol	9NVT	recent	table:moved	completed	0	0		33.0		
+gpt-6.2-sol	9NVT	recent	angles:orig	completed	0	0		39.0		
+gpt-6.2-sol	9SMY	recent	file_pdb:orig	completed	0	0		49.0	0.0	19591.0
+gpt-6.2-sol	9SMY	recent	file_pdb:moved	completed	0	0		51.0		
+gpt-6.2-sol	9SMY	recent	file_cif:orig	completed	0	0		49.0	0.0	21575.0
+gpt-6.2-sol	9SMY	recent	file_cif:moved	completed	0	0		47.0		
+gpt-6.2-sol	9SMY	recent	table:orig	completed	0	0		45.0		
+gpt-6.2-sol	9SMY	recent	table:moved	completed	0	0		64.0		
+gpt-6.2-sol	9SMY	recent	angles:orig	completed	0	0		41.0		
+gpt-6.2-sol	9T9Z	recent	file_pdb:orig	completed	0	0		41.0	0.0	19520.0
+gpt-6.2-sol	9T9Z	recent	file_pdb:moved	completed	0	0		47.0		
+gpt-6.2-sol	9T9Z	recent	file_cif:orig	completed	0	0		56.0	0.0	24699.0
+gpt-6.2-sol	9T9Z	recent	file_cif:moved	completed	0	0		49.0		
+gpt-6.2-sol	9T9Z	recent	table:orig	completed	0	0		49.0		
+gpt-6.2-sol	9T9Z	recent	table:moved	completed	0	0		47.0		
+gpt-6.2-sol	9T9Z	recent	angles:orig	completed	0	0		87.0		
+gpt-6.2-sol	9TA8	recent	file_pdb:orig	completed	0	0		47.0	0.0	38946.0
+gpt-6.2-sol	9TA8	recent	file_pdb:moved	completed	0	0		44.0		
+gpt-6.2-sol	9TA8	recent	file_cif:orig	completed	0	0		51.0	0.0	47820.0
+gpt-6.2-sol	9TA8	recent	file_cif:moved	completed	0	0		59.0		
+gpt-6.2-sol	9TA8	recent	table:orig	completed	0	0		40.0		
+gpt-6.2-sol	9TA8	recent	table:moved	completed	0	0		41.0		
+gpt-6.2-sol	9TA8	recent	angles:orig	completed	30	8	0.41400639529831534	830.0		
+gpt-6.2-sol	9WIA	recent	file_pdb:orig	completed	0	0		38.0	0.0	19986.0
+gpt-6.2-sol	9WIA	recent	file_pdb:moved	completed	0	0		47.0		
+gpt-6.2-sol	9WIA	recent	file_cif:orig	completed	0	0		54.0	0.0	22010.0
+gpt-6.2-sol	9WIA	recent	file_cif:moved	completed	0	0		55.0		
+gpt-6.2-sol	9WIA	recent	table:orig	completed	0	0		39.0		
+gpt-6.2-sol	9WIA	recent	table:moved	completed	0	0		53.0		
+gpt-6.2-sol	9WIA	recent	angles:orig	completed	30	1	2.203081414753045	829.0		
+gpt-6.2-sol	9WU0	recent	file_pdb:orig	completed	0	0		49.0	0.0	18564.0
+gpt-6.2-sol	9WU0	recent	file_pdb:moved	completed	0	0		43.0		
+gpt-6.2-sol	9WU0	recent	file_cif:orig	completed	0	0		51.0	0.0	22794.0
+gpt-6.2-sol	9WU0	recent	file_cif:moved	completed	0	0		57.0		
+gpt-6.2-sol	9WU0	recent	table:orig	completed	0	0		47.0		
+gpt-6.2-sol	9WU0	recent	table:moved	completed	0	0		34.0		
+gpt-6.2-sol	9WU0	recent	angles:orig	completed	0	0		38.0		
+gpt-6.2-sol	9XBC	recent	file_pdb:orig	completed	0	0		57.0	0.0	19202.0
+gpt-6.2-sol	9XBC	recent	file_pdb:moved	completed	0	0		40.0		
+gpt-6.2-sol	9XBC	recent	file_cif:orig	completed	0	0		46.0	0.0	21140.0
+gpt-6.2-sol	9XBC	recent	file_cif:moved	completed	0	0		44.0		
+gpt-6.2-sol	9XBC	recent	table:orig	completed	0	0		32.0		
+gpt-6.2-sol	9XBC	recent	table:moved	completed	0	0		49.0		
+gpt-6.2-sol	9XBC	recent	angles:orig	completed	0	0		50.0		
+gpt-6.2-sol	9XKC	recent	file_pdb:orig	completed	0	0		49.0	0.0	19129.0
+gpt-6.2-sol	9XKC	recent	file_pdb:moved	completed	0	0		47.0		
+gpt-6.2-sol	9XKC	recent	file_cif:orig	completed	0	0		48.0	0.0	21053.0
+gpt-6.2-sol	9XKC	recent	file_cif:moved	completed	0	0		49.0		
+gpt-6.2-sol	9XKC	recent	table:orig	completed	0	0		46.0		
+gpt-6.2-sol	9XKC	recent	table:moved	completed	0	0		25.0		
+gpt-6.2-sol	9XKC	recent	angles:orig	completed	0	0		56.0		
+gpt-6.2-sol	9XPC	recent	file_pdb:orig	completed	0	0		46.0	0.0	19599.0
+gpt-6.2-sol	9XPC	recent	file_pdb:moved	completed	0	0		46.0		
+gpt-6.2-sol	9XPC	recent	file_cif:orig	completed	0	0		48.0	0.0	22294.0
+gpt-6.2-sol	9XPC	recent	file_cif:moved	completed	0	0		46.0		
+gpt-6.2-sol	9XPC	recent	table:orig	completed	0	0		42.0		
+gpt-6.2-sol	9XPC	recent	table:moved	completed	0	0		45.0		
+gpt-6.2-sol	9XPC	recent	angles:orig	completed	30	2	4.0485960516208035	830.0		
+gpt-6.2-sol	9XZ9	recent	file_pdb:orig	completed	0	0		47.0	0.0	22672.0
+gpt-6.2-sol	9XZ9	recent	file_pdb:moved	completed	0	0		51.0		
+gpt-6.2-sol	9XZ9	recent	file_cif:orig	completed	0	0		48.0	0.0	24681.0
+gpt-6.2-sol	9XZ9	recent	file_cif:moved	completed	0	0		54.0		
+gpt-6.2-sol	9XZ9	recent	table:orig	completed	0	0		25.0		
+gpt-6.2-sol	9XZ9	recent	table:moved	completed	0	0		32.0		
+gpt-6.2-sol	9XZ9	recent	angles:orig	completed	0	0		38.0		
+gpt-6.2-sol	9YMS	recent	file_pdb:orig	completed	0	0		44.0	0.0	18722.0
+gpt-6.2-sol	9YMS	recent	file_pdb:moved	completed	0	0		46.0		
+gpt-6.2-sol	9YMS	recent	file_cif:orig	completed	0	0		55.0	0.0	19433.0
+gpt-6.2-sol	9YMS	recent	file_cif:moved	completed	0	0		44.0		
+gpt-6.2-sol	9YMS	recent	table:orig	completed	0	0		39.0		
+gpt-6.2-sol	9YMS	recent	table:moved	completed	0	0		25.0		
+gpt-6.2-sol	9YMS	recent	angles:orig	completed	0	0		41.0		
+gpt-6.2-sol	9ZAP	recent	file_pdb:orig	completed	0	0		47.0	0.0	49374.0
+gpt-6.2-sol	9ZAP	recent	file_pdb:moved	completed	0	0		43.0		
+gpt-6.2-sol	9ZAP	recent	file_cif:orig	completed	0	0		49.0	0.0	61874.0
+gpt-6.2-sol	9ZAP	recent	file_cif:moved	completed	0	0		50.0		
+gpt-6.2-sol	9ZAP	recent	table:orig	completed	0	0		47.0		
+gpt-6.2-sol	9ZAP	recent	table:moved	completed	0	0		35.0		
+gpt-6.2-sol	9ZAP	recent	angles:orig	completed	0	0		23.0		
+gpt-6.2-sol	9ZR2	recent	file_pdb:orig	completed	0	0		41.0	0.0	42185.0
+gpt-6.2-sol	9ZR2	recent	file_pdb:moved	completed	0	0		42.0		
+gpt-6.2-sol	9ZR2	recent	file_cif:orig	completed	0	0		46.0	0.0	53399.0
+gpt-6.2-sol	9ZR2	recent	file_cif:moved	completed	0	0		63.0		
+gpt-6.2-sol	9ZR2	recent	table:orig	completed	0	0		49.0		
+gpt-6.2-sol	9ZR2	recent	table:moved	completed	0	0		52.0		
+gpt-6.2-sol	9ZR2	recent	angles:orig	completed	0	0		46.0		
+muse-spark-1.3	1CRN	famous	file_pdb:orig	stop	26	1	6.771797714846864		35.0	14377.0
+muse-spark-1.3	1CRN	famous	file_pdb:moved	stop	26	0	15.068699624727165			
+muse-spark-1.3	1CRN	famous	file_cif:orig	stop	26	0	6.807765331366758		32.0	14377.0
+muse-spark-1.3	1CRN	famous	file_cif:moved	stop	26	0	9.176170666433787			
+muse-spark-1.3	1CRN	famous	table:orig	stop	30	0	3.9512392710174717			
+muse-spark-1.3	1CRN	famous	table:moved	stop	30	0	9.239205353521758			
+muse-spark-1.3	1CRN	famous	angles:orig	stop	30	1	4.663056101867518			
+muse-spark-1.3	1UBQ	famous	file_pdb:orig	stop	30	0	8.845699637849341		35.0	19038.0
+muse-spark-1.3	1UBQ	famous	file_pdb:moved	stop	30	2	5.031623200525857			
+muse-spark-1.3	1UBQ	famous	file_cif:orig	stop	30	0	5.604779818366768		11.0	19761.0
+muse-spark-1.3	1UBQ	famous	file_cif:moved	stop	30	1	5.065107952120259			
+muse-spark-1.3	1UBQ	famous	table:orig	stop	30	0	13.570401465724803			
+muse-spark-1.3	1UBQ	famous	table:moved	stop	30	0	3.853604355996505			
+muse-spark-1.3	1UBQ	famous	angles:orig	stop	30	0	7.23481820716551			
+muse-spark-1.3	4PTI	famous	file_pdb:orig	stop	30	0	11.356456136326978		33.0	19591.0
+muse-spark-1.3	4PTI	famous	file_pdb:moved	stop	30	0	7.621321287084038			
+muse-spark-1.3	4PTI	famous	file_cif:orig	stop	30	0	7.8648536769584805		30.0	20335.0
+muse-spark-1.3	4PTI	famous	file_cif:moved	stop	30	1	9.917258246491304			
+muse-spark-1.3	4PTI	famous	table:orig	stop	30	0	3.7535415299621087			
+muse-spark-1.3	4PTI	famous	table:moved	stop	30	1	5.493883958308627			
+muse-spark-1.3	4PTI	famous	angles:orig	stop	30	1	4.073850798158349			
+muse-spark-1.3	2LZM	famous	file_pdb:orig	stop	30	1	11.451625232647851		33.0	18090.0
+muse-spark-1.3	2LZM	famous	file_pdb:moved	stop	30	1	5.160729600380835			
+muse-spark-1.3	2LZM	famous	file_cif:orig	stop	30	0	6.820920601124494		37.0	19464.0
+muse-spark-1.3	2LZM	famous	file_cif:moved	stop	30	1	7.325909894985024			
+muse-spark-1.3	2LZM	famous	table:orig	stop	30	0	8.603452560372691			
+muse-spark-1.3	2LZM	famous	table:moved	stop	30	1	13.269903861639651			
+muse-spark-1.3	2LZM	famous	angles:orig	stop	30	0	8.74842557051785			
+muse-spark-1.3	1LYZ	famous	file_pdb:orig	stop	30	0	11.78365366335721		35.0	19038.0
+muse-spark-1.3	1LYZ	famous	file_pdb:moved	stop	30	0	10.206373751473496			
+muse-spark-1.3	1LYZ	famous	file_cif:orig	stop	30	0	10.238890977910847		38.0	20484.0
+muse-spark-1.3	1LYZ	famous	file_cif:moved	stop	30	0	14.242965592301932			
+muse-spark-1.3	1LYZ	famous	table:orig	stop	30	1	8.565853476755356			
+muse-spark-1.3	1LYZ	famous	table:moved	stop	30	0	10.640962618062634			
+muse-spark-1.3	1LYZ	famous	angles:orig	stop	30	1	7.945292317411363			
+muse-spark-1.3	1A6M	famous	file_pdb:orig	stop	30	0	5.9927162785482055		33.0	22040.0
+muse-spark-1.3	1A6M	famous	file_pdb:moved	stop	30	0	7.936161481676047			
+muse-spark-1.3	1A6M	famous	file_cif:orig	stop	30	1	6.651806227116742		36.0	24272.0
+muse-spark-1.3	1A6M	famous	file_cif:moved	stop	30	0	6.298454775992763			
+muse-spark-1.3	1A6M	famous	table:orig	stop	30	0	5.402785079973133			
+muse-spark-1.3	1A6M	famous	table:moved	stop	30	1	5.946119133046875			
+muse-spark-1.3	1A6M	famous	angles:orig	stop	30	1	3.9752863065591777			
+muse-spark-1.3	1PGA	famous	file_pdb:orig	stop	30	2	6.877904162575329		35.0	18643.0
+muse-spark-1.3	1PGA	famous	file_pdb:moved	stop	30	0	9.455998563230429			
+muse-spark-1.3	1PGA	famous	file_cif:orig	stop	30	0	9.823714025166746		30.0	19115.0
+muse-spark-1.3	1PGA	famous	file_cif:moved	stop	30	0	5.437148789269178			
+muse-spark-1.3	1PGA	famous	table:orig	stop	30	0	10.138691352397924			
+muse-spark-1.3	1PGA	famous	table:moved	stop	30	0	6.946753150587736			
+muse-spark-1.3	1PGA	famous	angles:orig	stop	30	1	6.584950519628717			
+muse-spark-1.3	1ENH	famous	file_pdb:orig	stop	30	0	13.085299085290739		35.0	21171.0
+muse-spark-1.3	1ENH	famous	file_pdb:moved	stop	30	0	14.157418629278869			
+muse-spark-1.3	1ENH	famous	file_cif:orig	stop	30	0	7.684821994814641		35.0	22243.0
+muse-spark-1.3	1ENH	famous	file_cif:moved	stop	30	0	5.4314947513452045			
+muse-spark-1.3	1ENH	famous	table:orig	stop	30	0	11.420419460858843			
+muse-spark-1.3	1ENH	famous	table:moved	stop	30	0	8.447349687661411			
+muse-spark-1.3	1ENH	famous	angles:orig	stop	30	1	7.921299225719895			
+muse-spark-1.3	4HHB	famous	file_pdb:orig	stop	30	0	14.129074514826451		35.0	19907.0
+muse-spark-1.3	4HHB	famous	file_pdb:moved	stop	15	0	7.430685226318149			
+muse-spark-1.3	4HHB	famous	file_cif:orig	stop	30	0	2.352596335993771		38.0	21923.0
+muse-spark-1.3	4HHB	famous	file_cif:moved	stop	30	1	5.082420977029854			
+muse-spark-1.3	4HHB	famous	table:orig	stop	30	0	4.87737024402663			
+muse-spark-1.3	4HHB	famous	table:moved	stop	30	0	5.203478123533026			
+muse-spark-1.3	4HHB	famous	angles:orig	stop	30	1	3.5556057132539296			
+muse-spark-1.3	6EVS	old	file_pdb:orig	stop	30	1	6.931245770950108		37.0	20144.0
+muse-spark-1.3	6EVS	old	file_pdb:moved	stop	30	0	9.863080715136952			
+muse-spark-1.3	6EVS	old	file_cif:orig	stop	30	1	6.34620078823049		38.0	22184.0
+muse-spark-1.3	6EVS	old	file_cif:moved	stop	30	0	12.566882603003403			
+muse-spark-1.3	6EVS	old	table:orig	length	0	0				
+muse-spark-1.3	6EVS	old	table:moved	stop	30	0	10.312248323866864			
+muse-spark-1.3	6EVS	old	angles:orig	stop	30	9	0.40370273412577296			
+muse-spark-1.3	6KIL	old	file_pdb:orig	stop	30	1	8.123039109329891		35.0	19907.0
+muse-spark-1.3	6KIL	old	file_pdb:moved	stop	30	0	7.863738722102437			
+muse-spark-1.3	6KIL	old	file_cif:orig	stop	30	0	7.923505977338013		11.0	23435.0
+muse-spark-1.3	6KIL	old	file_cif:moved	stop	30	1	9.87940383568126			
+muse-spark-1.3	6KIL	old	table:orig	stop	30	1	6.617269856767661			
+muse-spark-1.3	6KIL	old	table:moved	stop	30	1	8.077536985675444			
+muse-spark-1.3	6KIL	old	angles:orig	stop	30	4	0.9073590895142768			
+muse-spark-1.3	6QEK	old	file_pdb:orig	stop	6	1	7.743261789924302		33.0	19512.0
+muse-spark-1.3	6QEK	old	file_pdb:moved	stop	30	1	6.502723582009028			
+muse-spark-1.3	6QEK	old	file_cif:orig	stop	30	0	11.03734151891715		36.0	21241.0
+muse-spark-1.3	6QEK	old	file_cif:moved	stop	30	1	10.29770435813179			
+muse-spark-1.3	6QEK	old	table:orig	stop	30	1	8.636799118168435			
+muse-spark-1.3	6QEK	old	table:moved	stop	30	1	9.753315154684346			
+muse-spark-1.3	6QEK	old	angles:orig	stop	30	2	6.409012280503394			
+muse-spark-1.3	6VVM	old	file_pdb:orig	stop	30	0	13.200661615634692		33.0	17458.0
+muse-spark-1.3	6VVM	old	file_pdb:moved	stop	30	0	5.943455794901467			
+muse-spark-1.3	6VVM	old	file_cif:orig	stop	30	1	8.680506078766271		32.0	21436.0
+muse-spark-1.3	6VVM	old	file_cif:moved	stop	30	1	11.803437599010959			
+muse-spark-1.3	6VVM	old	table:orig	stop	30	0	9.173524558240725			
+muse-spark-1.3	6VVM	old	table:moved	stop	30	0	8.273988466263388			
+muse-spark-1.3	6VVM	old	angles:orig	stop	30	10	0.4645131412094227			
+muse-spark-1.3	6FMB	old	file_pdb:orig	stop	30	0	13.770031538560039		33.0	19433.0
+muse-spark-1.3	6FMB	old	file_pdb:moved	stop	30	0	7.580053331123783			
+muse-spark-1.3	6FMB	old	file_cif:orig	stop	30	0	12.712111834886224		32.0	20909.0
+muse-spark-1.3	6FMB	old	file_cif:moved	stop	30	0	9.861727878905274			
+muse-spark-1.3	6FMB	old	table:orig	stop	30	1	5.155459395676788			
+muse-spark-1.3	6FMB	old	table:moved	stop	30	1	4.6230592728100515			
+muse-spark-1.3	6FMB	old	angles:orig	stop	30	5	0.8418582336549315			
+muse-spark-1.3	7C1I	old	file_pdb:orig	stop	30	0	7.068988678591293		35.0	22830.0
+muse-spark-1.3	7C1I	old	file_pdb:moved	stop	30	1	10.84644413958851			
+muse-spark-1.3	7C1I	old	file_cif:orig	stop	30	1	8.345773063908354		37.0	25431.0
+muse-spark-1.3	7C1I	old	file_cif:moved	stop	30	0	6.038100564786507			
+muse-spark-1.3	7C1I	old	table:orig	stop	30	1	6.668783144645559			
+muse-spark-1.3	7C1I	old	table:moved	stop	30	2	6.8332496318225235			
+muse-spark-1.3	7C1I	old	angles:orig	stop	30	1	2.413061922966302			
+muse-spark-1.3	6H8M	old	file_pdb:orig	stop	24	0	9.848622515137464		33.0	18801.0
+muse-spark-1.3	6H8M	old	file_pdb:moved	stop	0	0				
+muse-spark-1.3	6H8M	old	file_cif:orig	stop	30	1	10.057076215850206		37.0	20229.0
+muse-spark-1.3	6H8M	old	file_cif:moved	stop	30	0	14.41856041324291			
+muse-spark-1.3	6H8M	old	table:orig	stop	0	0				
+muse-spark-1.3	6H8M	old	table:moved	stop	30	0	9.952752385038783			
+muse-spark-1.3	6H8M	old	angles:orig	stop	30	1	6.171987338713697			
+muse-spark-1.3	5N86	old	file_pdb:orig	stop	30	1	10.225192173306748		33.0	38788.0
+muse-spark-1.3	5N86	old	file_pdb:moved	stop	30	0	11.200976857851872			
+muse-spark-1.3	5N86	old	file_cif:orig	stop	30	1	7.294235750545026		37.0	43698.0
+muse-spark-1.3	5N86	old	file_cif:moved	stop	30	0	4.946694483108329			
+muse-spark-1.3	5N86	old	table:orig	stop	30	0	11.910590875561207			
+muse-spark-1.3	5N86	old	table:moved	stop	30	0	10.871265426381058			
+muse-spark-1.3	5N86	old	angles:orig	stop	0	0				
+muse-spark-1.3	6TNE	old	file_pdb:orig	stop	30	0	9.119121441901097		33.0	18090.0
+muse-spark-1.3	6TNE	old	file_pdb:moved	stop	30	0	7.8331291590914045			
+muse-spark-1.3	6TNE	old	file_cif:orig	stop	30	1	9.717813588229863		11.0	19006.0
+muse-spark-1.3	6TNE	old	file_cif:moved	stop	30	0	10.622112609668658			
+muse-spark-1.3	6TNE	old	table:orig	stop	30	1	4.2508428871974075			
+muse-spark-1.3	6TNE	old	table:moved	stop	30	4	2.1585235461087273			
+muse-spark-1.3	6TNE	old	angles:orig	stop	30	4	1.8455643257492462			
+muse-spark-1.3	6H24	old	file_pdb:orig	stop	30	0	12.45396103658751		33.0	35707.0
+muse-spark-1.3	6H24	old	file_pdb:moved	stop	30	1	7.143978372242957			
+muse-spark-1.3	6H24	old	file_cif:orig	stop	30	2	3.218747980847277		35.0	40679.0
+muse-spark-1.3	6H24	old	file_cif:moved	stop	30	0	6.589553330120322			
+muse-spark-1.3	6H24	old	table:orig	stop	30	0	9.461318484488629			
+muse-spark-1.3	6H24	old	table:moved	stop	30	1	7.969517159498923			
+muse-spark-1.3	6H24	old	angles:orig	stop	30	9	0.4785150487600493			
+muse-spark-1.3	6I0I	old	file_pdb:orig	stop	30	0	11.390908742252368		35.0	17300.0
+muse-spark-1.3	6I0I	old	file_pdb:moved	stop	30	0	14.0971831830413			
+muse-spark-1.3	6I0I	old	file_cif:orig	stop	30	1	12.89572603299997		37.0	19052.0
+muse-spark-1.3	6I0I	old	file_cif:moved	stop	30	0	13.271106240498039			
+muse-spark-1.3	6I0I	old	table:orig	stop	30	1	4.557977413540224			
+muse-spark-1.3	6I0I	old	table:moved	stop	30	0	15.217471164284452			
+muse-spark-1.3	6I0I	old	angles:orig	stop	30	1	5.037412306126323			
+muse-spark-1.3	6C5D	old	file_pdb:orig	stop	30	1	6.041278736442803		35.0	19540.0
+muse-spark-1.3	6C5D	old	file_pdb:moved	stop	30	1	7.790277986198108			
+muse-spark-1.3	6C5D	old	file_cif:orig	stop	30	1	9.25535211150859		38.0	21735.0
+muse-spark-1.3	6C5D	old	file_cif:moved	stop	30	0	11.406833036271564			
+muse-spark-1.3	6C5D	old	table:orig	stop	30	1	4.958052687852783			
+muse-spark-1.3	6C5D	old	table:moved	stop	30	1	4.48825377528772			
+muse-spark-1.3	6C5D	old	angles:orig	stop	30	1	3.8258027561377816			
+muse-spark-1.3	7DJX	old	file_pdb:orig	stop	1	1			35.0	18090.0
+muse-spark-1.3	7DJX	old	file_pdb:moved	stop	30	0	7.027261785556793			
+muse-spark-1.3	7DJX	old	file_cif:orig	stop	30	0	11.642000177714554		36.0	20151.0
+muse-spark-1.3	7DJX	old	file_cif:moved	stop	30	2	1.7073641035939857			
+muse-spark-1.3	7DJX	old	table:orig	stop	30	1	9.300685613621525			
+muse-spark-1.3	7DJX	old	table:moved	stop	30	0	4.284846234734062			
+muse-spark-1.3	7DJX	old	angles:orig	stop	30	5	0.5216283447169678			
+muse-spark-1.3	6HQ9	old	file_pdb:orig	stop	30	0	9.854979501335972		33.0	18722.0
+muse-spark-1.3	6HQ9	old	file_pdb:moved	stop	30	0	15.695319911176899			
+muse-spark-1.3	6HQ9	old	file_cif:orig	stop	30	1	9.588379288436474		33.0	19433.0
+muse-spark-1.3	6HQ9	old	file_cif:moved	stop	30	0	14.158088235078395			
+muse-spark-1.3	6HQ9	old	table:orig	stop	30	1	4.643744044359167			
+muse-spark-1.3	6HQ9	old	table:moved	stop	30	0	11.737801803311708			
+muse-spark-1.3	6HQ9	old	angles:orig	stop	30	0	7.4848893994758185			
+muse-spark-1.3	6IF4	old	file_pdb:orig	stop	30	2	3.2301805998848563		35.0	19196.0
+muse-spark-1.3	6IF4	old	file_pdb:moved	stop	10	1	8.509533969087348			
+muse-spark-1.3	6IF4	old	file_cif:orig	stop	30	1	11.63557245000814		31.0	20654.0
+muse-spark-1.3	6IF4	old	file_cif:moved	stop	30	0	12.332473224274692			
+muse-spark-1.3	6IF4	old	table:orig	stop	0	0				
+muse-spark-1.3	6IF4	old	table:moved	stop	30	1	6.6844597997478825			
+muse-spark-1.3	6IF4	old	angles:orig	stop	30	0	6.282224950664656			
+muse-spark-1.3	6EWL	old	file_pdb:orig	stop	30	0	10.897840322223516		35.0	18880.0
+muse-spark-1.3	6EWL	old	file_pdb:moved	stop	30	0	14.104925284732303			
+muse-spark-1.3	6EWL	old	file_cif:orig	stop	30	0	16.240098691290406		37.0	20553.0
+muse-spark-1.3	6EWL	old	file_cif:moved	stop	30	0	12.602493377758233			
+muse-spark-1.3	6EWL	old	table:orig	stop	30	0	6.987153223568512			
+muse-spark-1.3	6EWL	old	table:moved	stop	30	0	8.746503915413125			
+muse-spark-1.3	6EWL	old	angles:orig	stop	30	0	6.445086679927928			
+muse-spark-1.3	6N2L	old	file_pdb:orig	stop	9	0	10.906090162524283		35.0	17142.0
+muse-spark-1.3	6N2L	old	file_pdb:moved	stop	4	0				
+muse-spark-1.3	6N2L	old	file_cif:orig	stop	30	0	4.048494728687033		11.0	18444.0
+muse-spark-1.3	6N2L	old	file_cif:moved	stop	30	0	9.993041407910425			
+muse-spark-1.3	6N2L	old	table:orig	stop	30	0	9.128418232420312			
+muse-spark-1.3	6N2L	old	table:moved	stop	30	0	19.94764176768866			
+muse-spark-1.3	6N2L	old	angles:orig	stop	30	0	7.129558505031514			
+muse-spark-1.3	5XEF	old	file_pdb:orig	stop	30	1	8.039881873149477		35.0	20855.0
+muse-spark-1.3	5XEF	old	file_pdb:moved	stop	30	0	7.931826303653985			
+muse-spark-1.3	5XEF	old	file_cif:orig	stop	30	1	4.8307360315205035		36.0	22967.0
+muse-spark-1.3	5XEF	old	file_cif:moved	stop	30	0	6.434686058423091			
+muse-spark-1.3	5XEF	old	table:orig	stop	30	0	10.869744984588294			
+muse-spark-1.3	5XEF	old	table:moved	stop	30	0	8.979542130629017			
+muse-spark-1.3	5XEF	old	angles:orig	stop	30	9	0.4889885006396083			
+muse-spark-1.3	6XAU	old	file_pdb:orig	stop	30	1	5.561417348269009		35.0	19907.0
+muse-spark-1.3	6XAU	old	file_pdb:moved	stop	30	0	17.644533904230357			
+muse-spark-1.3	6XAU	old	file_cif:orig	stop	30	0	14.171353723800777		34.0	23939.0
+muse-spark-1.3	6XAU	old	file_cif:moved	stop	30	0	14.70172292113298			
+muse-spark-1.3	6XAU	old	table:orig	stop	30	0	6.293108041872836			
+muse-spark-1.3	6XAU	old	table:moved	stop	30	0	11.894724376799743			
+muse-spark-1.3	6XAU	old	angles:orig	stop	30	0	7.532563453008177			
+muse-spark-1.3	6LK7	old	file_pdb:orig	stop	30	0	13.515596189764105		35.0	17300.0
+muse-spark-1.3	6LK7	old	file_pdb:moved	stop	30	0	13.094511119691813			
+muse-spark-1.3	6LK7	old	file_cif:orig	stop	30	0	10.813597884872255		33.0	19052.0
+muse-spark-1.3	6LK7	old	file_cif:moved	stop	30	1	10.083408873293084			
+muse-spark-1.3	6LK7	old	table:orig	stop	30	0	11.257169739202473			
+muse-spark-1.3	6LK7	old	table:moved	stop	30	0	11.989724803014216			
+muse-spark-1.3	6LK7	old	angles:orig	stop	30	9	0.36489464232237295			
+muse-spark-1.3	10UT	recent	file_pdb:orig	stop	30	1	13.014767626796049		35.0	19828.0
+muse-spark-1.3	10UT	recent	file_pdb:moved	stop	30	0	9.39331132732484			
+muse-spark-1.3	10UT	recent	file_cif:orig	stop	30	0	8.966015047092863		39.0	24346.0
+muse-spark-1.3	10UT	recent	file_cif:moved	stop	30	2	4.90771256043449			
+muse-spark-1.3	10UT	recent	table:orig	stop	30	1	7.669177770942548			
+muse-spark-1.3	10UT	recent	table:moved	stop	30	0	6.550823460636718			
+muse-spark-1.3	10UT	recent	angles:orig	stop	30	2	6.866050081319313			
+muse-spark-1.3	10UV	recent	file_pdb:orig	stop	30	0	8.321026846227705		33.0	19749.0
+muse-spark-1.3	10UV	recent	file_pdb:moved	stop	30	1	6.499476316659164			
+muse-spark-1.3	10UV	recent	file_cif:orig	stop	30	0	16.783340485433325		37.0	23499.0
+muse-spark-1.3	10UV	recent	file_cif:moved	stop	30	1	6.445956892757695			
+muse-spark-1.3	10UV	recent	table:orig	stop	30	0	7.345251371152145			
+muse-spark-1.3	10UV	recent	table:moved	stop	30	0	10.735522865677558			
+muse-spark-1.3	10UV	recent	angles:orig	stop	30	2	5.490942443153543			
+muse-spark-1.3	10UW	recent	file_pdb:orig	stop	30	0	6.488125543383392		36.0	19907.0
+muse-spark-1.3	10UW	recent	file_pdb:moved	stop	30	0	8.946856058015683			
+muse-spark-1.3	10UW	recent	file_cif:orig	stop	30	2	5.553657850956009		39.0	25199.0
+muse-spark-1.3	10UW	recent	file_cif:moved	stop	30	0	7.859528282429172			
+muse-spark-1.3	10UW	recent	table:orig	stop	30	0	7.997558763369129			
+muse-spark-1.3	10UW	recent	table:moved	stop	30	0	11.394119412447404			
+muse-spark-1.3	10UW	recent	angles:orig	stop	30	5	0.39684636581808946			
+muse-spark-1.3	23AA	recent	file_pdb:orig	stop	30	0	3.7388502563822845		35.0	21250.0
+muse-spark-1.3	23AA	recent	file_pdb:moved	stop	30	0	9.88304219430984			
+muse-spark-1.3	23AA	recent	file_cif:orig	stop	30	1	6.873813170246907		37.0	23671.0
+muse-spark-1.3	23AA	recent	file_cif:moved	stop	30	0	8.812965334708768			
+muse-spark-1.3	23AA	recent	table:orig	stop	30	1	8.393850146834518			
+muse-spark-1.3	23AA	recent	table:moved	stop	30	0	8.397122578773157			
+muse-spark-1.3	23AA	recent	angles:orig	stop	30	2	6.100792071133164			
+muse-spark-1.3	24BT	recent	file_pdb:orig	stop	30	1	9.21078708933214		35.0	18880.0
+muse-spark-1.3	24BT	recent	file_pdb:moved	stop	30	1	3.8581723379182966			
+muse-spark-1.3	24BT	recent	file_cif:orig	stop	30	0	4.1540791729122635		34.0	21031.0
+muse-spark-1.3	24BT	recent	file_cif:moved	stop	30	1	9.259172502260418			
+muse-spark-1.3	24BT	recent	table:orig	stop	30	0	6.752102260339226			
+muse-spark-1.3	24BT	recent	table:moved	stop	30	0	10.162824730078546			
+muse-spark-1.3	24BT	recent	angles:orig	stop	30	11	0.23132543821982363			
+muse-spark-1.3	27JK	recent	file_pdb:orig	stop	30	0	5.261302005512337		36.0	18880.0
+muse-spark-1.3	27JK	recent	file_pdb:moved	stop	30	2	5.547971380525544			
+muse-spark-1.3	27JK	recent	file_cif:orig	stop	30	1	5.147002774701986		38.0	23421.0
+muse-spark-1.3	27JK	recent	file_cif:moved	stop	30	0	11.706746463331566			
+muse-spark-1.3	27JK	recent	table:orig	stop	30	0	3.245099277063601			
+muse-spark-1.3	27JK	recent	table:moved	stop	30	1	8.809812992100376			
+muse-spark-1.3	27JK	recent	angles:orig	stop	30	2	1.9210867867716277			
+muse-spark-1.3	31KJ	recent	file_pdb:orig	stop	30	0	7.713303798236536		35.0	22672.0
+muse-spark-1.3	31KJ	recent	file_pdb:moved	stop	30	0	12.918355755453272			
+muse-spark-1.3	31KJ	recent	file_cif:orig	stop	30	0	5.03249258155931		35.0	24681.0
+muse-spark-1.3	31KJ	recent	file_cif:moved	stop	30	0	9.961278563666017			
+muse-spark-1.3	31KJ	recent	table:orig	stop	30	1	6.9558668511760136			
+muse-spark-1.3	31KJ	recent	table:moved	stop	30	0	9.722280585965702			
+muse-spark-1.3	31KJ	recent	angles:orig	stop	30	0	6.003605891501291			
+muse-spark-1.3	32XB	recent	file_pdb:orig	stop	29	1	4.1799666713693115		31.0	20399.0
+muse-spark-1.3	32XB	recent	file_pdb:moved	stop	30	1	13.636872065880675			
+muse-spark-1.3	32XB	recent	file_cif:orig	stop	30	1	7.2005677928004745		39.0	23204.0
+muse-spark-1.3	32XB	recent	file_cif:moved	stop	30	0	14.351233046300118			
+muse-spark-1.3	32XB	recent	table:orig	stop	30	0	15.135479105736357			
+muse-spark-1.3	32XB	recent	table:moved	stop	30	0	10.80227630760248			
+muse-spark-1.3	32XB	recent	angles:orig	stop	0	0				
+muse-spark-1.3	37TF	recent	file_pdb:orig	stop	30	1	4.513727878972193		33.0	19986.0
+muse-spark-1.3	37TF	recent	file_pdb:moved	stop	30	1	9.817229971322138			
+muse-spark-1.3	37TF	recent	file_cif:orig	stop	30	2	4.889402004223177		37.0	24287.0
+muse-spark-1.3	37TF	recent	file_cif:moved	stop	30	0	8.16040281628776			
+muse-spark-1.3	37TF	recent	table:orig	stop	0	0				
+muse-spark-1.3	37TF	recent	table:moved	stop	30	1	3.8943542997542506			
+muse-spark-1.3	37TF	recent	angles:orig	stop	30	0	7.427281590435737			
+muse-spark-1.3	9NVT	recent	file_pdb:orig	stop	30	1	6.687459113289096		35.0	17300.0
+muse-spark-1.3	9NVT	recent	file_pdb:moved	stop	30	1	9.528161719905157			
+muse-spark-1.3	9NVT	recent	file_cif:orig	stop	30	1	7.22959661751135		32.0	21461.0
+muse-spark-1.3	9NVT	recent	file_cif:moved	stop	30	0	10.236247411412227			
+muse-spark-1.3	9NVT	recent	table:orig	stop	30	1	11.423197613214978			
+muse-spark-1.3	9NVT	recent	table:moved	stop	30	0	14.995105441123405			
+muse-spark-1.3	9NVT	recent	angles:orig	stop	30	0	7.367854474178945			
+muse-spark-1.3	9SMY	recent	file_pdb:orig	stop	30	0	10.520643780137778		35.0	19591.0
+muse-spark-1.3	9SMY	recent	file_pdb:moved	stop	30	0	7.3203056995825815			
+muse-spark-1.3	9SMY	recent	file_cif:orig	stop	30	0	8.025959001940064		34.0	21575.0
+muse-spark-1.3	9SMY	recent	file_cif:moved	stop	30	1	5.231838618487992			
+muse-spark-1.3	9SMY	recent	table:orig	stop	30	0	6.508448282723481			
+muse-spark-1.3	9SMY	recent	table:moved	stop	30	1	7.157177835644669			
+muse-spark-1.3	9SMY	recent	angles:orig	stop	30	12	0.10809443356684781			
+muse-spark-1.3	9T9Z	recent	file_pdb:orig	stop	30	0	10.21469276277709		35.0	19520.0
+muse-spark-1.3	9T9Z	recent	file_pdb:moved	stop	30	0	7.460594807574404			
+muse-spark-1.3	9T9Z	recent	file_cif:orig	stop	30	0	10.147161704407077		37.0	24699.0
+muse-spark-1.3	9T9Z	recent	file_cif:moved	stop	30	1	9.783207317608035			
+muse-spark-1.3	9T9Z	recent	table:orig	stop	30	1	9.63903113550314			
+muse-spark-1.3	9T9Z	recent	table:moved	stop	30	1	5.40255822654525			
+muse-spark-1.3	9T9Z	recent	angles:orig	stop	30	0	14.243523107763973			
+muse-spark-1.3	9TA8	recent	file_pdb:orig	stop	30	1	8.221951181968318		33.0	38946.0
+muse-spark-1.3	9TA8	recent	file_pdb:moved	stop	30	1	7.757850067636296			
+muse-spark-1.3	9TA8	recent	file_cif:orig	stop	30	0	7.9292268987956955		37.0	47820.0
+muse-spark-1.3	9TA8	recent	file_cif:moved	stop	30	0	9.798198655320311			
+muse-spark-1.3	9TA8	recent	table:orig	stop	30	0	3.7585469400604596			
+muse-spark-1.3	9TA8	recent	table:moved	stop	30	0	4.999701684591367			
+muse-spark-1.3	9TA8	recent	angles:orig	stop	30	8	0.5862130607618643			
+muse-spark-1.3	9WIA	recent	file_pdb:orig	stop	30	1	8.713888127222425		35.0	19986.0
+muse-spark-1.3	9WIA	recent	file_pdb:moved	stop	30	2	2.594955527240571			
+muse-spark-1.3	9WIA	recent	file_cif:orig	stop	30	1	9.90040803166949		37.0	22010.0
+muse-spark-1.3	9WIA	recent	file_cif:moved	stop	30	0	17.308665359793952			
+muse-spark-1.3	9WIA	recent	table:orig	stop	30	1	3.7991808644155727			
+muse-spark-1.3	9WIA	recent	table:moved	stop	30	1	6.785994347264797			
+muse-spark-1.3	9WIA	recent	angles:orig	stop	30	1	3.7448359466511656			
+muse-spark-1.3	9WU0	recent	file_pdb:orig	stop	30	2	8.18369732164615		36.0	18564.0
+muse-spark-1.3	9WU0	recent	file_pdb:moved	stop	30	0	3.1909751653548177			
+muse-spark-1.3	9WU0	recent	file_cif:orig	stop	30	0	7.819748787826056		34.0	22794.0
+muse-spark-1.3	9WU0	recent	file_cif:moved	stop	30	0	8.454722707787985			
+muse-spark-1.3	9WU0	recent	table:orig	stop	30	1	5.55932835344247			
+muse-spark-1.3	9WU0	recent	table:moved	stop	30	2	3.8922477892671354			
+muse-spark-1.3	9WU0	recent	angles:orig	stop	30	2	7.934452190221192			
+muse-spark-1.3	9XBC	recent	file_pdb:orig	stop	30	1	3.0522682073275123		35.0	19202.0
+muse-spark-1.3	9XBC	recent	file_pdb:moved	stop	30	0	8.300698282271458			
+muse-spark-1.3	9XBC	recent	file_cif:orig	stop	30	1	5.564809145547714		35.0	21140.0
+muse-spark-1.3	9XBC	recent	file_cif:moved	stop	30	0	4.345104685529928			
+muse-spark-1.3	9XBC	recent	table:orig	stop	30	0	6.237125814677199			
+muse-spark-1.3	9XBC	recent	table:moved	stop	0	0				
+muse-spark-1.3	9XBC	recent	angles:orig	stop	30	6	0.291728833290308			
+muse-spark-1.3	9XKC	recent	file_pdb:orig	stop	30	0	7.698291651889923		33.0	19129.0
+muse-spark-1.3	9XKC	recent	file_pdb:moved	stop	30	0	15.117862706799192			
+muse-spark-1.3	9XKC	recent	file_cif:orig	stop	30	1	11.374291770697884		37.0	21053.0
+muse-spark-1.3	9XKC	recent	file_cif:moved	stop	30	0	9.876092686762526			
+muse-spark-1.3	9XKC	recent	table:orig	stop	30	0	8.98516686510938			
+muse-spark-1.3	9XKC	recent	table:moved	stop	30	0	9.327736378039178			
+muse-spark-1.3	9XKC	recent	angles:orig	stop	30	1	8.756984948163176			
+muse-spark-1.3	9XPC	recent	file_pdb:orig	stop	30	0	6.430702985815114		35.0	19599.0
+muse-spark-1.3	9XPC	recent	file_pdb:moved	stop	30	0	7.625866173726107			
+muse-spark-1.3	9XPC	recent	file_cif:orig	stop	30	0	12.730571824768012		11.0	22294.0
+muse-spark-1.3	9XPC	recent	file_cif:moved	stop	18	0	9.293520626269052			
+muse-spark-1.3	9XPC	recent	table:orig	stop	30	0	7.564429802024909			
+muse-spark-1.3	9XPC	recent	table:moved	stop	30	0	9.553952950229833			
+muse-spark-1.3	9XPC	recent	angles:orig	stop	30	2	3.9891623464900348			
+muse-spark-1.3	9XZ9	recent	file_pdb:orig	stop	30	0	6.961427167661325		32.0	22672.0
+muse-spark-1.3	9XZ9	recent	file_pdb:moved	stop	30	0	5.715307325790677			
+muse-spark-1.3	9XZ9	recent	file_cif:orig	stop	30	0	11.346497806883026		11.0	24681.0
+muse-spark-1.3	9XZ9	recent	file_cif:moved	stop	30	1	8.319645808174418			
+muse-spark-1.3	9XZ9	recent	table:orig	length	0	0				
+muse-spark-1.3	9XZ9	recent	table:moved	length	0	0				
+muse-spark-1.3	9XZ9	recent	angles:orig	stop	30	3	1.5138188120623897			
+muse-spark-1.3	9YMS	recent	file_pdb:orig	stop	30	1	2.9338419638291797		35.0	18722.0
+muse-spark-1.3	9YMS	recent	file_pdb:moved	stop	30	0	10.171733917431858			
+muse-spark-1.3	9YMS	recent	file_cif:orig	stop	30	0	8.598412397304331		34.0	19433.0
+muse-spark-1.3	9YMS	recent	file_cif:moved	stop	30	0	8.23077205256065			
+muse-spark-1.3	9YMS	recent	table:orig	stop	30	1	4.981378203013584			
+muse-spark-1.3	9YMS	recent	table:moved	stop	30	0	6.033900688401991			
+muse-spark-1.3	9YMS	recent	angles:orig	stop	30	4	2.521421062745405			
+muse-spark-1.3	9ZAP	recent	file_pdb:orig	stop	30	0	5.82953296453401		35.0	49374.0
+muse-spark-1.3	9ZAP	recent	file_pdb:moved	stop	30	2	5.16405988510872			
+muse-spark-1.3	9ZAP	recent	file_cif:orig	stop	30	1	6.274792546324176		32.0	61874.0
+muse-spark-1.3	9ZAP	recent	file_cif:moved	stop	30	0	7.498851461685997			
+muse-spark-1.3	9ZAP	recent	table:orig	stop	30	1	3.8745983292768953			
+muse-spark-1.3	9ZAP	recent	table:moved	stop	30	0	5.3262402126577			
+muse-spark-1.3	9ZAP	recent	angles:orig	stop	30	2	6.077797657261563			
+muse-spark-1.3	9ZR2	recent	file_pdb:orig	stop	30	0	9.767269611031853		35.0	42185.0
+muse-spark-1.3	9ZR2	recent	file_pdb:moved	stop	30	0	12.504490194505683			
+muse-spark-1.3	9ZR2	recent	file_cif:orig	stop	30	0	8.136973184462466		35.0	53399.0
+muse-spark-1.3	9ZR2	recent	file_cif:moved	stop	30	1	4.768640096710154			
+muse-spark-1.3	9ZR2	recent	table:orig	stop	0	0				
+muse-spark-1.3	9ZR2	recent	table:moved	stop	30	0	11.637721709727469			
+muse-spark-1.3	9ZR2	recent	angles:orig	stop	30	1	4.28954625919267			

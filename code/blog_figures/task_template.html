@@ -1,0 +1,282 @@
+<figure class="fig TX" id="TX">
+<style>
+.TX-ask { font-family: var(--serif); font-style: italic; font-size: 17px; color: var(--ink); margin: 0 0 20px; }
+.TX-row { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: auto auto auto; grid-auto-flow: column; column-gap: 36px; }
+.TX-lab { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.TX-lab.TX-m { color: var(--MODEL); }
+.TX-sub { font-size: 13px; line-height: 1.45; color: var(--body); margin: 3px 0 8px; }
+.TX-row svg { display: block; width: 100%; height: auto; overflow: visible; }
+.TX-row svg text { font-family: var(--sans); }
+.TX.narrow .TX-row { grid-template-columns: 1fr; grid-auto-flow: row; grid-template-rows: none; }
+.TX.narrow .TX-pan { max-width: 330px; margin-bottom: 26px; }
+.TX-pan { position: relative; }
+.TX-pan svg { position: relative; z-index: 1; }
+.TX-pan.TX-3d svg { pointer-events: none; }
+.TX-mol { position: absolute; left: 0; right: 0; z-index: 0; cursor: grab; }
+.TX-mol canvas { border-radius: 4px; }
+</style>
+<p class="TX-ask"></p>
+<div class="TX-row"></div>
+<figcaption>CAPTION</figcaption>
+<script>
+(() => {
+const D = /*DATA*/{}/*END*/;
+const root = document.getElementById("TX"), P = "TX-", NS = "http://www.w3.org/2000/svg";
+const css = v => getComputedStyle(root).getPropertyValue(v).trim();
+const C = { ink: css("--ink"), muted: css("--muted"), grey: css("--baseline"), line: css("--line"), panel: css("--panel"), bg: css("--bg"), m: css("--MODEL") };
+const h = (tag, cls, txt, parent) => { const e = document.createElement(tag); if (cls) e.className = cls.split(" ").map(c => P + c).join(" "); if (txt != null) e.textContent = txt; if (parent) parent.appendChild(e); return e; };
+const s = (g, tag, a) => { const e = document.createElementNS(NS, tag); for (const k in a) if (a[k] != null) e.setAttribute(k, a[k]); g.appendChild(e); return e; };
+const W = 280, H = 200;
+
+// ---- the shared vocabulary ---------------------------------------------------------------------
+const R_AT = 4.6, BOND = 1.8;
+const atom = (g, [x, y], col, op = 1) => s(g, "circle", { cx: x, cy: y, r: R_AT, fill: col, stroke: C.bg, "stroke-width": 1.5, opacity: op });
+const ring = (g, [x, y], col, dash) => s(g, "circle", { cx: x, cy: y, r: R_AT + 1.4, fill: "none", stroke: col, "stroke-width": 1.3, "stroke-dasharray": dash });
+const bond = (g, p, q, col, op = 1, w = BOND, dash) => s(g, "line", { x1: p[0], y1: p[1], x2: q[0], y2: q[1], stroke: col, "stroke-width": w, "stroke-linecap": "round", opacity: op, "stroke-dasharray": dash });
+function text(g, x, y, t, o = {}) {
+  const e = s(g, "text", { x, y, "font-size": o.size || 11, fill: o.fill || C.muted, "text-anchor": o.anchor || "start", "font-weight": o.weight || 400,
+    opacity: o.op, "font-style": o.italic ? "italic" : null });
+  e.textContent = t; return e;
+}
+// a bracket under a span: thin line with turned-up ends, label below
+function bracket(g, x1, x2, y, lab, col, op = 1) {
+  s(g, "path", { d: `M${x1},${y - 4} V${y} H${x2} V${y - 4}`, fill: "none", stroke: col, "stroke-width": 1, opacity: op });
+  if (lab) text(g, (x1 + x2) / 2, y + 15, lab, { size: 11, fill: col, anchor: "middle", op });
+}
+// a smooth line through points (Catmull-Rom as cubic Beziers)
+function smooth(pts) {
+  let d = `M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[Math.max(i - 1, 0)], p1 = pts[i], p2 = pts[i + 1], p3 = pts[Math.min(i + 2, pts.length - 1)];
+    const c1 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6], c2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6];
+    d += ` C${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${c2[0].toFixed(1)},${c2[1].toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`;
+  }
+  return d;
+}
+const trace = (g, pts, col, w = 1.8, o = {}) => s(g, "path", { d: smooth(pts), fill: "none", stroke: col, "stroke-width": w, "stroke-linecap": "round",
+  "stroke-linejoin": "round", opacity: o.op, "stroke-dasharray": o.dash });
+// fit 2D coordinates (angstroms, y up) into a box, keeping the aspect
+function fitter(sets, box) {
+  const all = sets.flat(), xs = all.map(p => p[0]), ys = all.map(p => p[1]);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const k = Math.min((box[2] - box[0]) / (x1 - x0), (box[3] - box[1]) / (y1 - y0));
+  const ox = box[0] + ((box[2] - box[0]) - (x1 - x0) * k) / 2, oy = box[1] + ((box[3] - box[1]) - (y1 - y0) * k) / 2;
+  return pts => pts.map(([x, y]) => [ox + (x - x0) * k, oy + (y1 - y) * k]);
+}
+const cen = pts => pts.reduce((a, p) => [a[0] + p[0] / pts.length, a[1] + p[1] / pts.length], [0, 0]);
+const big = (g, x, y, v, who, col) => { text(g, x, y, v, { size: 26, fill: col }); text(g, x, y + 17, who, { size: 11.5, fill: C.muted }); };
+
+// ---- a zigzag backbone: N, CA, C per amino acid, O as a stub off C -------------------------------
+function zig(x0, y0, n, dx = 21, dy = 10) {
+  const out = [];
+  for (let i = 0; i < 3 * n; i++) {
+    const up = i % 2 === 0, p = [x0 + i * dx, y0 + (up ? -dy : dy)];
+    out.push({ p, name: ["N", "CA", "C"][i % 3], res: Math.floor(i / 3), up, o: [p[0], p[1] + (up ? -22 : 22)] });
+  }
+  return out;
+}
+const atomLabel = (g, a, col, op) => text(g, a.p[0], a.p[1] + (a.up ? -11 : 19), a.name, { size: 9.5, anchor: "middle", fill: col, op });
+
+// ---- small 3D views (3Dmol.js, C-alpha traces), dragged to rotate ---------------------------------
+const MOL = "https://cdn.jsdelivr.net/npm/3dmol@2.4.2/build/3Dmol-min.js";
+window.__mol = window.__mol || new Promise(r => { const sc = document.createElement("script"); sc.src = MOL; sc.onload = r; document.head.appendChild(sc); });
+const pdbText = xyz => xyz.map((p, j) => "ATOM  " + String(j + 1).padStart(5) + "  CA  ALA A" + String(j + 1).padStart(4) + "    " +
+  p.map(v => v.toFixed(3).padStart(8)).join("") + "  1.00  0.00           C").join("\n") + "\nEND\n";
+const pdbBB = bb => bb.map((res, i) => res.map((p, j) => { const at = ["N", "CA", "C", "O"][j];
+  return "ATOM  " + String(i * 4 + j + 1).padStart(5) + "  " + at.padEnd(3) + " ALA A" + String(i + 1).padStart(4) + "    " +
+    p.map(v => v.toFixed(3).padStart(8)).join("") + "  1.00  0.00           " + at[0]; }).join("\n")).join("\n") + "\nEND\n";
+const viewers = [];
+// no idle spin: the first view is the one the flat drawings used, chosen to show the point
+// models: [{xyz, color, w, op}]; links: [[p, q]] dashed thin cylinders with small spheres; top/bottom: the
+// part of the panel (viewBox units) the view leaves to drawn labels
+function mol(svg, models, o = {}) {
+  const pan = svg.parentNode, top = o.top || 0, bottom = o.bottom || 0;
+  pan.classList.add(P + "3d");
+  const div = h("div", "mol"); div.style.top = (top / H * 100) + "%"; div.style.bottom = (bottom / H * 100) + "%"; pan.insertBefore(div, svg);
+  text(svg, W, H - bottom - 4, "drag to rotate", { size: 9.5, fill: C.grey, anchor: "end" });
+  window.__mol.then(() => {
+    const v = $3Dmol.createViewer(div, { backgroundColor: C.bg, antialias: true });
+    models.forEach(m => {
+      if (!m.bb) { v.addModel(pdbText(m.xyz), "pdb").setStyle({}, { cartoon: { style: "trace", color: m.color, thickness: m.w || 0.5, opacity: m.op || 1 } }); return; }
+      const md = v.addModel(pdbBB(m.bb), "pdb");  // backbone cartoon; ranges: [[first, last, colour]] (residue numbers)
+      (m.ranges || [[1, m.bb.length, m.color]]).forEach(([a, b, col]) => md.setStyle({ resi: `${a}-${b}` }, { cartoon: { color: col, thickness: 0.35, opacity: m.op || 1 } }));
+    });
+    (o.links || []).forEach(([a, b]) => {
+      const A = { x: a[0], y: a[1], z: a[2] }, B = { x: b[0], y: b[1], z: b[2] };
+      v.addCylinder({ start: A, end: B, radius: 0.12, color: C.muted, dashed: true, dashLength: 0.9, gapLength: 0.9 });
+      v.addSphere({ center: A, radius: 0.9, color: C.muted }); v.addSphere({ center: B, radius: 0.9, color: C.grey });
+    });
+    v.zoomTo(); v.zoom(o.zoom || 1.05); v.render();
+    viewers.push(v);
+  });
+}
+const key = (svg, items, y) => {  // a one-line key: [label, colour, opacity, dashed]
+  let x = 0;
+  items.forEach(([t, col, op, dash]) => {
+    bond(svg, [x, y - 3.5], [x + 14, y - 3.5], col, op || 1, 2.2, dash ? "3 2" : null);
+    const e = text(svg, x + 19, y, t, { size: 10.5, fill: C.muted }); x += 19 + e.getComputedTextLength() + 12;
+  });
+};
+
+// ---- the three figures -------------------------------------------------------------------------
+const DRAW = {
+  next(panels) {
+    const lab = (g, a, col, op) => {  // N and CA outside the zigzag; C beside it, away from its O
+      if (a.name === "C") text(g, a.p[0] + 8, a.p[1] + (a.up ? 12 : -5), "C", { size: 9.5, fill: col, op });
+      else text(g, a.p[0], a.p[1] + (a.up ? -10 : 18), a.name, { size: 9.5, anchor: "middle", fill: col, op });
+    };
+    // given: amino acids fading in from the left; the last ends at C, its O withheld
+    let g = panels[0], z = zig(30, 130, 3, 24, 11);
+    const op = r => [0.18, 0.5, 1][r];
+    z.forEach((a, i) => { if (i) bond(g, z[i - 1].p, a.p, C.grey, Math.min(op(a.res), op(z[i - 1].res))); });
+    z.forEach(a => { if (a.name === "C" && a.res < 2) { bond(g, a.p, a.o, C.grey, op(a.res)); atom(g, a.o, C.grey, op(a.res)); } });
+    z.forEach(a => atom(g, a.p, C.grey, op(a.res)));
+    const last = z.slice(6);
+    ring(g, last[2].o, C.grey, "2 2");
+    last.forEach(a => lab(g, a, C.muted));
+    [1, 2].forEach(r => bracket(g, z[3 * r].p[0] - 7, z[3 * r + 2].p[0] + 7, 172, r === 2 ? "one amino acid" : null, C.grey, op(r)));
+    // a PDB file: one line per atom, three numbers each
+    const fx = 40, fy = 10;
+    s(g, "path", { d: `M${fx},${fy} H${fx + 112} L${fx + 122},${fy + 10} V${fy + 66} H${fx} Z M${fx + 112},${fy} V${fy + 10} H${fx + 122}`,
+      fill: "none", stroke: C.grey, "stroke-width": 1, "stroke-linejoin": "round" });
+    ["N", "CA", "C", ""].forEach((nm, j) => {
+      const y = fy + 15 + j * 13;
+      if (nm) text(g, fx + 24, y + 3.5, nm, { size: 9, fill: C.muted, anchor: "end" });
+      [0, 1, 2].forEach(c => s(g, "rect", { x: fx + 30 + c * 27, y: y - 3, width: 23, height: 6, rx: 3, fill: j === 3 ? "none" : C.line }));
+    });
+    text(g, fx + 132, fy + 30, "a PDB file:", { size: 10.5, fill: C.muted });
+    text(g, fx + 132, fy + 44, "x y z per atom", { size: 10.5, fill: C.muted });
+    const c = last[2].p;
+    s(g, "path", { d: `M${fx + 111},${fy + 41} C${c[0] - 40},${fy + 60} ${c[0] - 30},${c[1] - 30} ${c[0] - 6},${c[1] - 7}`, fill: "none", stroke: C.grey, "stroke-width": 0.9, "stroke-dasharray": "1.5 2.5" });
+
+    // the model writes: the next amino acid, and the O it was missing
+    g = panels[1]; z = zig(78, 130, 3, 24, 11);
+    const ctx = z.slice(0, 3), nx = z.slice(3, 6);
+    ctx.forEach((a, i) => { if (i) bond(g, ctx[i - 1].p, a.p, C.grey, 0.45); });
+    bond(g, ctx[2].p, nx[0].p, C.m); nx.forEach((a, i) => { if (i) bond(g, nx[i - 1].p, a.p, C.m); });
+    bond(g, ctx[2].p, ctx[2].o, C.m, 0.4); bond(g, nx[2].p, nx[2].o, C.m);
+    ctx.forEach(a => atom(g, a.p, C.grey, 0.45));
+    atom(g, ctx[2].o, C.m, 0.4);
+    nx.forEach(a => atom(g, a.p, C.m)); atom(g, nx[2].o, C.m);
+    nx.forEach(a => lab(g, a, C.m));
+    text(g, nx[2].o[0] + 9, nx[2].o[1] + 4, "O", { size: 9.5, fill: C.m });
+    text(g, ctx[2].o[0] + 9, ctx[2].o[1] + 4, "O", { size: 9.5, fill: C.m, op: 0.5 });
+    bracket(g, nx[0].p[0] - 7, nx[2].p[0] + 7, 172, "the next amino acid", C.m);
+
+    // scored: psi, side view. The CA-C bond is the axis; the next N swings around it on a circle (an ellipse in
+    // perspective). Angle 0 = in the plane of N-CA-C on the given N's side (top), increasing toward the reader.
+    g = panels[2];
+    const ay = 92, xN = 30, xCA = 74, xC = 140, cx = 168, rx = 24, ry = 54;
+    const on = a => { const r = a * Math.PI / 180; return [cx + rx * Math.sin(r), ay - ry * Math.cos(r)]; };
+    const aT = D.psi.true, aF = D.psi.fable, aK = D.psi.knn;
+    s(g, "ellipse", { cx, cy: ay, rx, ry, fill: "none", stroke: C.grey, "stroke-width": 1, "stroke-dasharray": "2 3" });
+    bond(g, [xC, ay], [cx + rx + 30, ay], C.line, 1, 1, "3 3");  // the axis, continued
+    // psi: from the plane (top) round to the true N, along the circle
+    let d = "", n = 24;
+    for (let i = 0; i <= n; i++) { const [x, y] = on(aT * i / n); d += (i ? " L" : "M") + x.toFixed(1) + "," + y.toFixed(1); }
+    s(g, "path", { d, fill: "none", stroke: C.ink, "stroke-width": 1.2 });
+    const pm = on(aT / 2); text(g, pm[0] + 9, pm[1] + 4, "ψ", { size: 15, fill: C.ink, italic: true });
+    bond(g, [cx, ay - ry], [cx, ay], C.line, 1, 1);  // the plane of N-CA-C, seen edge on
+    // the given backbone and the bond being turned
+    bond(g, [xN, ay - 34], [xCA, ay], C.grey); bond(g, [xCA, ay], [xC, ay], C.grey, 1, 2.6);
+    // a small turn around the axis
+    const tx = (xCA + xC) / 2;
+    s(g, "path", { d: `M${tx - 4},${ay - 9} A5,10 0 1 1 ${tx - 4},${ay + 9}`, fill: "none", stroke: C.muted, "stroke-width": 1 });
+    s(g, "path", { d: `M${tx - 9},${ay + 6} L${tx - 4},${ay + 9} L${tx - 7},${ay + 14}`, fill: "none", stroke: C.muted, "stroke-width": 1, "stroke-linejoin": "round" });
+    // the three answers
+    bond(g, [xC, ay], on(aK), C.grey, 1, 1.2, "3 3"); ring(g, on(aK), C.grey, "2 2");
+    bond(g, [xC, ay], on(aT), C.ink, 1, 1);
+    bond(g, [xC, ay], on(aF), C.m, 1, BOND);
+    atom(g, on(aF), C.m); ring(g, on(aT), C.ink);
+    atom(g, [xN, ay - 34], C.grey); atom(g, [xCA, ay], C.grey); atom(g, [xC, ay], C.grey);
+    text(g, xN, ay - 44, "N", { size: 9.5, anchor: "middle" });
+    text(g, xCA, ay + 18, "CA", { size: 9.5, anchor: "middle" });
+    text(g, xC - 2, ay + 18, "C", { size: 9.5, anchor: "middle" });
+    const pF = on(aF), pK = on(aK);
+    text(g, pF[0] + 14, pF[1] - 2, D.err, { size: 20, fill: C.m });
+    text(g, pF[0] + 14, pF[1] + 12, D.model, { size: 10.5, fill: C.muted });
+    text(g, pF[0] + 14, pF[1] + 25, "ring: the true N", { size: 10.5, fill: C.muted });
+    text(g, pK[0] - 70, pK[1] + 34, D.knnErr, { size: 20, fill: C.grey });
+    text(g, pK[0] - 70, pK[1] + 48, "closest known fragment", { size: 10.5, fill: C.muted });
+  },
+
+  chain(panels) {
+    const f = fitter([D.truth, D.model], [22, 34, 230, 188]);
+    const T = f(D.truth), M = f(D.model), K = D.given;
+    // given: the first amino acids (3D), and the sequence
+    let g = panels[0];
+    mol(g, [{ bb: D.truthBB.slice(0, K), color: C.muted }], { top: 26, bottom: 18, zoom: 0.9 });
+    D.seq.slice(0, 8).split("").forEach((ch, i) => { const x = 2 + i * 19; s(g, "rect", { x, y: 0, width: 16, height: 17, rx: 3, fill: C.panel });
+      text(g, x + 8, 12.5, ch, { size: 10, fill: C.ink, anchor: "middle" }); });
+    text(g, 2 + 8 * 19 + 3, 12.5, "… the sequence", { size: 10.5, fill: C.muted });
+    key(g, [[`amino acids 1–${K}`, C.muted]], H - 2);
+    // writes: the rest, next to the true chain
+    g = panels[1];
+    mol(g, [{ bb: D.truthBB, color: C.grey, op: 0.4 }, { bb: D.modelBB, ranges: [[1, K, C.muted], [K + 1, D.modelBB.length, C.m]] }],
+        { top: 4, bottom: 18, zoom: 0.95 });
+    key(g, [[D.modelName, C.m], ["given", C.muted], ["true", C.grey, 0.5]], H - 2);
+    // scored: lDDT counts the short distances that are kept
+    g = panels[2];
+    const pair = (y, len, col, dash, w = 1.2) => { bond(g, [24, y], [24 + len, y], col, 1, w, dash); atom(g, [24, y], col); atom(g, [24 + len, y], col); };
+    [[30, 52, 53, "kept"], [74, 70, 104, "broken"]].forEach(([y, a, b, lab]) => {
+      pair(y, a, C.grey, "3 3"); pair(y + 15, b, C.m);
+      text(g, 148, y + 11, lab, { size: 11, fill: lab === "kept" ? C.m : C.muted });
+    });
+    text(g, 24, 14, "true distance, and as written", { size: 10, fill: C.muted });
+    big(g, 24, 160, D.score, D.modelName, C.m); big(g, 124, 160, D.ref, "ESMFold", C.grey);
+  },
+
+  dock(panels) {
+    // given: chain A, chain B turned and moved away (3D), contact pairs
+    let g = panels[0];
+    mol(g, [{ xyz: D.A3, color: C.grey, w: 0.4 }, { xyz: D.Bg3, color: C.grey, w: 0.4, op: 0.45 }],
+        { top: 4, bottom: 18, zoom: 1.35, links: D.contacts.map(([i, j]) => [D.A3[i], D.Bg3[j]]) });
+    key(g, [["chain A", C.grey], ["chain B", C.grey, 0.45], ["contacts", C.muted, 1, true]], H - 2);
+    let f, A, Bg;
+    // writes: the rigid move
+    g = panels[1];
+    f = fitter([D.A, D.Bg, D.Bt], [10, 26, 270, 192]); A = f(D.A); Bg = f(D.Bg); const Bt = f(D.Bt);
+    trace(g, A, C.grey, 1.8); trace(g, Bg, C.grey, 1.8, { op: 0.45 });
+    const p0 = cen(Bg), p1 = cen(Bt), top = Math.min(...Bg.concat(A).map(p => p[1])), a0 = [p0[0] - 6, top - 4], a1 = [p1[0] + 14, top + 8];
+    const mid = [(a0[0] + a1[0]) / 2, top - 34];
+    s(g, "path", { d: `M${a0[0]},${a0[1]} Q${mid[0]},${mid[1]} ${a1[0]},${a1[1]}`, fill: "none", stroke: C.m, "stroke-width": 1.8, "stroke-linecap": "round" });
+    const ang = Math.atan2(a1[1] - mid[1], a1[0] - mid[0]);
+    s(g, "path", { d: `M${a1[0] - 8 * Math.cos(ang - 0.45)},${a1[1] - 8 * Math.sin(ang - 0.45)} L${a1[0]},${a1[1]} L${a1[0] - 8 * Math.cos(ang + 0.45)},${a1[1] - 8 * Math.sin(ang + 0.45)}`,
+      fill: "none", stroke: C.m, "stroke-width": 1.8, "stroke-linecap": "round", "stroke-linejoin": "round" });
+    // R (3x3) and t (3), empty cells
+    const gx = mid[0] - 26, gy = top - 58;
+    text(g, gx - 6, gy + 16, "R", { size: 13, fill: C.m, anchor: "end", italic: true });
+    for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) s(g, "rect", { x: gx + c * 9, y: gy + r * 9, width: 7, height: 7, rx: 1.2, fill: "none", stroke: C.m, "stroke-width": 0.9 });
+    text(g, gx + 40, gy + 16, "t", { size: 13, fill: C.m, italic: true });
+    for (let r = 0; r < 3; r++) s(g, "rect", { x: gx + 48, y: gy + r * 9, width: 7, height: 7, rx: 1.2, fill: "none", stroke: C.m, "stroke-width": 0.9 });
+    // scored: B where the model put it, over the true B (3D)
+    g = panels[2];
+    mol(g, [{ xyz: D.Bt3, color: C.grey, w: 2.4, op: 0.3 }, { xyz: D.A3, color: C.grey, w: 0.4 }, { xyz: D.Bp3, color: C.m, w: 0.4 }],
+        { top: 0, bottom: 64, zoom: 1.1 });
+    key(g, [["chain A", C.grey], ["B as placed", C.m], ["true B", C.grey, 0.3]], H - 54);
+    big(g, 24, 180, D.score, D.model, C.m); big(g, 124, 180, D.ref, "B left as given", C.grey);
+  },
+};
+
+root.querySelector("." + P + "ask").textContent = D.ask;
+const row = root.querySelector("." + P + "row"), panels = [];
+D.steps.forEach((st, i) => {
+  h("div", "lab" + (i === 1 ? " m" : ""), st.label, row);
+  h("div", "sub", st.sub, row);
+  const pan = h("div", "pan", null, row);
+  const svg = document.createElementNS(NS, "svg"); svg.setAttribute("viewBox", `0 0 ${W} ${H}`); pan.appendChild(svg); panels.push(svg);
+});
+DRAW[D.kind](panels);
+function fit() {
+  const narrow = root.clientWidth < 640;
+  root.classList.toggle("narrow", narrow);
+  panels.forEach(svg => {  // on a phone each drawing keeps only its own height
+    if (!narrow || svg.parentNode.classList.contains(P + "3d")) { svg.setAttribute("viewBox", `0 0 ${W} ${H}`); return; }
+    const b = svg.getBBox();
+    svg.setAttribute("viewBox", `0 ${Math.floor(b.y - 6)} ${W} ${Math.ceil(b.height + 12)}`);
+  });
+}
+fit(); let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { fit(); viewers.forEach(v => { v.resize(); v.render(); }); }, 80); });
+})();
+</script>
+</figure>

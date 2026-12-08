@@ -1,0 +1,132 @@
+<figure class="fig TX" id="TX">
+<style>
+.TX-ask { font-family: var(--serif); font-style: italic; font-size: 17px; color: var(--ink); margin: 0 0 14px; }
+.TX-bar { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
+.TX-bar .pill { font-size: 12.5px; }
+.TX-bar .TX-replay { border: none; background: none; color: var(--muted); font-size: 12.5px; cursor: pointer; padding: 3px 6px; text-decoration: underline dotted; text-underline-offset: 3px; }
+.TX-grid { display: grid; grid-template-columns: 1fr 268px; column-gap: 32px; align-items: start; }
+.TX-view { position: relative; height: 340px; }
+.TX-mol { position: absolute; inset: 0; cursor: grab; }
+.TX-drag { position: absolute; right: 2px; bottom: 0; font-size: 10.5px; color: var(--baseline); pointer-events: none; }
+.TX-tag { position: absolute; left: 2px; top: 2px; font-size: 12px; color: var(--muted); pointer-events: none; line-height: 1.45; max-width: 70%; }
+.TX-tag b { font-weight: 500; color: var(--ink); }
+.TX-steps { margin: 0; padding: 0; list-style: none; }
+.TX-steps li { font-size: 13px; line-height: 1.5; padding: 10px 0 12px; border-top: 1px solid var(--line); color: var(--baseline); cursor: pointer; transition: color .2s; }
+.TX-steps li:first-child { border-top: none; padding-top: 2px; }
+.TX-steps li.TX-on { color: var(--body); }
+.TX-steps .TX-lab { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 3px; }
+.TX-steps li.TX-on .TX-lab { color: var(--muted); }
+.TX-steps .TX-txt { font-size: 13px; line-height: 1.5; }
+.TX-steps .TX-big { display: block; font-size: 24px; line-height: 1.3; letter-spacing: -0.01em; margin: 4px 0 1px; }
+.TX-levels { display: flex; gap: 10px; margin-top: 9px; flex-wrap: wrap; }
+.TX-levels div { font-size: 11px; color: var(--muted); text-align: center; line-height: 1.3; }
+.TX-levels svg { display: block; margin: 0 auto 2px; }
+.TX.narrow .TX-grid { grid-template-columns: 1fr; }
+.TX.narrow .TX-view { height: 300px; margin-bottom: 12px; }
+</style>
+<p class="TX-ask">Put chain B back against chain A.</p>
+<div class="TX-bar"></div>
+<div class="TX-grid">
+  <div class="TX-view"><div class="TX-mol"></div><div class="TX-tag"></div><div class="TX-drag">drag to rotate</div></div>
+  <ol class="TX-steps"></ol>
+</div>
+<figcaption>CAPTION</figcaption>
+<script>
+(() => {
+const D = /*DATA*/{}/*END*/;
+const root = document.getElementById("TX"), P = "TX-", NS = "http://www.w3.org/2000/svg";
+const css = v => getComputedStyle(root).getPropertyValue(v).trim();
+const C = { A: css("--baseline"), B: css("--MODEL"), line: css("--muted"), shadow: css("--muted"), bg: css("--bg"), ink: css("--ink") };
+const h = (tag, cls, html, parent) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; if (parent) parent.appendChild(e); return e; };
+const STEPS = [
+  { key: "Given", btn: "1 · Given", txt: `Chain A, and chain B turned and moved away; ${D.contacts.length} pairs of residues in contact (C-alphas within 8 Å).`, tag: "<b>Given:</b> chain A, chain B moved away, contact pairs" },
+  { key: "The model writes B", btn: "2 · The model writes B", txt: `The model writes chain B’s new coordinates (later, we also ask for just one rigid move: rotate R, shift t). Here, ${D.model}’s ${D.written} C-alpha lines; B glides to the rigid fit of them (within ${D.fit} Å).`, tag: "the model writes chain B’s new coordinates" },
+  { key: "Compare", btn: "3 · Compare", txt: `Against the true B (shadow), by DockQ: <span class="TX-big" style="color:var(--MODEL)">${D.dockq}</span>acceptable from 0.23; B left where it was given scores ${D.left}.`, tag: "the true B as a shadow" },
+];
+
+// controls and the step list
+const bar = root.querySelector("." + P + "bar"), list = root.querySelector("." + P + "steps"), tag = root.querySelector("." + P + "tag");
+const btns = STEPS.map((st, i) => { const b = h("button", "pill", st.btn, bar); b.onclick = () => go(i); return b; });
+const replay = h("button", P + "replay", "replay", bar); replay.onclick = () => { go(0, true); setTimeout(() => go(1), 450); };
+const items = STEPS.map((st, i) => { const li = h("li", null, `<span class="${P}lab">${st.key}</span><span class="${P}txt">${st.txt}</span>`, list); li.onclick = () => go(i); return li; });
+// contact levels: how much a number of pairs fixes
+const lv = h("div", P + "levels", null, items[0]);
+[[0, "nothing fixed"], [1, "a point"], [2, "an axis"], [4, "locked"]].forEach(([n, t]) => {
+  const d = h("div", null, null, lv);
+  const svg = document.createElementNS(NS, "svg"); svg.setAttribute("width", 46); svg.setAttribute("height", 22); d.appendChild(svg);
+  const add = (tg, a) => { const e = document.createElementNS(NS, tg); for (const k in a) e.setAttribute(k, a[k]); svg.appendChild(e); };
+  add("rect", { x: 1, y: 3, width: 14, height: 16, rx: 4, fill: C.A });
+  add("circle", { cx: 37, cy: 11, r: 7.5, fill: "none", stroke: C.B, "stroke-width": 1.4 });
+  const ys = { 0: [], 1: [11], 2: [7, 15], 4: [5, 9, 13, 17] }[n];
+  ys.forEach(y => add("line", { x1: 15, y1: y, x2: 31 - (Math.abs(y - 11) > 4 ? -1 : 0), y2: y, stroke: C.line, "stroke-width": 1, "stroke-dasharray": "2 2" }));
+  h("span", null, `${n} ${n === 1 ? "pair" : "pairs"}<br>${t}`, d);
+});
+
+// geometry: B = (local) R(u) + centre(u), the rigid move interpolated (rotation about B's centre, then shift)
+const rot = (ax, deg) => { const t = deg * Math.PI / 180, c = Math.cos(t), s = Math.sin(t), [x, y, z] = ax, k = 1 - c;
+  return [[c + x * x * k, x * y * k - z * s, x * z * k + y * s], [y * x * k + z * s, c + y * y * k, y * z * k - x * s], [z * x * k - y * s, z * y * k + x * s, c + z * z * k]]; };
+const apply = (Rm, p, c) => [0, 1, 2].map(i => Rm[i][0] * p[0] + Rm[i][1] * p[1] + Rm[i][2] * p[2] + c[i]);
+const Bat = u => { const Rm = rot(D.axis, D.angle * u), c = D.start.map((v, i) => v + (D.end[i] - v) * u); return D.B.map(res => res.map(p => apply(Rm, p, c))); };
+const pdb = (chain, names, xyz) => xyz.map((res, i) => res.map((p, j) => {
+  const at = ["N", "CA", "C", "O"][j];
+  return "ATOM  " + String(i * 4 + j + 1).padStart(5) + "  " + at.padEnd(3) + " " + names[i] + " " + chain + String(i + 1).padStart(4) + "    " +
+    p.map(v => v.toFixed(3).padStart(8)).join("") + "  1.00  0.00           " + at[0];
+}).join("\n")).join("\n") + "\nEND\n";
+const V = p => ({ x: p[0], y: p[1], z: p[2] });
+
+let home = null, viewer = null, mB = null, mTrue = null, step = 0, raf = null, u = 0;
+function drawB(uu) {
+  u = uu;
+  if (mB) viewer.removeModel(mB);
+  mB = viewer.addModel(pdb("B", D.namesB, Bat(uu)), "pdb");
+  mB.setStyle({}, { cartoon: { color: C.B, thickness: 0.35 } });
+  viewer.removeAllShapes();
+  const Bx = Bat(uu);
+  if (uu < 0.999) D.contacts.forEach(([i, j]) => {  // contact pairs: dashed links between their C-alphas
+    const a = V(D.A[i][1]), b = V(Bx[j][1]);
+    viewer.addCylinder({ start: a, end: b, radius: 0.13, color: C.line, dashed: true, dashLength: 1.0, gapLength: 0.8 });
+    viewer.addSphere({ center: a, radius: 0.85, color: C.line }); viewer.addSphere({ center: b, radius: 0.85, color: C.line });
+  });
+  viewer.render();
+}
+function animate(from, to, ms) {
+  cancelAnimationFrame(raf);
+  const t0 = performance.now();
+  const tick = now => { const k = Math.min((now - t0) / ms, 1), e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+    drawB(from + (to - from) * e); if (k < 1) raf = requestAnimationFrame(tick); else { viewer.zoomTo({}, 700); } };
+  raf = requestAnimationFrame(tick);
+}
+function go(i, instant) {
+  step = i;
+  btns.forEach((b, j) => b.classList.toggle("on", j === i));
+  items.forEach((li, j) => li.classList.toggle(P + "on", j <= i));
+  tag.innerHTML = STEPS[i].tag;
+  if (!viewer) return;
+  if (mTrue) { viewer.removeModel(mTrue); mTrue = null; }
+  if (i === 0) { cancelAnimationFrame(raf); drawB(0); if (home) viewer.setView(home); }
+  else if (i === 1) { if (instant) drawB(1); else animate(u > 0.999 ? 0 : u, 1, 1500); }
+  else {
+    cancelAnimationFrame(raf); drawB(1);
+    mTrue = viewer.addModel(pdb("C", D.namesB, D.Btrue), "pdb");
+    mTrue.setStyle({}, { cartoon: { color: C.shadow, opacity: 0.38, thickness: 0.6 } });
+    viewer.zoomTo({}, instant ? 0 : 900);
+    viewer.render();
+  }
+}
+const MOL = "https://cdn.jsdelivr.net/npm/3dmol@2.4.2/build/3Dmol-min.js";
+window.__mol = window.__mol || new Promise(r => { const sc = document.createElement("script"); sc.src = MOL; sc.onload = r; document.head.appendChild(sc); });
+window.__mol.then(() => {
+  const el = root.querySelector("." + P + "mol");
+  viewer = $3Dmol.createViewer(el, { backgroundColor: C.bg, antialias: true });
+  viewer.addModel(pdb("A", D.namesA, D.A), "pdb").setStyle({}, { cartoon: { color: C.A, thickness: 0.35 } });
+  drawB(0);
+  viewer.zoomTo(); viewer.zoom(1.05); viewer.render(); home = viewer.getView();
+  new ResizeObserver(() => { viewer.resize(); viewer.render(); }).observe(el);
+  go(step, true);
+});
+go(0, true);
+function fit() { root.classList.toggle("narrow", root.clientWidth < 640); }
+fit(); addEventListener("resize", fit);
+})();
+</script>
+</figure>
