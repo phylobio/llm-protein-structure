@@ -76,4 +76,4 @@ if __name__ == "__main__":
         print(cs[1]["prompt"][:700])
         raise SystemExit("dry run; pass --run")
     for m in sys.argv[1].split(","):
-        probe.run(cs, m, Path(f"results/equivariance/{m}.jsonl"), 2000)
+        probe.run(cs, m, Path(f"results/equivariance/{m}.jsonl"), 8000)  # as results/a; Fable and Opus 5.5 ran at 2000 (replies ~200)

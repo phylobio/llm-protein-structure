@@ -92,7 +92,7 @@ function draw() {
   const [m, h] = D.panels;
   root.querySelector("figcaption").innerHTML =
     `Fable 5.2, next residue, ${m.pts.length} cases from new proteins, PDB. Each dot is one case: its ψ error with more effort (x) ` +
-    `against the same case at low effort, where Fable never thinks (y). At medium effort: <b style="color:var(--fable)">red</b>, ` +
+    `against the same case at low effort, where Fable never thinks on this task (y). At medium effort: <b style="color:var(--fable)">red</b>, ` +
     `the ${m.think.n} cases where Fable chose to think, median ${f1(m.think.low)}° without thinking and ${f1(m.think.eff)}° with it; ` +
     `<span style="color:var(--muted)">gray</span>, the ${m.no.n} where it did not, ${m.no.worse} of them worse, as asking the same ` +
     `question twice would give. At high effort, where Fable thinks every time: ${h.think.worse} of ${h.think.n} worse, median ` +

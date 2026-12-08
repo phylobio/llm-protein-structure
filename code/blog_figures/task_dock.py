@@ -115,8 +115,8 @@ data = {
     "written": int(ok.sum()), "nB": len(nb),
 }
 cap = (f"PDB {PDB}, a new dimer, as backbone cartoons; the shadow is the true B. B was given {away:.0f} Å from A, center to center, "
-       f"and is shown nearer here. {NAME}, given {len(given)} pairs of residues in contact, wrote {int(ok.sum())} C-alpha lines for B; B moves to the rigid fit of them (within "
-       f"{fit_rmsd:.1f} Å). DockQ is acceptable from 0.23; B left where it was given would score {left:.2f}. Later we also ask for just "
+       f"and is shown nearer here. {NAME}, given {len(given)} pairs of residues in contact, wrote {int(ok.sum())} of B's {len(nb)} C-alpha lines; B moves to the rigid fit of them (within "
+       f"{fit_rmsd:.1f} Å). DockQ is acceptable from 0.23; B left where it was given would score {left:.2f}. Below, we also ask for just "
        f"the rigid move (R, t).")
 write("task_dock", "body", data, cap, template="blog/build/task_dock_template.html")
 print(json.dumps({"lines": len(lines), "hints": [(i + 1, j + 1) for i, j in given], "dockq": round(q["dockq"], 3),
