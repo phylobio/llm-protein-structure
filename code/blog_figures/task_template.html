@@ -125,29 +125,30 @@ const DRAW = {
       if (a.name === "C") text(g, a.p[0] + 8, a.p[1] + (a.up ? 12 : -5), "C", { size: 9.5, fill: col, op });
       else text(g, a.p[0], a.p[1] + (a.up ? -10 : 18), a.name, { size: 9.5, anchor: "middle", fill: col, op });
     };
-    // given: amino acids fading in from the left; the last ends at C, its O withheld
-    let g = panels[0], z = zig(30, 130, 3, 24, 11);
-    const op = r => [0.18, 0.5, 1][r];
+    // given: the chain so far (its last amino acid ends at C, the O withheld) and, beside it, what a PDB file holds
+    let g = panels[0], z = zig(24, 130, 2, 24, 11);
+    const op = r => [0.5, 1][r];
     z.forEach((a, i) => { if (i) bond(g, z[i - 1].p, a.p, C.grey, Math.min(op(a.res), op(z[i - 1].res))); });
-    z.forEach(a => { if (a.name === "C" && a.res < 2) { bond(g, a.p, a.o, C.grey, op(a.res)); atom(g, a.o, C.grey, op(a.res)); } });
+    bond(g, z[2].p, z[2].o, C.grey, op(0)); atom(g, z[2].o, C.grey, op(0));
     z.forEach(a => atom(g, a.p, C.grey, op(a.res)));
-    const last = z.slice(6);
+    const last = z.slice(3);
     ring(g, last[2].o, C.grey, "2 2");
     last.forEach(a => lab(g, a, C.muted));
-    [1, 2].forEach(r => bracket(g, z[3 * r].p[0] - 7, z[3 * r + 2].p[0] + 7, 172, r === 2 ? "one amino acid" : null, C.grey, op(r)));
-    // a PDB file: one line per atom, three numbers each
-    const fx = 40, fy = 10;
-    s(g, "path", { d: `M${fx},${fy} H${fx + 112} L${fx + 122},${fy + 10} V${fy + 66} H${fx} Z M${fx + 112},${fy} V${fy + 10} H${fx + 122}`,
-      fill: "none", stroke: C.grey, "stroke-width": 1, "stroke-linejoin": "round" });
+    [0, 1].forEach(r => bracket(g, z[3 * r].p[0] - 7, z[3 * r + 2].p[0] + 7, 172, r === 1 ? "one amino acid" : null, C.grey, op(r)));
+    // a PDB file: one line per atom, three numbers each; its rows level with the atoms they hold
+    const fx = 180, fy = 108, k = 0.78, F = (x, y) => [fx + k * x, fy + k * y];
+    const fg = s(g, "g", { transform: `translate(${fx},${fy}) scale(${k})` });
+    s(fg, "path", { d: "M0,0 H112 L122,10 V66 H0 Z M112,0 V10 H122", fill: "none", stroke: C.grey, "stroke-width": 1 / k, "stroke-linejoin": "round" });
     ["N", "CA", "C", ""].forEach((nm, j) => {
-      const y = fy + 15 + j * 13;
-      if (nm) text(g, fx + 24, y + 3.5, nm, { size: 9, fill: C.muted, anchor: "end" });
-      [0, 1, 2].forEach(c => s(g, "rect", { x: fx + 30 + c * 27, y: y - 3, width: 23, height: 6, rx: 3, fill: j === 3 ? "none" : C.line }));
+      const y = 15 + j * 13;
+      if (nm) text(fg, 24, y + 3.5, nm, { size: 9 / k, fill: C.muted, anchor: "end" });
+      [0, 1, 2].forEach(c => s(fg, "rect", { x: 30 + c * 27, y: y - 3, width: 23, height: 6, rx: 3, fill: j === 3 ? "none" : C.line }));
     });
-    text(g, fx + 132, fy + 30, "a PDB file:", { size: 10.5, fill: C.muted });
-    text(g, fx + 132, fy + 44, "x y z per atom", { size: 10.5, fill: C.muted });
-    const c = last[2].p;
-    s(g, "path", { d: `M${fx + 111},${fy + 41} C${c[0] - 40},${fy + 60} ${c[0] - 30},${c[1] - 30} ${c[0] - 6},${c[1] - 7}`, fill: "none", stroke: C.grey, "stroke-width": 0.9, "stroke-dasharray": "1.5 2.5" });
+    const [tx0, ty0] = F(0, 66);
+    text(g, tx0, ty0 + 14, "a PDB file:", { size: 10.5, fill: C.muted });
+    text(g, tx0, ty0 + 28, "x y z per atom", { size: 10.5, fill: C.muted });
+    const c = last[2].p, [ex, ey] = F(-2, 41);
+    bond(g, [c[0] + 8, c[1]], [ex, ey], C.grey, 1, 0.9, "1.5 2.5");
 
     // the model writes: the next amino acid, and the O it was missing
     g = panels[1]; z = zig(78, 130, 3, 24, 11);
@@ -166,7 +167,7 @@ const DRAW = {
     // scored: psi, side view. The CA-C bond is the axis; the next N swings around it on a circle (an ellipse in
     // perspective). Angle 0 = in the plane of N-CA-C on the given N's side (top), increasing toward the reader.
     g = panels[2];
-    const ay = 92, xN = 30, xCA = 74, xC = 140, cx = 168, rx = 24, ry = 54;
+    const ay = 126, xN = 30, xCA = 74, xC = 140, cx = 168, rx = 21, ry = 38;
     const on = a => { const r = a * Math.PI / 180; return [cx + rx * Math.sin(r), ay - ry * Math.cos(r)]; };
     const aT = D.psi.true, aF = D.psi.fable, aK = D.psi.knn;
     s(g, "ellipse", { cx, cy: ay, rx, ry, fill: "none", stroke: C.grey, "stroke-width": 1, "stroke-dasharray": "2 3" });
@@ -178,7 +179,7 @@ const DRAW = {
     const pm = on(aT / 2); text(g, pm[0] + 9, pm[1] + 4, "ψ", { size: 15, fill: C.ink, italic: true });
     bond(g, [cx, ay - ry], [cx, ay], C.line, 1, 1);  // the plane of N-CA-C, seen edge on
     // the given backbone and the bond being turned
-    bond(g, [xN, ay - 34], [xCA, ay], C.grey); bond(g, [xCA, ay], [xC, ay], C.grey, 1, 2.6);
+    bond(g, [xN, ay - 28], [xCA, ay], C.grey); bond(g, [xCA, ay], [xC, ay], C.grey, 1, 2.6);
     // a small turn around the axis
     const tx = (xCA + xC) / 2;
     s(g, "path", { d: `M${tx - 4},${ay - 9} A5,10 0 1 1 ${tx - 4},${ay + 9}`, fill: "none", stroke: C.muted, "stroke-width": 1 });
@@ -188,16 +189,16 @@ const DRAW = {
     bond(g, [xC, ay], on(aT), C.ink, 1, 1);
     bond(g, [xC, ay], on(aF), C.m, 1, BOND);
     atom(g, on(aF), C.m); ring(g, on(aT), C.ink);
-    atom(g, [xN, ay - 34], C.grey); atom(g, [xCA, ay], C.grey); atom(g, [xC, ay], C.grey);
-    text(g, xN, ay - 44, "N", { size: 9.5, anchor: "middle" });
+    atom(g, [xN, ay - 28], C.grey); atom(g, [xCA, ay], C.grey); atom(g, [xC, ay], C.grey);
+    text(g, xN, ay - 38, "N", { size: 9.5, anchor: "middle" });
     text(g, xCA, ay + 18, "CA", { size: 9.5, anchor: "middle" });
     text(g, xC - 2, ay + 18, "C", { size: 9.5, anchor: "middle" });
     const pF = on(aF), pK = on(aK);
     text(g, pF[0] + 14, pF[1] - 2, D.err, { size: 20, fill: C.m });
     text(g, pF[0] + 14, pF[1] + 12, D.model, { size: 10.5, fill: C.muted });
     text(g, pF[0] + 14, pF[1] + 25, "ring: the true N", { size: 10.5, fill: C.muted });
-    text(g, pK[0] - 70, pK[1] + 34, D.knnErr, { size: 20, fill: C.grey });
-    text(g, pK[0] - 70, pK[1] + 48, "closest known fragment", { size: 10.5, fill: C.muted });
+    text(g, pK[0] - 70, pK[1] + 24, D.knnErr, { size: 20, fill: C.grey });
+    text(g, pK[0] - 70, pK[1] + 37, "closest known fragment", { size: 10.5, fill: C.muted });
   },
 
   chain(panels) {
@@ -270,10 +271,17 @@ DRAW[D.kind](panels);
 function fit() {
   const narrow = root.clientWidth < 640;
   root.classList.toggle("narrow", narrow);
-  panels.forEach(svg => {  // on a phone each drawing keeps only its own height
-    if (!narrow || svg.parentNode.classList.contains(P + "3d")) { svg.setAttribute("viewBox", `0 0 ${W} ${H}`); return; }
-    const b = svg.getBBox();
-    svg.setAttribute("viewBox", `0 ${Math.floor(b.y - 6)} ${W} ${Math.ceil(b.height + 12)}`);
+  // side by side, the drawings share the rows they use, so none keeps empty space above or below the others;
+  // on a phone each drawing keeps only its own height
+  const flat = panels.filter(svg => !svg.parentNode.classList.contains(P + "3d"));
+  flat.forEach(svg => svg.setAttribute("viewBox", `0 0 ${W} ${H}`));
+  const bb = flat.map(svg => svg.getBBox());
+  const y0 = Math.min(...bb.map(b => b.y)), y1 = Math.max(...bb.map(b => b.y + b.height));
+  flat.forEach((svg, i) => {
+    const shared = !narrow && flat.length === panels.length;  // only when every drawing is flat (no 3D view to match)
+    const top = narrow ? Math.floor(bb[i].y - 6) : shared ? Math.max(0, Math.floor(y0 - 6)) : 0;
+    const bottom = narrow ? Math.ceil(bb[i].y + bb[i].height + 6) : shared ? Math.min(H, Math.ceil(y1 + 6)) : H;
+    svg.setAttribute("viewBox", `0 ${top} ${W} ${bottom - top}`);
   });
 }
 fit(); let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { fit(); viewers.forEach(v => { v.resize(); v.render(); }); }, 80); });

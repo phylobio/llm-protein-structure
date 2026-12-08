@@ -1,7 +1,7 @@
-"""blog/figs/equiv_strip.html: turning the protein changes the answers no more than asking again. Free.
+"""blog/figs/equiv_strip.html: rotating the protein changes the answers no more than asking again. Free.
 
 Per protein (71), the spread of the 8 psi answers (median pairwise difference, results/equivariance/scored.tsv)
-when the same file is sent 8 times and when the protein is turned at random 8 times (answers turned back).
+when the same file is sent 8 times and when the protein is rotated at random 8 times (answers rotated back).
 Medians and the paired per-protein difference with 95% bootstrap intervals come from blog/figs/equivariance.html's
 data (build/equivariance.py), so the numbers match the text.
 
@@ -24,7 +24,7 @@ for m, name, var in MODELS:
     s, p = ref["summary"][m], ref["paired"][m]
     data["models"].append({"name": name, "color": var,
                            "rows": [{"label": "same file, asked 8 times", "v": [round(x, 2) for x in w.orig], "med": s["orig_spread_psi"]},
-                                    {"label": "turned at random, 8 times", "v": [round(x, 2) for x in w.rot], "med": s["rot_spread_psi"]}],
+                                    {"label": "rotated at random, 8 times", "v": [round(x, 2) for x in w.rot], "med": s["rot_spread_psi"]}],
                            "diff": p["rot_minus_orig"], "text": p["text_minus_orig"]})
 
 html = """<figure class="fig" id="equiv_strip">
@@ -36,7 +36,7 @@ html = """<figure class="fig" id="equiv_strip">
 #equiv_strip .es-pills button.on { background:var(--ink); color:var(--bg); border-color:var(--ink); }
 #equiv_strip svg { display:block; width:100%; font-family:var(--sans); overflow:visible; }
 </style>
-<div class="es-top"><div class="es-head">Turning the protein changes the answers no more than asking again</div><div class="es-pills"></div></div>
+<div class="es-top"><div class="es-head">Rotating the protein changes the answers no more than asking again</div><div class="es-pills"></div></div>
 <div class="es-chart"><svg></svg></div>
 <figcaption></figcaption>
 <script>
@@ -82,9 +82,9 @@ function draw() {
   });
   const [dm, lo, hi] = M.diff, [tm, tlo, thi] = M.text, sg = v => (v >= 0 ? "+" : "\\u2212") + (Math.round(Math.abs(v) * 10 + 1e-9) / 10).toFixed(1);
   root.querySelector("figcaption").innerHTML =
-    `${M.name}: each dot is one of ${D.n} proteins, sent ${D.rep} times as filed and ${D.rep} times turned at random ` +
-    `(the turned answers turned back); its position is how far apart those ${D.rep} answers are. Black bars: medians. ` +
-    `Per protein, turning changes this by ${sg(dm)}° (95% interval ${sg(lo)} to ${sg(hi)}); as a control, rewriting only the ` +
+    `${M.name}: each dot is one of ${D.n} proteins, sent ${D.rep} times as filed and ${D.rep} times rotated at random ` +
+    `(the rotated answers rotated back); its position is how far apart those ${D.rep} answers are. Black bars: medians. ` +
+    `Per protein, rotating changes this by ${sg(dm)}° (95% interval ${sg(lo)} to ${sg(hi)}); as a control, rewriting only the ` +
     `file's serial numbers and B-factors changes it by ${sg(tm)}° (${sg(tlo)} to ${sg(thi)}). Arrows: beyond ${XMAX}°.`;
 }
 draw(); new ResizeObserver(() => draw()).observe(box);

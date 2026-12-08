@@ -7,7 +7,8 @@ A, per reply, for the first residue after the cut, in the frame the model saw:
   prediction (degrees);
 - cn: the predicted C(k)-N(k+1) bond length (1.33 when chemically sound);
 - the same errors for a baseline that copies the previous residue's angles (base_*), and the psi
-  and phi errors of the nearest-neighbour baseline (knn_*, structure_probe.baseline).
+  and phi errors of the nearest-neighbour baseline (knn_*, structure_probe.baseline), and of the same baseline given
+  the next residue's amino acid (knn_named_*), as the named prompts (results/*_named) give the models.
 B, per reply: residues written, and the run of residues from the cut whose C-alpha is within
 2 A of the truth; for whole files in their deposited frame, also the characters matching the
 file exactly (text_run).
@@ -63,6 +64,9 @@ def score_a(recs: list[dict]) -> pd.DataFrame:
         knn_psi, knn_phi = baseline.predict(ang[:, [0, 2]], k - 1)
         row["knn_psi_err"] = angdiff(knn_psi, ang[k - 1, 2])
         row["knn_phi_err"] = angdiff(knn_phi, ang[k, 0])
+        named_psi, named_phi = baseline.predict(ang[:, [0, 2]], k - 1, ch.names[k])  # also given the next amino acid
+        row["knn_named_psi_err"] = angdiff(named_psi, ang[k - 1, 2])
+        row["knn_named_phi_err"] = angdiff(named_phi, ang[k, 0])
         try:
             pred = formats.parse(r["text"], r["fmt"], ch.xyz, k)
         except Exception:

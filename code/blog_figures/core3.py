@@ -1,7 +1,7 @@
 """Three small dot charts for sections 1 and 2 of the post. Free.
 
   psi_pdb       next-residue psi error in PDB, every model, all and new proteins, with the baseline
-  asfiled       the same 71 proteins in PDB, as filed (results/a_orig) and turned at random (results/a)
+  asfiled       the same 71 proteins in PDB, as filed (results/a_orig) and rotated at random (results/a)
 
 Estimates follow build/psi.py: an unread reply counts as 180 degrees, the median over all cuts, a 95%
 bootstrap over proteins.
@@ -22,7 +22,9 @@ MODELS = [("claude-fable-5-2", "Fable 5.2", "fable"), ("claude-opus-5-5", "Opus 
           ("claude-opus-4-7", "Opus 4.7", "opus47"), ("gpt-6.2-astra", "GPT-6.2 Astra", "astra"),
           ("gpt-6.2-sol", "GPT-6.2 Sol", "gpt"), ("gemini-4-carbon-or", "Gemini 4 Carbon", "carbon"),
           ("gemini-4-neon-or", "Gemini 4 Neon", "neon"), ("muse-spark-1.3", "Muse Spark 1.3", "muse"),
-          ("kimi-k3p1-pro", "Kimi K3.1 Pro", "kimi")]
+          ("kimi-k3p1-pro", "Kimi K3.1 Pro", "kimi"), ("deepseek-v4p1-flash", "DeepSeek V4.1 Flash", "kimi"),
+          ("qwen3p8-2p4t-a95b", "Qwen 3.8", "kimi"), ("minimax-m3", "MiniMax M3", "kimi"),
+          ("nemotron-3-ultra-nvfp4", "Nemotron 3 Ultra", "kimi")]  # open-weight in one colour; GLM 5.3 was stopped (appendix)
 
 
 def ci(g: pd.DataFrame, col: str = "psi", n: int = 2000) -> list:
@@ -70,7 +72,7 @@ function draw() {{
   svg.innerHTML = "";
   const W = box.clientWidth, narrow = W < 560;
   const cols = D.cols;  // stacked on narrow screens
-  const L = narrow ? 122 : D.left, gap = 28, top = 44, rh = D.rowh, H0 = top + D.rows.length * rh + 30, H = narrow ? H0 * cols.length : H0;
+  const L = narrow ? 150 : D.left, gap = 28, top = 44, rh = D.rowh, H0 = top + D.rows.length * rh + 30, H = narrow ? H0 * cols.length : H0;
   const pw = narrow ? W - L - 10 : (W - L - gap * (cols.length - 1) - 10) / cols.length;
   svg.setAttribute("viewBox", `0 0 ${{W}} ${{H}}`); svg.setAttribute("height", H);
   const labels = g => D.rows.forEach((r, i) => {{
@@ -78,9 +80,9 @@ function draw() {{
     if (r.sep) el("line", {{ x1: 0, x2: W, y1: y - rh / 2, y2: y - rh / 2, stroke: css("line") }}, g);
     el("text", {{ x: L - 10, y: y + 4, "text-anchor": "end", "font-size": 13, fill: css("ink"), "font-weight": r.bold ? 600 : 400 }}, g).textContent = r.label;
   }});
-  cols.forEach((c, j) => {
+  cols.forEach((c, j) => {{
     const g = narrow ? el("g", {{ transform: `translate(0,${{j * H0}})` }}, svg) : svg;
-    if (narrow || !j) labels(g);{
+    if (narrow || !j) labels(g);
     const x0 = narrow ? L : L + j * (pw + gap), X = v => x0 + Math.min(v, D.xmax) / D.xmax * pw;
     el("text", {{ x: x0, y: 14, "font-size": 13, "font-weight": 600, fill: css("ink") }}, g).textContent = c.title;
     D.ticks.forEach(t => {{
@@ -95,7 +97,7 @@ function draw() {{
     D.rows.forEach((r, i) => {{
       const v = r.vals[j]; if (!v) return;
       const y = top + i * rh + rh / 2, col = css(r.color) || css("ink");
-      const fade = c.base && v[0] >= c.base[0];
+      const fade = c.base && v[2] >= c.base[0];  // clearly better only if the whole interval is below the baseline
       const op = fade ? .45 : 1, off = v[0] > D.xmax;
       if (v[1] < D.xmax) el("line", {{ x1: X(v[1]), x2: X(v[2]), y1: y, y2: y, stroke: col, "stroke-width": 2, opacity: op }}, g);
       if (off) {{  // beyond the axis: an arrow at its end, the value beside it
@@ -139,13 +141,13 @@ for r in rows[:2]:
     r["bold"] = True
 nb, nn = base.pdb.nunique(), base[base.tier == "recent"].pdb.nunique()
 write("psi_pdb",
-      "<span><b>Only Fable 5.2 and Opus 5.5 beat the fragment baseline</b></span><span>Error in the next residue's ψ angle, lower is better</span>",
-      f"Every structure turned and moved at random. Median error over all cuts, with a 95% interval over proteins. Panels: all {nb} proteins, and the {nn} released "
-      "after every model's training. Dashed: the fragment baseline, copying the most similar stretches of known proteins. Faded: no better "
-      "than that baseline. Arrows: beyond 30°, value given.",
+      "<span><b>Only Fable 5.2 and Opus 5.5 clearly beat the fragment baseline</b></span><span>Error in the next residue's ψ angle, lower is better</span>",
+      f"Every structure rotated and shifted at random. Median error over all cuts, with a 95% interval over proteins. Panels: all {nb} proteins, and the {nn} released "
+      "after every model's training. Dashed: the fragment baseline, copying the most similar stretches of known proteins. Faded: not clearly better "
+      "than that baseline (the interval reaches it). Arrows: beyond 30°, value given. Blue-gray: open-weight models.",
       {"cols": [{"title": f"All {nb} proteins", "base": ci(base, "knn_psi_err")},
                 {"title": f"{nn} new proteins", "base": ci(base[base.tier == "recent"], "knn_psi_err")}],
-       "rows": rows, "left": 130, "rowh": 26, "xmax": 30, "ticks": [0, 5, 10, 15, 20, 25, 30]})
+       "rows": rows, "left": 150, "rowh": 26, "xmax": 30, "ticks": [0, 5, 10, 15, 20, 25, 30]})
 
 # asfiled: same 71 proteins, PDB, as filed vs turned
 rows = []
@@ -160,9 +162,9 @@ for r in rows[:2]:
 b71 = ci(base71, "knn_psi_err")
 write("asfiled",
       "<span><b>Same proteins, same PDB format</b></span><span>Error in the next residue's ψ angle, lower is better</span>",
-      f"The same {base71.pdb.nunique()} proteins and cuts, as filed in the PDB and turned and moved at random. "
-      "If a model had memorised the files, the as-filed panel would be better. Arrows: beyond 30°, value given.",
-      {"cols": [{"title": "As filed", "base": b71}, {"title": "Turned at random", "base": b71}],
+      f"The same {base71.pdb.nunique()} proteins and cuts, as filed in the PDB and rotated and shifted at random. "
+      "If a model had memorized the files, the as-filed panel would be better. Dashed: the fragment baseline; faded: not clearly better than it. Arrows: beyond 30°, value given.",
+      {"cols": [{"title": "As filed", "base": b71}, {"title": "Rotated at random", "base": b71}],
        "rows": rows, "left": 130, "rowh": 26, "xmax": 30, "ticks": [0, 5, 10, 15, 20, 25, 30]})
 
 for f in ("psi_pdb", "asfiled"):

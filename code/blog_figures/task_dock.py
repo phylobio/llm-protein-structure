@@ -88,20 +88,36 @@ axis = w / np.linalg.norm(w)
 B_local = (b - cb) @ Ax.T  # B's backbone about its centre, as given (orientation of the view frame)
 end = F(cb @ R.T + t_)
 assert np.allclose(B_local[:, 1] @ Rf.T + end, F(placed), atol=1e-6)
-# B as given, shown nearer: its centre 8 A clear of A (instead of 15 A in 3D), to A's right
+# B as given, shown nearer: 18 A clear of A (instead of the real distance), to A's right
 rad = lambda xyz: np.sqrt(((xyz - xyz.mean(0)) ** 2).sum(1)).max()  # noqa: E731
 A_f = F(a)
-start = A_f[:, 1].mean(0) + np.array([1.0, 0, 0]) * (rad(A_f[:, 1]) + rad(B_local[:, 1]) + 8)
+start = A_f[:, 1].mean(0) + np.array([1.0, 0, 0]) * (rad(A_f[:, 1]) + rad(B_local[:, 1]) + 18)
+# the true pose in the same terms, so the animation can move B from the complex to where it was given:
+# F(b_true) = B_local @ Rt.T + ctrue
+T0 = F(b_true)[:, 1]
+ctrue = T0.mean(0)
+U2, _, V2t = np.linalg.svd((B_local[:, 1] - B_local[:, 1].mean(0)).T @ (T0 - ctrue))
+Rt = (U2 @ np.diag([1, 1, np.sign(np.linalg.det(U2 @ V2t))]) @ V2t).T
+assert np.allclose((B_local[:, 1] - B_local[:, 1].mean(0)) @ Rt.T + ctrue, T0, atol=0.05)
+assert np.allclose(B_local[:, 1].mean(0), 0, atol=1e-6)
+angT = float(np.degrees(np.arccos(np.clip((np.trace(Rt) - 1) / 2, -1, 1))))
+wT = np.array([Rt[2, 1] - Rt[1, 2], Rt[0, 2] - Rt[2, 0], Rt[1, 0] - Rt[0, 1]])
+axisT = wT / np.linalg.norm(wT)
+assert angT < 175, angT  # the axis from the antisymmetric part is well defined
 away = float(np.linalg.norm(cb - a[:, 1].mean(0)))
 
 r2 = lambda xyz: np.round(xyz, 2).tolist()  # noqa: E731
 data = {
     "A": r2(A_f), "namesA": na, "B": r2(B_local), "namesB": nb, "Btrue": r2(F(b_true)),
     "start": r2(start), "end": r2(end), "axis": r2(axis), "angle": round(ang, 2),
-    "contacts": [list(c) for c in given], "model": NAME, "dockq": f"{alt_q:.2f}", "left": f"{left:.2f}", "fit": f"{fit_rmsd:.1f}",
+    "ctrue": r2(ctrue), "rA": round(float(rad(A_f[:, 1])), 1), "rB": round(float(rad(B_local[:, 1])), 1), "axisT": np.round(axisT, 5).tolist(), "angleT": round(angT, 3),
+    "model": NAME, "dockq": f"{alt_q:.2f}", "left": f"{left:.2f}", "fit": f"{fit_rmsd:.1f}",
     "written": int(ok.sum()), "nB": len(nb),
 }
-cap = f"PDB {PDB}, a new dimer, as backbone cartoons. B was given {away:.0f} Å from A, centre to centre; it is shown nearer here."
+cap = (f"PDB {PDB}, a new dimer, as backbone cartoons; the shadow is the true B. B was given {away:.0f} Å from A, center to center, "
+       f"and is shown nearer here. {NAME}, given {len(given)} pairs of residues in contact, wrote {int(ok.sum())} C-alpha lines for B; B moves to the rigid fit of them (within "
+       f"{fit_rmsd:.1f} Å). DockQ is acceptable from 0.23; B left where it was given would score {left:.2f}. Later we also ask for just "
+       f"the rigid move (R, t).")
 write("task_dock", "body", data, cap, template="blog/build/task_dock_template.html")
 print(json.dumps({"lines": len(lines), "hints": [(i + 1, j + 1) for i, j in given], "dockq": round(q["dockq"], 3),
                   "left": round(left, 3), "alt_dockq": round(alt_q, 3), "alt_lines": len(alt_ca), "angle": round(ang, 1), "away": round(away, 1), "fit_rmsd": round(fit_rmsd, 2), "written": int(ok.sum())}, indent=1))

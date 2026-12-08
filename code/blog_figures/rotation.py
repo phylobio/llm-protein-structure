@@ -1,9 +1,9 @@
-"""Data for blog/figs/rotation.html: turn the protein, and Fable 5.2's next residue turns with it. Free.
+"""Data for blog/figs/rotation.html: rotate the protein, and Fable 5.2's next residue rotates with it. Free.
 
-PDB 27JK cut after residue 115, as filed (results/a_orig) and turned at random (results/a, the rigid move of
+PDB 27JK cut after residue 115, as filed (results/a_orig) and rotated at random (results/a, the rigid move of
 structure_probe.probe.mover). Ported from the two-panel figure on the author's blog: both panels draw the
-as-filed chain; the turned panel turns its camera by the same move, so it shows the turned file as it is, and
-Fable's answer to the turned file is drawn after mapping it back by the inverse move.
+as-filed chain; the rotated panel rotates its camera by the same move, so it shows the rotated file as it is, and
+Fable's answer to the rotated file is drawn after mapping it back by the inverse move.
 - Replies are Fable's in results/a_orig and results/a (data, never executed).
 - The chain is rebuilt as scripts/analysis/score.py builds it (probe.chain_of, probe.posed); the file end is
   formats.write, as in the prompt; the reply in each frame is checked against scored.tsv (psi, C-alpha error).
@@ -39,7 +39,7 @@ assert np.allclose(move(chains["orig"].xyz[K - 1]), chains["moved"].xyz[K - 1])
 assert np.allclose(back(chains["moved"].xyz[K - 1]), chains["orig"].xyz[K - 1])
 angle = float(np.degrees(np.arccos((np.trace(R) - 1) / 2)))
 axis = np.array([R[2, 1] - R[1, 2], R[0, 2] - R[2, 0], R[1, 0] - R[0, 1]])
-axis /= np.linalg.norm(axis)  # turning by angle about axis is R
+axis /= np.linalg.norm(axis)  # rotating by angle about axis is R
 
 
 def atoms(lines):

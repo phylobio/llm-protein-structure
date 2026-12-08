@@ -6,7 +6,8 @@ written (PDB, or a hierarchical scene in the spirit of MoleculeSVG) change what 
 
 Models: Claude Fable 5.2, Claude Opus 5.5 (and Opus 4.7, 4.8, 5 in experiment 1), GPT-6.2 Sol and Astra, Gemini 4 Carbon
 and Neon, Muse Spark 1.3, Kimi K3.1 Pro, and open models in raw-continuation mode. Effort or reasoning set to
-low unless noted. "New" structures were released after 2026-08-01, after every model's training cutoff.
+low unless noted. The open models (DeepSeek V4.1 Flash, Qwen 3.8, MiniMax M3, Nemotron 3 Ultra, Kimi K3.1 Pro)
+were also run with the instruction in experiments 1 and 14. "New" structures were released after 2026-08-01, after every model's training cutoff.
 
 ## Findings in brief
 
@@ -50,6 +51,7 @@ here are current.
 | 11 | Reasoning effort | The same next-residue and docking tasks at low, medium and high effort (Fable, Opus 5.5, GPT-6.2 Sol); a hint sentence for docking | Next residue: Fable 4.4 / 7.7 / 37.5 degrees, Opus 5.9 / 6.6 / 13.4, Sol 21.1 / 12.5 / 11.1. Docking with 1 contact: Fable 7 / 14 / 43% | none | `tables/a_effort/`, `tables/dock_effort*/`, `raw/a_effort/`, `raw/dock_effort*/` |
 | 12 | Docking with side chains | Experiment 9 with every heavy atom given | Almost no change: Fable 91% vs 89% backbone only, 4 contacts | none | `tables/dock_full/` |
 | 13 | Rotation check | Each of 71 proteins sent 8 times as filed and 8 times rotated (Fable, Opus 5.5) | Rotating adds +0.3 degrees to the spread of Fable's answers; a text-only rewrite adds +0.6 | none | `tables/equivariance/` |
+| 14 | Next residue, amino acid named | Experiment 1 (PDB, rotated, all 15 models) with the prompt naming the next amino acid ("then write residue k+1, which is GLU"); the fragment baseline searches only stretches followed by that amino acid | Obscure and new proteins (243 cuts): Fable 4.0 to 4.1 degrees, Opus 5.5 5.9 to 6.1, baseline 9.4 to 8.9; no model clearly improves, GPT-6.2 Astra gets worse (11.3 to 16.1) | none | `tables/a_named/`, `raw/a_named/`, `data/reference_names.npz` |
 | - | Docking pilot | 10 dimers chosen without excluding earlier relatives | Blind successes came from dimers with relatives; not comparable with 8 | none | `tables/dock_pilot/` |
 
 DockQ is computed on C-alphas (fnat, interface RMSD, ligand RMSD), with the CAPRI tiers: acceptable >= 0.23,

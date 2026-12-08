@@ -77,7 +77,7 @@ data = {
     "psi": {"true": round(float(true_psi), 1), "fable": round(float(pred_psi), 1), "knn": round(knn_psi, 1)},
     "err": f"{err:.0f}°", "knnErr": f"{knn:.0f}°", "model": NAME,
 }
-cap = f"Human ASPRV1 (PDB {PDB}), released after every model’s cutoff, turned at random; one of three random cuts."
+cap = f"Human ASPRV1 (PDB {PDB}), released after every model’s cutoff, rotated at random; one of three random cuts."
 write("task_next", "fable", data, cap)
 print(json.dumps({"lines": len(lines), "psi_err": err, "knn_psi_err": knn, "ca_err": round(ca_err, 3), "knn_psi": round(knn_psi, 1),
                   "true_psi": round(float(true_psi), 1), "pred_psi": round(float(pred_psi), 1)}, indent=1))

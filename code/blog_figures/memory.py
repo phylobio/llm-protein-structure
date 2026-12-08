@@ -26,8 +26,8 @@ POOL = ["pdb", "scene", "pdb_pose", "scene_pose"]
 # (pdb, name, contacts, excerpt start, excerpt end): the excerpt is cut verbatim from the reply text
 QUOTES = [("1YVB", "papain-like protease–cystatin", 0, "Chain A looks like a papain-family", "in the active-site cleft."),
           ("1YVB", "papain-like protease–cystatin", 1, "Only the stated contact", "is satisfied by construction"),
-          ("2HBC", "haemoglobin α/β", 0, "This looks like a haemoglobin", "to form the α1β1 dimer."),
-          ("2HBC", "haemoglobin α/β", 1, "This puts B 119 CA", "a crude guess")]
+          ("2HBC", "hemoglobin α/β", 0, "This looks like a haemoglobin", "to form the α1β1 dimer."),
+          ("2HBC", "hemoglobin α/β", 1, "This puts B 119 CA", "a crude guess")]
 FMT = "pdb"
 
 

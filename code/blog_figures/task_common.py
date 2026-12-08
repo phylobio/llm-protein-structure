@@ -10,7 +10,7 @@ from pathlib import Path
 
 TEMPLATE = Path("blog/build/task_template.html")
 TITLES = {"task_next": "The task: write the next residue", "task_chain": "The task: continue the whole chain",
-          "task_dock": "The task: put chain B back"}
+          "task_dock": "The task: docking"}
 
 
 def trim(line: str, chain: bool = False) -> str:

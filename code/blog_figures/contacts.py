@@ -1,4 +1,4 @@
-"""Data for blog/figs/contacts.html: contacts turn docking into geometry. Free.
+"""Data for blog/figs/contacts.html: contacts rotate docking into geometry. Free.
 
 The 44 new dimers (released after the cutoff), chain B given in PDB, the model rewrites chain B in
 PDB (results/dock, fmt pdb; score_dock.py). Share of placements acceptable

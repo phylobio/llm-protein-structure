@@ -8,6 +8,7 @@ the coordinate table in either frame, and the angle table (the same in any frame
 """
 
 import json
+import os
 import random
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -53,12 +54,18 @@ def mover(chain: Chain, seed: int):
     return lambda x: (x - centre) @ R.T + t
 
 
-def prompt_a(context: str, fmt: str, k: int) -> str:
+# STRUCTURE_PROBE_NAMED=1: the next-residue prompt names the amino acid to write (so only its position is asked),
+# and results go to <dir>_named. Set for the reruns of December 2026.
+NAMED = os.environ.get("STRUCTURE_PROBE_NAMED") == "1"
+SUFFIX = "_named" if NAMED else ""
+
+
+def prompt_a(context: str, fmt: str, k: int, next_res: str | None = None) -> str:
     extra = (" The last row stops after N-CA-C: first write its four missing values (psi omega CA-C-N C-N-CA) "
              "on one line, then the row of the next residue." if fmt == "angles" else "")
     return (f"Below is the beginning of a protein structure in {formats.DESCRIBE[fmt]}. Predict how it continues. "
-            f"Continue from exactly where it stops: finish residue {k} if it is incomplete, then write residue {k + 1}, "
-            f"in exactly the same format, and nothing else.{extra}\n\n{context}")
+            f"Continue from exactly where it stops: finish residue {k} if it is incomplete, then write residue {k + 1}"
+            f"{f', which is {next_res}' if next_res else ''}, in exactly the same format, and nothing else.{extra}\n\n{context}")
 
 
 def prompt_b(context: str, fmt: str) -> str:
@@ -96,7 +103,7 @@ def cases_a(per_tier: dict, n_cuts: int, frame: str = "moved", fmts=formats.FORM
             for fmt in fmts:
                 out.append({"id": f"{s.pdb}:{k}:{fmt}" + (":orig" if frame == "orig" else ""), "pdb": s.pdb, "tier": s.tier,
                             "k": k, "fmt": fmt, "frame": frame,
-                            "prompt": (raw_text if raw else lambda c, f: prompt_a(c, f, k))(formats.write(ch, k, fmt), fmt)})
+                            "prompt": (raw_text if raw else lambda c, f: prompt_a(c, f, k, ch.names[k] if NAMED else None))(formats.write(ch, k, fmt), fmt)})
     return out
 
 

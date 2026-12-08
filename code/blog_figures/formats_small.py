@@ -1,4 +1,4 @@
-"""blog/figs/formats_small.html: the same turned coordinates as the PDB writes them (PDB, mmCIF) and as a plain
+"""blog/figs/formats_small.html: the same rotated coordinates as the PDB writes them (PDB, mmCIF) and as a plain
 table (with and without the O atom), for Fable 5.2 and Opus 5.5. Free.
 
 Next-residue psi error on the 71 proteins sent in all four layouts (results/a, the cuts that have table_o); an
@@ -47,7 +47,7 @@ html = """<figure class="fig" id="formats_small">
 #formats_small .fs-head { font-size:13.5px; font-weight:600; color:var(--ink); margin:0 0 6px; }
 #formats_small svg { display:block; width:100%; font-family:var(--sans); overflow:visible; }
 </style>
-<div class="fs-head">The same coordinates work as PDB files and fail as a table</div>
+<div class="fs-head">The same coordinates beat the baseline as PDB files, not as a table</div>
 <div class="fs-chart"><svg></svg></div>
 <figcaption></figcaption>
 <script>
@@ -57,7 +57,7 @@ const root = document.getElementById("formats_small"), box = root.querySelector(
 const css = n => getComputedStyle(root).getPropertyValue("--" + n).trim();
 const NS = "http://www.w3.org/2000/svg";
 const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; };
-const XMAX = 90, TICKS = [0, 30, 60, 90];
+const XMAX = 30, TICKS = [0, 10, 20, 30];  // the comparison that matters is near the baseline; beyond 30°, an arrow
 const halo = () => ({ stroke: css("bg"), "stroke-width": 4, "paint-order": "stroke", "stroke-linejoin": "round" });
 function draw() {
   svg.innerHTML = "";
@@ -80,9 +80,16 @@ function draw() {
       el("text", { x: L - 12, y: y + rh / 2 + 4, "text-anchor": "end", "font-size": 13, fill: css("ink") }, svg).textContent = r.label;
       r.v.forEach((v, k) => {
         const yy = y + rh / 2 + (k ? 7 : -7), col = css(D.models[k][1]);
-        el("line", { x1: X(v[1]), x2: X(v[2]), y1: yy, y2: yy, stroke: col, "stroke-width": 2 }, svg);
-        el("circle", { cx: X(v[0]), cy: yy, r: 5.5, fill: col }, svg);
+        const op = v[2] >= b ? .45 : 1;  // faded: not clearly better than the baseline (the interval reaches it)
         const lab = (first ? D.models[k][0] + " " : "") + v[0].toFixed(1) + "°";
+        if (v[1] < XMAX) el("line", { x1: X(v[1]), x2: X(v[2]), y1: yy, y2: yy, stroke: col, "stroke-width": 2, opacity: op }, svg);
+        if (v[0] > XMAX) {  // off the axis: an arrow at its end, the value beside it
+          const e = X(XMAX);
+          el("path", { d: `M${e - 9},${yy - 6} L${e},${yy} L${e - 9},${yy + 6} Z`, fill: col, opacity: op }, svg);
+          el("text", { x: e - 13, y: yy + 4, "text-anchor": "end", "font-size": 12, fill: col, "font-weight": first ? 600 : 400, ...halo() }, svg).textContent = lab + " →";
+          return;
+        }
+        el("circle", { cx: X(v[0]), cy: yy, r: 5.5, fill: col, opacity: op }, svg);
         const right = X(v[2]) + 7 + 8 * lab.length < W;
         el("text", { x: right ? X(v[2]) + 7 : X(v[1]) - 7, y: yy + 4, "text-anchor": right ? "start" : "end", "font-size": 12, fill: col,
           "font-weight": first ? 600 : 400, ...halo() }, svg).textContent = lab;
@@ -92,10 +99,10 @@ function draw() {
     });
   });
   root.querySelector("figcaption").innerHTML =
-    `Next-residue ψ error, every structure turned at random, on the ${D.n} proteins sent in all four layouts; median with a 95% ` +
+    `Next-residue ψ error, every structure rotated at random, on the ${D.n} proteins sent in all four layouts; median with a 95% ` +
     `interval over proteins. The table has one row per residue ` +
-    `with the N, CA and C coordinates; with O atoms it holds exactly the atoms of the PDB file. Dashed: copying the most similar ` +
-    `stretches of known proteins.`;
+    `with the N, CA and C coordinates, rounded to 0.01 Å (which moves backbone angles by about 0.2°); with O atoms it holds exactly the atoms of the PDB file. Dashed: copying the most similar ` +
+    `stretches of known proteins; faded: not clearly better than that. Arrow: beyond 30°, value given.`;
 }
 draw(); new ResizeObserver(() => draw()).observe(box);
 })();

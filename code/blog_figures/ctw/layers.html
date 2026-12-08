@@ -1,0 +1,35 @@
+<figure class="ctw-figure ctw-layers" markdown="0">
+  <svg class="ctw-lay" viewBox="0 0 640 344" role="img" aria-label="Three stacked planes: tools on top, thinking in the middle, intrinsic understanding at the bottom. A dotted line runs through all three, one answer using each. On the tools plane, a calculator and python stay; alphafold, a learned tool, moves down into the intrinsic understanding plane, where language and sequence already are and structure arrives.">
+    <defs>
+      <linearGradient id="ctw-lay-g0" x1="0" x2="1"><stop offset="0" style="stop-color:var(--ctw-accent);stop-opacity:0.92"/><stop offset="1" style="stop-color:var(--ctw-accent);stop-opacity:0.5"/></linearGradient>
+      <marker id="ctw-lay-ar" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8Z" class="lay-accfill"/></marker>
+    </defs>
+    <path d="M15,270 L175,206 L335,270 L175,334Z" fill="url(#ctw-lay-g0)" class="lay-edge"/>
+    <path d="M15,178 L175,114 L335,178 L175,242Z" class="lay-mid lay-edge"/>
+    <path d="M15,86 L175,22 L335,86 L175,150Z" class="lay-top lay-edge"/>
+    <line x1="175" y1="78" x2="175" y2="274" class="lay-thread"/>
+    <circle cx="175" cy="86" r="3.4" class="lay-inkfill"/><circle cx="175" cy="178" r="3.4" class="lay-inkfill"/><circle cx="175" cy="270" r="3.4" class="lay-inkfill"/>
+    <text x="100" y="90" text-anchor="middle" class="lay-mono lay-ink">calculator</text>
+    <text x="142" y="68" text-anchor="middle" class="lay-mono lay-ink">python</text>
+    <text x="255" y="90" text-anchor="middle" class="lay-mono lay-acc" opacity="0.6">alphafold()</text>
+    <path d="M255,98 C262,150 262,210 248,258" class="lay-arrow" marker-end="url(#ctw-lay-ar)"/>
+    <text x="68" y="274" text-anchor="middle" class="lay-mono lay-on">language</text>
+    <text x="128" y="284" text-anchor="middle" class="lay-mono lay-on">sequence</text>
+    <text x="236" y="284" text-anchor="middle" class="lay-mono lay-on">structure</text>
+    <text x="96" y="172" text-anchor="middle" class="lay-step">suppose…</text>
+    <text x="112" y="193" text-anchor="middle" class="lay-step">…so, hence</text>
+    <line x1="335" y1="86" x2="372" y2="86" class="lay-rule"/>
+    <line x1="335" y1="178" x2="372" y2="178" class="lay-rule"/>
+    <line x1="335" y1="270" x2="372" y2="270" class="lay-rule"/>
+    <text x="384" y="82" class="lay-name">tools</text>
+    <text x="384" y="100" class="lay-desc">outside the model. Exact ones stay;</text>
+    <text x="384" y="116" class="lay-desc">learned ones move into the weights</text>
+    <text x="384" y="174" class="lay-name">thinking</text>
+    <text x="384" y="192" class="lay-desc">reasoning step by step, in words,</text>
+    <text x="384" y="208" class="lay-desc">over what the model already knows</text>
+    <text x="384" y="266" class="lay-name">intrinsic understanding</text>
+    <text x="384" y="284" class="lay-desc">in the weights, in one pass;</text>
+    <text x="384" y="300" class="lay-desc">it decides when to think or call a tool</text>
+  </svg>
+  <figcaption>Three ways a model can answer, and one answer can use all three. Exact tools stay outside the model; a learned tool such as a structure predictor is itself a compression of data, and moves into the weights of a general model that compresses the same data.</figcaption>
+</figure>

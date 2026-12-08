@@ -1,7 +1,7 @@
 """blog/figs/dock_blind.html: docking with no clue at all. Free.
 
-Chain B moved off chain A and turned; no contacts; the answer is the rigid move R, t (fmt pdb_pose), low effort.
-Share acceptable (DockQ >= 0.23) on famous (20) and obscure (20) complexes (results/dock_old) and on 44 released
+Chain B moved off chain A and rotated; no contacts; the answer is the rigid move R, t (fmt pdb_pose), low effort.
+Share acceptable (DockQ >= 0.23) on the 20 famous complexes (results/dock_old) and on 44 released
 after every model's cutoff (results/dock_pose).
 
     uv run python blog/build/dock_blind.py
@@ -15,8 +15,7 @@ import pandas as pd
 MODELS = [("claude-fable-5-2", "Fable 5.2", "fable"), ("gpt-6.2-astra", "GPT-6.2 Astra", "astra"),
           ("gpt-6.2-sol", "GPT-6.2 Sol", "gpt"), ("muse-spark-1.3", "Muse Spark 1.3", "muse"),
           ("claude-opus-5-5", "Opus 5.5", "opus55")]
-SETS = [("famous", "Well-known", "results/dock_old"), ("obscure", "Obscure", "results/dock_old"),
-        ("new", "New, after every cutoff", "results/dock_pose")]
+SETS = [("famous", "Well-known", "results/dock_old"), ("new", "New, after every cutoff", "results/dock_pose")]  # obscure: in the text and the appendix
 
 rows = []
 for m, name, var in MODELS:
@@ -41,8 +40,7 @@ html = """<figure class="fig" id="dock_blind">
 <div class="db-key"></div>
 <div class="db-chart"><svg></svg></div>
 <figcaption>Share of complexes where the model put chain B back acceptably (DockQ ≥ 0.23), answering with the rigid
-move (<i>R</i>, <i>t</i>). Well-known and obscure: 20 complexes each, from before every model's cutoff. New: 44 released
-after it. The number above each bar is how many complexes were put back.</figcaption>
+move (<i>R</i>, <i>t</i>). Well-known: 20 complexes from before every model's cutoff. New: 44 released after it. The number above each bar is how many complexes were put back.</figcaption>
 <script>
 (() => {
 const D = DATA;
@@ -51,9 +49,9 @@ const css = n => getComputedStyle(root).getPropertyValue("--" + n).trim();
 const NS = "http://www.w3.org/2000/svg";
 const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; };
 const XMAX = 0.5;
-const SETOP = [1, 0.5, 0.2], SETLAB = ["well-known (20)", "obscure (20)", "new, after every cutoff (44)"];
+const SETOP = [1, 0.25], SETLAB = ["well-known (20)", "new, after every cutoff (44)"];
 root.querySelector(".db-key").innerHTML = SETLAB.map((t, j) => `<span><i style="background:var(--ink);opacity:${SETOP[j]}"></i>${t}</span>`).join("") +
-  `<span style="color:var(--muted)">· bar colour: the model</span>`;
+  `<span style="color:var(--muted)">· bar color: the model</span>`;
 function draw() {
   svg.innerHTML = "";
   const W = box.clientWidth, L = 40, R = 8, top = 16, ph = 170, B = 30;
