@@ -71,7 +71,7 @@ data = {
     "steps": [
         {"label": "Given", "sub": f"amino acids 1 to {K} as a PDB file; the last stops before its O"},
         {"label": f"{NAME} writes", "sub": f"amino acid {K + 1}, and the O it was missing"},
-        {"label": "Scored", "sub": "ψ, the turn that sets where the next amino acid goes"},
+        {"label": "Scored", "sub": "ψ, from the coordinates it wrote: where the next amino acid goes"},
     ],
     # dihedral angles as measured (degrees); only the differences are shown as numbers
     "psi": {"true": round(float(true_psi), 1), "fable": round(float(pred_psi), 1), "knn": round(knn_psi, 1)},
