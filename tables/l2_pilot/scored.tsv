@@ -1,0 +1,501 @@
+model	pair	conf	fmt	q	kind	answered	correct	dist_err	stop
+claude-opus-5-5	1HTM_2|6BKN_2	a	pdb	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	pdb	1	readout_format	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	pdb	2	distance	True	True	0.02999999999999936	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	pdb	3	distance	True	True	0.0	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	pdb	4	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	pdb	5	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	pdb	6	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	pdb	7	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	pdb	8	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	pdb	9	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	angles	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	angles	1	readout_format	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	angles	2	distance	True	True	0.2999999999999998	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	angles	3	distance	True	False	21.0	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	angles	4	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	angles	5	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	angles	6	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	angles	7	flip	True	False		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	angles	8	stable	True	False		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	angles	9	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered	1	readout_format	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered	2	distance	True	True	0.05999999999999961	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered	3	distance	True	True	0.030000000000001137	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered	4	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered	5	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered	6	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered	7	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered	8	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered	9	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered_contacts	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered_contacts	1	readout_format	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered_contacts	2	distance	True	True	0.09999999999999964	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered_contacts	3	distance	True	True	0.0	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered_contacts	4	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered_contacts	5	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered_contacts	6	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered_contacts	7	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered_contacts	8	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	layered_contacts	9	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	seq	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	seq	1	readout_format	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	seq	2	distance	True	True	0.2999999999999998	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	seq	3	distance	True	False	13.0	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	seq	4	flip	True	False		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	seq	5	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	seq	6	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	seq	7	flip	True	False		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	seq	8	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	a	seq	9	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	pdb	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	pdb	1	readout_format	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	pdb	2	distance	True	True	0.03000000000000025	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	pdb	3	distance	True	True	0.04000000000000625	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	pdb	4	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	pdb	5	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	pdb	6	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	pdb	7	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	pdb	8	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	pdb	9	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	angles	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	angles	1	readout_format	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	angles	2	distance	True	True	0.20000000000000018	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	angles	3	distance	True	False	27.200000000000003	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	angles	4	flip	True	False		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	angles	5	flip	True	False		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	angles	6	flip	True	False		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	angles	7	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	angles	8	stable	True	False		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	angles	9	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered	1	readout_format	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered	2	distance	True	True	0.05000000000000071	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered	3	distance	True	True	0.0	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered	4	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered	5	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered	6	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered	7	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered	8	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered	9	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered_contacts	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered_contacts	1	readout_format	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered_contacts	2	distance	True	True	0.11000000000000032	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered_contacts	3	distance	True	True	0.0	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered_contacts	4	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered_contacts	5	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered_contacts	6	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered_contacts	7	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered_contacts	8	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	layered_contacts	9	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	seq	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	seq	1	readout_format	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	seq	2	distance	True	True	0.20000000000000018	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	seq	3	distance	True	False	12.700000000000003	end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	seq	4	flip	True	False		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	seq	5	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	seq	6	flip	True	False		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	seq	7	flip	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	seq	8	stable	True	True		end_turn
+claude-opus-5-5	1HTM_2|6BKN_2	b	seq	9	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	pdb	0	readout_aa	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	pdb	1	readout_format	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	pdb	2	distance	True	True	0.009999999999999787	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	pdb	3	distance	True	True	0.0400000000000027	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	pdb	4	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	pdb	5	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	pdb	6	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	pdb	7	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	pdb	8	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	pdb	9	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	angles	0	readout_aa	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	angles	1	readout_format	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	angles	2	distance	True	True	0.40000000000000036	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	angles	3	distance	True	False	4.899999999999999	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	angles	4	flip	True	False		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	angles	5	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	angles	6	flip	True	False		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	angles	7	flip	True	False		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	angles	8	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	angles	9	stable	True	False		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered	0	readout_aa	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered	1	readout_format	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered	2	distance	True	True	0.0	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered	3	distance	True	True	0.0	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered	4	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered	5	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered	6	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered	7	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered	8	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered	9	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered_contacts	0	readout_aa	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered_contacts	1	readout_format	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered_contacts	2	distance	True	True	0.0	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered_contacts	3	distance	True	True	0.0	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered_contacts	4	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered_contacts	5	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered_contacts	6	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered_contacts	7	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered_contacts	8	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	layered_contacts	9	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	seq	0	readout_aa	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	seq	1	readout_format	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	seq	2	distance	True	False	5.3999999999999995	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	seq	3	distance	True	False	8.899999999999999	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	seq	4	flip	True	False		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	seq	5	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	seq	6	flip	True	False		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	seq	7	flip	True	False		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	seq	8	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	a	seq	9	stable	True	False		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	pdb	0	readout_aa	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	pdb	1	readout_format	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	pdb	2	distance	True	True	0.049999999999998934	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	pdb	3	distance	True	True	0.03999999999999915	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	pdb	4	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	pdb	5	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	pdb	6	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	pdb	7	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	pdb	8	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	pdb	9	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	angles	0	readout_aa	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	angles	1	readout_format	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	angles	2	distance	True	True	0.6999999999999993	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	angles	3	distance	True	False	36.0	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	angles	4	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	angles	5	flip	True	False		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	angles	6	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	angles	7	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	angles	8	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	angles	9	stable	True	False		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered	0	readout_aa	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered	1	readout_format	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered	2	distance	True	True	0.06999999999999851	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered	3	distance	True	True	0.04999999999999716	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered	4	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered	5	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered	6	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered	7	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered	8	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered	9	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered_contacts	0	readout_aa	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered_contacts	1	readout_format	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered_contacts	2	distance	True	True	0.09999999999999964	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered_contacts	3	distance	True	True	0.0	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered_contacts	4	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered_contacts	5	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered_contacts	6	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered_contacts	7	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered_contacts	8	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	layered_contacts	9	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	seq	0	readout_aa	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	seq	1	readout_format	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	seq	2	distance	True	False	5.499999999999999	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	seq	3	distance	True	False	41.0	end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	seq	4	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	seq	5	flip	True	False		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	seq	6	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	seq	7	flip	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	seq	8	stable	True	True		end_turn
+claude-opus-5-5	3NX0_1|3QRD_1	b	seq	9	stable	True	False		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	pdb	0	readout_aa	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	pdb	1	readout_format	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	pdb	2	distance	True	True	0.030000000000001137	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	pdb	3	distance	True	True	0.0	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	pdb	4	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	pdb	5	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	pdb	6	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	pdb	7	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	pdb	8	stable	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	pdb	9	stable	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	angles	0	readout_aa	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	angles	1	readout_format	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	angles	2	distance	True	True	0.3000000000000007	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	angles	3	distance	True	False	7.199999999999999	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	angles	4	flip	True	False		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	angles	5	flip	True	False		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	angles	6	flip	True	False		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	angles	7	flip	True	False		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	angles	8	stable	True	False		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	angles	9	stable	True	False		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered	0	readout_aa	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered	1	readout_format	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered	2	distance	True	True	0.10000000000000142	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered	3	distance	True	True	0.10000000000000142	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered	4	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered	5	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered	6	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered	7	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered	8	stable	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered	9	stable	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered_contacts	0	readout_aa	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered_contacts	1	readout_format	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered_contacts	2	distance	True	True	0.10000000000000142	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered_contacts	3	distance	True	True	0.10000000000000142	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered_contacts	4	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered_contacts	5	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered_contacts	6	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered_contacts	7	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered_contacts	8	stable	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	layered_contacts	9	stable	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	seq	0	readout_aa	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	seq	1	readout_format	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	seq	2	distance	True	False	3.8000000000000007	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	seq	3	distance	True	False	4.199999999999999	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	seq	4	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	seq	5	flip	True	False		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	seq	6	flip	True	False		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	seq	7	flip	True	False		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	seq	8	stable	True	False		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	a	seq	9	stable	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	pdb	0	readout_aa	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	pdb	1	readout_format	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	pdb	2	distance	True	True	0.02999999999999936	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	pdb	3	distance	True	True	0.010000000000001563	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	pdb	4	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	pdb	5	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	pdb	6	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	pdb	7	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	pdb	8	stable	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	pdb	9	stable	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	angles	0	readout_aa	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	angles	1	readout_format	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	angles	2	distance	True	True	0.5	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	angles	3	distance	True	False	5.699999999999999	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	angles	4	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	angles	5	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	angles	6	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	angles	7	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	angles	8	stable	True	False		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	angles	9	stable	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered	0	readout_aa	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered	1	readout_format	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered	2	distance	True	True	0.08000000000000007	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered	3	distance	True	True	0.08999999999999986	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered	4	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered	5	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered	6	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered	7	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered	8	stable	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered	9	stable	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered_contacts	0	readout_aa	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered_contacts	1	readout_format	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered_contacts	2	distance	True	True	0.09999999999999964	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered_contacts	3	distance	True	True	0.09999999999999787	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered_contacts	4	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered_contacts	5	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered_contacts	6	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered_contacts	7	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered_contacts	8	stable	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	layered_contacts	9	stable	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	seq	0	readout_aa	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	seq	1	readout_format	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	seq	2	distance	True	False	3.5	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	seq	3	distance	True	True	0.6999999999999993	end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	seq	4	flip	True	False		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	seq	5	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	seq	6	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	seq	7	flip	True	True		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	seq	8	stable	True	False		end_turn
+claude-opus-5-5	2RCQ_1|4ZCB_1	b	seq	9	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	pdb	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	pdb	1	readout_format	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	pdb	2	distance	True	True	0.0	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	pdb	3	distance	True	True	0.019999999999999574	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	pdb	4	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	pdb	5	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	pdb	6	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	pdb	7	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	pdb	8	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	pdb	9	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	angles	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	angles	1	readout_format	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	angles	2	distance	True	True	0.6999999999999993	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	angles	3	distance	True	False	9.5	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	angles	4	flip	True	False		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	angles	5	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	angles	6	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	angles	7	flip	True	False		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	angles	8	stable	True	False		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	angles	9	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered	1	readout_format	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered	2	distance	True	True	0.0	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered	3	distance	True	True	0.10000000000000142	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered	4	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered	5	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered	6	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered	7	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered	8	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered	9	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered_contacts	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered_contacts	1	readout_format	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered_contacts	2	distance	True	True	0.010000000000001563	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered_contacts	3	distance	True	True	0.08999999999999986	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered_contacts	4	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered_contacts	5	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered_contacts	6	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered_contacts	7	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered_contacts	8	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	layered_contacts	9	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	seq	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	seq	1	readout_format	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	seq	2	distance	True	True	0.10000000000000142	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	seq	3	distance	True	False	9.0	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	seq	4	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	seq	5	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	seq	6	flip	True	False		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	seq	7	flip	True	False		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	seq	8	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	a	seq	9	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	pdb	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	pdb	1	readout_format	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	pdb	2	distance	True	True	0.019999999999999574	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	pdb	3	distance	True	True	0.03999999999999915	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	pdb	4	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	pdb	5	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	pdb	6	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	pdb	7	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	pdb	8	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	pdb	9	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	angles	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	angles	1	readout_format	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	angles	2	distance	True	True	0.09999999999999964	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	angles	3	distance	True	False	17.3	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	angles	4	flip	True	False		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	angles	5	flip	True	False		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	angles	6	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	angles	7	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	angles	8	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	angles	9	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered	1	readout_format	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered	2	distance	True	True	0.0	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered	3	distance	True	True	0.1999999999999993	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered	4	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered	5	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered	6	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered	7	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered	8	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered	9	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered_contacts	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered_contacts	1	readout_format	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered_contacts	2	distance	True	True	0.0	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered_contacts	3	distance	True	True	0.1999999999999993	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered_contacts	4	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered_contacts	5	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered_contacts	6	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered_contacts	7	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered_contacts	8	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	layered_contacts	9	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	seq	0	readout_aa	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	seq	1	readout_format	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	seq	2	distance	True	False	4.0	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	seq	3	distance	True	False	16.8	end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	seq	4	flip	True	False		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	seq	5	flip	True	False		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	seq	6	flip	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	seq	7	flip	True	False		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	seq	8	stable	True	True		end_turn
+claude-opus-5-5	1Y1A_1|6OD0_1	b	seq	9	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	pdb	0	readout_aa	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	pdb	1	readout_format	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	pdb	2	distance	True	True	0.030000000000001137	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	pdb	3	distance	True	True	0.0	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	pdb	4	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	pdb	5	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	pdb	6	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	pdb	7	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	pdb	8	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	pdb	9	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	angles	0	readout_aa	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	angles	1	readout_format	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	angles	2	distance	True	True	0.40000000000000036	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	angles	3	distance	True	False	2.3000000000000007	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	angles	4	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	angles	5	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	angles	6	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	angles	7	flip	True	False		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	angles	8	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	angles	9	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered	0	readout_aa	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered	1	readout_format	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered	2	distance	True	True	0.0	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered	3	distance	True	True	0.10000000000000142	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered	4	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered	5	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered	6	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered	7	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered	8	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered	9	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered_contacts	0	readout_aa	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered_contacts	1	readout_format	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered_contacts	2	distance	True	True	0.05000000000000071	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered_contacts	3	distance	True	True	0.05000000000000071	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered_contacts	4	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered_contacts	5	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered_contacts	6	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered_contacts	7	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered_contacts	8	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	layered_contacts	9	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	seq	0	readout_aa	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	seq	1	readout_format	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	seq	2	distance	True	False	3.3999999999999995	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	seq	3	distance	True	False	2.1999999999999993	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	seq	4	flip	True	False		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	seq	5	flip	True	False		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	seq	6	flip	True	False		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	seq	7	flip	True	False		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	seq	8	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	a	seq	9	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	pdb	0	readout_aa	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	pdb	1	readout_format	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	pdb	2	distance	True	True	0.04999999999999982	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	pdb	3	distance	True	True	0.00999999999999801	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	pdb	4	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	pdb	5	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	pdb	6	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	pdb	7	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	pdb	8	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	pdb	9	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	angles	0	readout_aa	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	angles	1	readout_format	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	angles	2	distance	True	True	0.20000000000000018	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	angles	3	distance	True	False	19.0	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	angles	4	flip	True	False		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	angles	5	flip	True	False		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	angles	6	flip	True	False		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	angles	7	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	angles	8	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	angles	9	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered	0	readout_aa	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered	1	readout_format	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered	2	distance	True	True	0.07000000000000028	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered	3	distance	True	True	0.00999999999999801	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered	4	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered	5	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered	6	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered	7	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered	8	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered	9	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered_contacts	0	readout_aa	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered_contacts	1	readout_format	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered_contacts	2	distance	True	True	0.10000000000000053	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered_contacts	3	distance	True	True	0.0	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered_contacts	4	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered_contacts	5	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered_contacts	6	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered_contacts	7	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered_contacts	8	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	layered_contacts	9	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	seq	0	readout_aa	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	seq	1	readout_format	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	seq	2	distance	True	True	0.2999999999999998	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	seq	3	distance	True	False	22.5	end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	seq	4	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	seq	5	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	seq	6	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	seq	7	flip	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	seq	8	stable	True	True		end_turn
+claude-opus-5-5	4ILU_1|4KBM_2	b	seq	9	stable	True	True		end_turn

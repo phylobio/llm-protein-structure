@@ -1,0 +1,99 @@
+model	pdb	tier	cond	stop	written	run_2A	ca_err_first5	out_tokens	text_run	text_total
+claude-opus-5-5	1CRN	famous	file_pdb:orig	end_turn	6	6	0.6591854947931258	1677	64.0	14298.0
+claude-opus-5-5	1CRN	famous	file_pdb:moved	end_turn	26	11	0.7809397417463597	7523		
+claude-opus-5-5	1CRN	famous	file_cif:orig	end_turn	11	8	0.5645348178420957	4483	58.0	14298.0
+claude-opus-5-5	1CRN	famous	file_cif:moved	end_turn	11	9	0.40090753205976676	4406		
+claude-opus-5-5	1CRN	famous	table:orig	end_turn	19	0	8.114556168165198	861		
+claude-opus-5-5	1CRN	famous	table:moved	end_turn	30	0	8.258807082008733	1295		
+claude-opus-5-5	1CRN	famous	angles:orig	end_turn	26	1	4.7083098777956724	764		
+claude-opus-5-5	1UBQ	famous	file_pdb:orig	end_turn	30	16	0.47699105880464054	9476	62.0	18801.0
+claude-opus-5-5	1UBQ	famous	file_pdb:moved	end_turn	43	12	0.37995175041848067	13754		
+claude-opus-5-5	1UBQ	famous	file_cif:orig	end_turn	56	13	0.7046209378647578	26176	46.0	19515.0
+claude-opus-5-5	1UBQ	famous	file_cif:moved	end_turn	30	15	0.4487004595254344	13550		
+claude-opus-5-5	1UBQ	famous	table:orig	end_turn	30	0	3.356716247556565	1205		
+claude-opus-5-5	1UBQ	famous	table:moved	end_turn	30	0	6.996724092306709	1235		
+claude-opus-5-5	1UBQ	famous	angles:orig	end_turn	30	1	6.675887247473961	884		
+claude-opus-5-5	4PTI	famous	file_pdb:orig	end_turn	3	3		1428	32.0	18959.0
+claude-opus-5-5	4PTI	famous	file_pdb:moved	end_turn	3	3		1467		
+claude-opus-5-5	4PTI	famous	file_cif:orig	end_turn	38	15	1.0017956476406085	17213	32.0	19679.0
+claude-opus-5-5	4PTI	famous	file_cif:moved	end_turn	30	7	1.3047137143153535	14026		
+claude-opus-5-5	4PTI	famous	table:orig	end_turn	30	1	3.6571474204338896	1245		
+claude-opus-5-5	4PTI	famous	table:moved	end_turn	30	1	4.204108216830347	1340		
+claude-opus-5-5	4PTI	famous	angles:orig	end_turn	30	1	5.206025215283104	1152		
+claude-opus-5-5	2LZM	famous	file_pdb:orig	end_turn	12	12	0.5110135123193336	3699	35.0	17695.0
+claude-opus-5-5	2LZM	famous	file_pdb:moved	end_turn	5	5	0.7585922627602016	1785		
+claude-opus-5-5	2LZM	famous	file_cif:orig	end_turn	31	18	0.49439244908250124	13285	37.0	19039.0
+claude-opus-5-5	2LZM	famous	file_cif:moved	end_turn	11	11	0.2994371401299275	4903		
+claude-opus-5-5	2LZM	famous	table:orig	end_turn	30	1	3.7213078805476316	1203		
+claude-opus-5-5	2LZM	famous	table:moved	end_turn	30	0	6.708219325648292	1285		
+claude-opus-5-5	2LZM	famous	angles:orig	end_turn	30	0	8.65490807014803	888		
+claude-opus-5-5	1LYZ	famous	file_pdb:orig	end_turn	20	1	7.597973248054967	6401	35.0	18327.0
+claude-opus-5-5	1LYZ	famous	file_pdb:moved	end_turn	10	1	4.9515640819856745	3278		
+claude-opus-5-5	1LYZ	famous	file_cif:orig	max_tokens	71	1	5.683301532146835	32000	38.0	19719.0
+claude-opus-5-5	1LYZ	famous	file_cif:moved	end_turn	30	1	4.738182333216811	13379		
+claude-opus-5-5	1LYZ	famous	table:orig	end_turn	30	0	6.342971404971512	1242		
+claude-opus-5-5	1LYZ	famous	table:moved	end_turn	30	0	7.609533232085982	1346		
+claude-opus-5-5	1LYZ	famous	angles:orig	end_turn	30	0	4.976930113684707	868		
+claude-opus-5-5	1A6M	famous	file_pdb:orig	end_turn	4	4		1034	36.0	21645.0
+claude-opus-5-5	1A6M	famous	file_pdb:moved	end_turn	8	8	0.421630364082995	2246		
+claude-opus-5-5	1A6M	famous	file_cif:orig	max_tokens	68	23	0.31299688328228564	32000	39.0	23837.0
+claude-opus-5-5	1A6M	famous	file_cif:moved	end_turn	5	5	0.28100332545150364	1699		
+claude-opus-5-5	1A6M	famous	table:orig	end_turn	30	0	4.124936644479492	1204		
+claude-opus-5-5	1A6M	famous	table:moved	end_turn	30	1	5.559833290027208	1320		
+claude-opus-5-5	1A6M	famous	angles:orig	end_turn	30	1	7.004743561668216	885		
+claude-opus-5-5	6EVS	old	file_pdb:orig	end_turn	3	3		1196	17.0	19670.0
+claude-opus-5-5	6EVS	old	file_pdb:moved	end_turn	3	3		1074		
+claude-opus-5-5	6EVS	old	file_cif:orig	end_turn	7	7	0.5140036585138361	3574	20.0	21662.0
+claude-opus-5-5	6EVS	old	file_cif:moved	end_turn	3	3		1535		
+claude-opus-5-5	6EVS	old	table:orig	end_turn	30	7	0.28816794110127997	1405		
+claude-opus-5-5	6EVS	old	table:moved	end_turn	30	3	1.7648734384426128	1422		
+claude-opus-5-5	6EVS	old	angles:orig	end_turn	30	9	0.35139634916072293	882		
+claude-opus-5-5	6KIL	old	file_pdb:orig	end_turn	3	3		997	17.0	19591.0
+claude-opus-5-5	6KIL	old	file_pdb:moved	end_turn	4	4		1217		
+claude-opus-5-5	6KIL	old	file_cif:orig	end_turn	4	4		2069	19.0	23063.0
+claude-opus-5-5	6KIL	old	file_cif:moved	end_turn	3	3		1051		
+claude-opus-5-5	6KIL	old	table:orig	end_turn	30	4	0.8009976264661212	1202		
+claude-opus-5-5	6KIL	old	table:moved	end_turn	30	1	6.346817322957457	1300		
+claude-opus-5-5	6KIL	old	angles:orig	end_turn	30	4	0.8832502362127295	883		
+claude-opus-5-5	6QEK	old	file_pdb:orig	end_turn	3	1		938	36.0	19117.0
+claude-opus-5-5	6QEK	old	file_pdb:moved	end_turn	3	1		1088		
+claude-opus-5-5	6QEK	old	file_cif:orig	end_turn	2	2		824	37.0	20811.0
+claude-opus-5-5	6QEK	old	file_cif:moved	end_turn	3	3		1317		
+claude-opus-5-5	6QEK	old	table:orig	end_turn	0	0		711		
+claude-opus-5-5	6QEK	old	table:moved	end_turn	30	1	3.565733194300347	1350		
+claude-opus-5-5	6QEK	old	angles:orig	end_turn	30	0	5.13239371986573	879		
+claude-opus-5-5	6VVM	old	file_pdb:orig	end_turn	3	3		1117	18.0	17063.0
+claude-opus-5-5	6VVM	old	file_pdb:moved	end_turn	4	4		1280		
+claude-opus-5-5	6VVM	old	file_cif:orig	end_turn	6	6	0.35250155520035503	2796	21.0	20951.0
+claude-opus-5-5	6VVM	old	file_cif:moved	end_turn	3	3		1219		
+claude-opus-5-5	6VVM	old	table:orig	end_turn	20	0	3.5944537681220203	897		
+claude-opus-5-5	6VVM	old	table:moved	end_turn	30	5	0.9410877691583721	1281		
+claude-opus-5-5	6VVM	old	angles:orig	end_turn	30	10	0.3730075460075869	878		
+claude-opus-5-5	10UT	recent	file_pdb:orig	end_turn	4	2		1024	17.0	19433.0
+claude-opus-5-5	10UT	recent	file_pdb:moved	end_turn	2	2		725		
+claude-opus-5-5	10UT	recent	file_cif:orig	end_turn	2	2		772	21.0	23861.0
+claude-opus-5-5	10UT	recent	file_cif:moved	end_turn	2	1		823		
+claude-opus-5-5	10UT	recent	table:orig	end_turn	17	1	7.22217611191842	766		
+claude-opus-5-5	10UT	recent	table:moved	end_turn	30	1	7.406395544349638	1390		
+claude-opus-5-5	10UT	recent	angles:orig	end_turn	29	2	7.134771152020465	844		
+claude-opus-5-5	10UV	recent	file_pdb:orig	end_turn	3	2		999	17.0	19354.0
+claude-opus-5-5	10UV	recent	file_pdb:moved	end_turn	3	3		1043		
+claude-opus-5-5	10UV	recent	file_cif:orig	end_turn	2	2		1000	20.0	23029.0
+claude-opus-5-5	10UV	recent	file_cif:moved	end_turn	2	2		958		
+claude-opus-5-5	10UV	recent	table:orig	end_turn	30	1	5.308141403834833	1201		
+claude-opus-5-5	10UV	recent	table:moved	end_turn	30	1	9.424358760538386	1260		
+claude-opus-5-5	10UV	recent	angles:orig	end_turn	30	0	11.857792278722519	877		
+claude-opus-5-5	10UW	recent	file_pdb:orig	end_turn	4	4		950	17.0	19433.0
+claude-opus-5-5	10UW	recent	file_pdb:moved	end_turn	4	4		1342		
+claude-opus-5-5	10UW	recent	file_cif:orig	end_turn	3	3		1637	22.0	24599.0
+claude-opus-5-5	10UW	recent	file_cif:moved	end_turn	2	2		964		
+claude-opus-5-5	10UW	recent	table:orig	end_turn	30	0	9.170799988969302	1228		
+claude-opus-5-5	10UW	recent	table:moved	end_turn	30	0	5.073276438697407	1329		
+claude-opus-5-5	10UW	recent	angles:orig	end_turn	30	5	0.40080218721408273	877		
+claude-opus-5-5	23AA	recent	file_pdb:orig	end_turn	3	3		842	17.0	20855.0
+claude-opus-5-5	23AA	recent	file_pdb:moved	end_turn	3	2		897		
+claude-opus-5-5	23AA	recent	file_cif:orig	end_turn	5	2	5.787406753917129	1989	20.0	23231.0
+claude-opus-5-5	23AA	recent	file_cif:moved	end_turn	3	2		1536		
+claude-opus-5-5	23AA	recent	table:orig	end_turn	30	2	5.50463793142868	1245		
+claude-opus-5-5	23AA	recent	table:moved	end_turn	20	2	5.588986420438389	842		
+claude-opus-5-5	23AA	recent	angles:orig	end_turn	30	1	6.485894840197345	887		

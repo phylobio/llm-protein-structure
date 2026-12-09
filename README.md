@@ -73,6 +73,7 @@ reads literal calls only and never runs model code.
 - The docking set is mostly homodimers. Contact pairs are C-alpha pairs within 8 A.
 - Opus and GPT costs are tokens times list price; GPT's list price was not checked.
 - Experiments 5-7 are pilots.
+- Earlier pilots, kept as run and not used in the post: `a_pilot` (first next-residue prompts), `b_pilot`, `b_check`, `b_guess`, `c_check`, `l2_pilot`, `l2_b_pilot`. `a_glm_partial` is GLM 5.3's stopped run (appendix, open-weight models).
 
 ## Layout and reproducing
 
