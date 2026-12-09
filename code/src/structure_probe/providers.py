@@ -140,7 +140,19 @@ def _openai_responses(model, prompt, max_tokens, cfg):
 
 
 def _fireworks(model, prompt, max_tokens, cfg):
-    client = openai.OpenAI(base_url="https://api.fireworks.ai/inference/v1", api_key=os.environ["FIREWORKS_API_KEY"])
+    client = openai.OpenAI(base_url="https://api.fireworks.ai/inference/v1", api_key=os.environ["FIREWORKS_API_KEY"],
+                           timeout=7200)
+    if max_tokens > 32000:  # a reply this long outlasts the gateway unless streamed; the reply is the same
+        text, stop, usage = [], None, {}
+        for ch in client.chat.completions.create(
+                model=f"accounts/fireworks/models/{model}", messages=[{"role": "user", "content": prompt}], temperature=0,
+                max_tokens=max_tokens, stream=True, stream_options={"include_usage": True}, **cfg):
+            if ch.choices:
+                text.append(ch.choices[0].delta.content or "")
+                stop = ch.choices[0].finish_reason or stop
+            if ch.usage:
+                usage = ch.usage.model_dump()
+        return Reply("".join(text), stop, usage=usage)
     r = client.chat.completions.create(
         model=f"accounts/fireworks/models/{model}",
         messages=[{"role": "user", "content": prompt}],
