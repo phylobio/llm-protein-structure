@@ -47,12 +47,11 @@ function draw() {{
   cols.forEach((c, j) => {{
     const g = narrow ? el("g", {{ transform: `translate(0,${{j * (H0 + 14)}})` }}, svg) : svg;
     const x0 = narrow ? L : L + j * (pw + gap), X = v => x0 + Math.min(v, D.xmax) / D.xmax * pw;
-    if (cols.length > 1) {{  // each panel on its own light card, so two panels never read as one chart
-      const [cx, cw] = narrow ? [0, W] : [x0 - 14, pw + 26];
-      el("rect", {{ x: cx, y: 0, width: cw, height: H0 - 4, rx: 8, fill: css("panel") }}, g);
-    }}
     if (narrow || !j) labels(g);
-    el("text", {{ x: x0, y: 18, "font-size": 13, "font-weight": 600, fill: css("ink") }}, g).textContent = c.title;
+    // each panel its own title, centered over a rule that spans it, and its own axis line: two panels, not one chart
+    el("text", {{ x: x0 + pw / 2, y: 14, "text-anchor": "middle", "font-size": 13, "font-weight": 600, fill: css("ink") }}, g).textContent = c.title;
+    el("line", {{ x1: x0, x2: x0 + pw, y1: 22, y2: 22, stroke: css("ink"), "stroke-opacity": .35 }}, g);
+    el("line", {{ x1: x0, x2: x0 + pw, y1: H0 - 26, y2: H0 - 26, stroke: css("muted"), "stroke-opacity": .6 }}, g);
     D.ticks.forEach(t => {{
       el("line", {{ x1: X(t), x2: X(t), y1: top - 6, y2: H0 - 26, stroke: css("line") }}, g);
       el("text", {{ x: X(t), y: H0 - 10, "text-anchor": "middle", "font-size": 11, fill: css("muted") }}, g).textContent = t + "°";
