@@ -5,7 +5,7 @@ in order: headings, paragraphs with their links, lists, tables, code blocks, and
 and the data it is drawn from (the JSON literal in its script, as built into blog/index.html). Coordinates that only draw a
 structure (DRAWING) are left out; arrays longer than MAX_ITEMS and strings longer than MAX_STR are cut, with a note;
 every number in full is in the data repository.
-Glossary terms (dotted underlines) are listed at the end with their definitions.
+Glossary terms (dotted underlines) are listed after the byline with their definitions.
 
     PLAYWRIGHT_NODEJS_PATH=$(which node) uv run --with playwright python -I blog/build/agent_md.py
 """
@@ -138,7 +138,10 @@ async def main() -> None:
     head = ("<!-- This is the post as Markdown for AI agents: the same text, every figure's caption and the numbers each "
             "figure is drawn from. The page: https://phylo.bio/research/llm-protein-structure -->\n\n")
     out = BLOG / "index.md"
-    out.write_text(head + md + ("\n\n## Glossary\n\n" + gloss if gloss else "") + "\n")
+    # the glossary right after the byline: fetch tools often read only the first part of a long page
+    by = md.index("\n\n", md.index("December 2026")) if "December 2026" in md else 0
+    md = md[:by] + ("\n\n## Glossary\n\n" + gloss if gloss else "") + md[by:]
+    out.write_text(head + md + "\n")
     print("wrote", out, f"{out.stat().st_size // 1024} KB,", len(data), "figures with data")
 
 
