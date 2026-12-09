@@ -1,7 +1,8 @@
 """blog/social/card.png: the post's link preview (1200x630 at 2x). Free.
 
-card.html draws ubiquitin (residues 1-72, and 73 as the next residue) from its backbone atoms, which it holds;
-(the ubiquitin PDB lines in blog/build/ctw/spectrum.html), with the base view: the sheet toward us, the helix across.
+card.html draws ubiquitin (residues 1-72, and 73 as the next residue) from the backbone atoms it holds. Where
+blog/build/ctw/spectrum.html is present, this first refills them from its ubiquitin PDB lines, with the base view: the
+sheet toward us, the helix across.
 
     PLAYWRIGHT_NODEJS_PATH=$(which node) uv run --with playwright --with numpy python -I blog/social/card.py
 """
