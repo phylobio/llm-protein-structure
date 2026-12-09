@@ -4,7 +4,7 @@ thinks (y). Free.
 Fable 5.2, next residue, 123 new-protein cases, PDB; psi error (results/a for low, results/a_effort for medium and
 high). Left: medium effort, where Fable chooses per reply whether to think (reasoning tokens > 0 in the usage the
 provider returned); the cases it did not think about are the control. Right: high effort, where it always thinks.
-Log axes, from 0.5 degrees (smaller errors drawn there) to 180, the largest possible error.
+Linear axes, both to 180 degrees, the largest possible error.
 
     uv run python blog/build/think_scatter.py
 """
@@ -54,7 +54,7 @@ const root = document.getElementById("think_scatter"), box = root.querySelector(
 const css = n => getComputedStyle(root).getPropertyValue("--" + n).trim();
 const NS = "http://www.w3.org/2000/svg";
 const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; };
-const LO = 0.5, HI = 180, T = [1, 3, 10, 30, 90, 180];  // log axes: most cases sit below 10° without thinking
+const XH = 180, YH = 180, XT = [0, 45, 90, 135, 180], YT = [0, 45, 90, 135, 180];
 const TITLE = { medium: "Medium effort: Fable decides whether to think", high: "High effort: Fable always thinks" };
 const f1 = v => v.toFixed(1);
 function draw() {
@@ -66,18 +66,18 @@ function draw() {
   const halo = { stroke: css("bg"), "stroke-width": 4, "paint-order": "stroke", "stroke-linejoin": "round" };
   D.panels.forEach((P, j) => {
     const x0 = narrow ? L : L + j * (S + L + gap), y0 = narrow ? j * (head + SH + B) + head : head;
-    const f = v => Math.log(Math.min(Math.max(v, LO), HI) / LO) / Math.log(HI / LO), X = v => x0 + f(v) * S, Y = v => y0 + SH - f(v) * SH;
+    const X = v => x0 + Math.min(v, XH) / XH * S, Y = v => y0 + SH - Math.min(v, YH) / YH * SH;
     el("text", { x: x0 - L + 4, y: y0 - 8, "font-size": 12.5, "font-weight": 600, fill: css("ink") }, svg).textContent = TITLE[P.level];
-    T.forEach(t => {
+    XT.forEach(t => {
       el("line", { x1: X(t), x2: X(t), y1: y0, y2: y0 + SH, stroke: css("line") }, svg);
       el("text", { x: X(t), y: y0 + SH + 15, "text-anchor": "middle", "font-size": 11, fill: css("muted") }, svg).textContent = t + "°";
     });
-    T.forEach(t => {
+    YT.forEach(t => {
       el("line", { x1: x0, x2: x0 + S, y1: Y(t), y2: Y(t), stroke: css("line") }, svg);
       el("text", { x: x0 - 6, y: Y(t) + 4, "text-anchor": "end", "font-size": 11, fill: css("muted") }, svg).textContent = t + "°";
     });
-    el("line", { x1: X(LO), y1: Y(LO), x2: X(HI), y2: Y(HI), stroke: css("muted"), "stroke-width": 1.2, "stroke-dasharray": "4 3" }, svg);
-    el("text", { x: X(20), y: Y(40), "text-anchor": "end", "font-size": 11, fill: css("muted"), ...halo }, svg).textContent = "same error at both";
+    el("line", { x1: X(0), y1: Y(0), x2: X(180), y2: Y(180), stroke: css("muted"), "stroke-width": 1.2, "stroke-dasharray": "4 3" }, svg);
+    el("text", { x: X(100), y: Y(108), "text-anchor": "end", "font-size": 11, fill: css("muted"), ...halo }, svg).textContent = "same error at both";
     el("text", { x: x0 + S / 2, y: y0 + SH + 33, "text-anchor": "middle", "font-size": 12, fill: css("body") }, svg).textContent =
       `ψ error at ${P.level} effort`;
     const yc = y0 + SH / 2, yx = x0 - 34;
@@ -85,8 +85,8 @@ function draw() {
       "low effort, no thinking";
     P.pts.filter(p => !p[2]).forEach(p => el("circle", { cx: X(p[0]), cy: Y(p[1]), r: 2.6, fill: css("baseline"), opacity: .25 }, svg));
     P.pts.filter(p => p[2]).forEach(p => el("circle", { cx: X(p[0]), cy: Y(p[1]), r: 3.4, fill: css("fable"), opacity: .8 }, svg));
-    el("text", { x: X(0.6), y: Y(80), "text-anchor": "start", "font-size": 12, fill: css("muted"), ...halo }, svg).textContent = "below the line: worse with thinking";
-    el("text", { x: X(0.6), y: Y(125), "text-anchor": "start", "font-size": 12, "font-weight": 600, fill: css("fable"), ...halo }, svg).textContent =
+    el("text", { x: X(176), y: Y(62), "text-anchor": "end", "font-size": 12, fill: css("muted"), ...halo }, svg).textContent = "below the line: worse with thinking";
+    el("text", { x: X(176), y: Y(48), "text-anchor": "end", "font-size": 12, "font-weight": 600, fill: css("fable"), ...halo }, svg).textContent =
       `${P.think.worse} of ${P.think.n} thinking cases worse`;
   });
   const [m, h] = D.panels;
@@ -96,7 +96,7 @@ function draw() {
     `the ${m.think.n} cases where Fable chose to think, median ${f1(m.think.low)}° without thinking and ${f1(m.think.eff)}° with it; ` +
     `<span style="color:var(--muted)">gray</span>, the ${m.no.n} where it did not, ${m.no.worse} of them worse, as asking the same ` +
     `question twice would give. At high effort, where Fable thinks every time: ${h.think.worse} of ${h.think.n} worse, median ` +
-    `${f1(h.think.low)}° to ${f1(h.think.eff)}°. Both axes are logarithmic and run to 180°, the largest possible error. Dashed: the same error at both settings.`;
+    `${f1(h.think.low)}° to ${f1(h.think.eff)}°. Both axes run to 180°, the largest possible error. Dashed: the same error at both settings.`;
 }
 draw(); new ResizeObserver(() => draw()).observe(box);
 })();
