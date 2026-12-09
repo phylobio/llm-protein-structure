@@ -36,7 +36,7 @@ function draw() {{
   svg.innerHTML = "";
   const W = box.clientWidth, narrow = W < 560;
   const cols = D.cols;  // stacked on narrow screens
-  const L = narrow ? 150 : D.left, gap = 48, top = 44, rh = D.rowh, H0 = top + D.rows.length * rh + 30, H = narrow ? H0 * cols.length : H0;
+  const L = narrow ? 150 : D.left, gap = 64, top = 44, rh = D.rowh, H0 = top + D.rows.length * rh + 30, H = narrow ? H0 * cols.length + 14 * (cols.length - 1) : H0;  // stacked: 14 px between cards
   const pw = narrow ? W - L - 10 : (W - L - gap * (cols.length - 1) - 10) / cols.length;
   svg.setAttribute("viewBox", `0 0 ${{W}} ${{H}}`); svg.setAttribute("height", H);
   const labels = g => D.rows.forEach((r, i) => {{
@@ -45,14 +45,14 @@ function draw() {{
     el("text", {{ x: L - 10, y: y + 4, "text-anchor": "end", "font-size": 13, fill: css("ink"), "font-weight": r.bold ? 600 : 400 }}, g).textContent = r.label;
   }});
   cols.forEach((c, j) => {{
-    const g = narrow ? el("g", {{ transform: `translate(0,${{j * H0}})` }}, svg) : svg;
-    if (narrow || !j) labels(g);
+    const g = narrow ? el("g", {{ transform: `translate(0,${{j * (H0 + 14)}})` }}, svg) : svg;
     const x0 = narrow ? L : L + j * (pw + gap), X = v => x0 + Math.min(v, D.xmax) / D.xmax * pw;
-    if (j) {{  // a divider between panels: a faint rule, vertical side by side, horizontal when stacked
-      const d = narrow ? {{ x1: 0, x2: W, y1: -8, y2: -8 }} : {{ x1: x0 - gap / 2, x2: x0 - gap / 2, y1: 0, y2: H0 - 6 }};
-      el("line", {{ ...d, stroke: css("muted"), "stroke-opacity": .35 }}, g);
+    if (cols.length > 1) {{  // each panel on its own light card, so two panels never read as one chart
+      const [cx, cw] = narrow ? [0, W] : [x0 - 14, pw + 26];
+      el("rect", {{ x: cx, y: 0, width: cw, height: H0 - 4, rx: 8, fill: css("panel") }}, g);
     }}
-    el("text", {{ x: x0, y: 14, "font-size": 13, "font-weight": 600, fill: css("ink") }}, g).textContent = c.title;
+    if (narrow || !j) labels(g);
+    el("text", {{ x: x0, y: 18, "font-size": 13, "font-weight": 600, fill: css("ink") }}, g).textContent = c.title;
     D.ticks.forEach(t => {{
       el("line", {{ x1: X(t), x2: X(t), y1: top - 6, y2: H0 - 26, stroke: css("line") }}, g);
       el("text", {{ x: X(t), y: H0 - 10, "text-anchor": "middle", "font-size": 11, fill: css("muted") }}, g).textContent = t + "°";
