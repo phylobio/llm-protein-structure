@@ -85,9 +85,11 @@ function draw() {
       "low effort, no thinking";
     P.pts.filter(p => !p[2]).forEach(p => el("circle", { cx: X(p[0]), cy: Y(p[1]), r: 2.6, fill: css("baseline"), opacity: .25 }, svg));
     P.pts.filter(p => p[2]).forEach(p => el("circle", { cx: X(p[0]), cy: Y(p[1]), r: 3.4, fill: css("fable"), opacity: .8 }, svg));
-    el("text", { x: X(176), y: Y(62), "text-anchor": "end", "font-size": 12, fill: css("muted"), ...halo }, svg).textContent = "below the line: worse with thinking";
-    el("text", { x: X(176), y: Y(48), "text-anchor": "end", "font-size": 12, "font-weight": 600, fill: css("fable"), ...halo }, svg).textContent =
-      `${P.think.worse} of ${P.think.n} thinking cases worse`;
+    // the two sides of the line: above, thinking helped; below, it hurt
+    el("text", { x: X(4), y: Y(166), "font-size": 12.5, "font-weight": 600, fill: css("muted"), ...halo }, svg).textContent = "better with thinking";
+    el("text", { x: X(4), y: Y(152), "font-size": 12, fill: css("muted"), ...halo }, svg).textContent = `${P.think.n - P.think.worse} of ${P.think.n} thinking cases`;
+    el("text", { x: X(176), y: Y(62), "text-anchor": "end", "font-size": 12.5, "font-weight": 600, fill: css("fable"), ...halo }, svg).textContent = "worse with thinking";
+    el("text", { x: X(176), y: Y(48), "text-anchor": "end", "font-size": 12, fill: css("fable"), ...halo }, svg).textContent = `${P.think.worse} of ${P.think.n} thinking cases`;
   });
   const [m, h] = D.panels;
   root.querySelector("figcaption").innerHTML =
