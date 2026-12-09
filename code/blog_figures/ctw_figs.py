@@ -2,7 +2,7 @@
 Discussion. Free.
 
 Sources: blog/build/ctw/foundation.html and layers.html, copied from that post's _includes/compressing-the-world/
-(XinmingTu.github.io, 2026-12-08), and its ubiquitin cartoon at 192 px, 64 colours, inlined so the figure works on any host.
+(XinmingTu.github.io; foundation as of fb66a93, 2026-12-09), and its ubiquitin cartoon at 192 px, 64 colours, inlined so the figure works on any host.
 The figures keep their drawing; colours and fonts take this post's variables, the captions are shorter, and
 intrinsic understanding is described as what it is: principles learned by compression, used like intuition (TEXT).
 
@@ -18,6 +18,7 @@ VARS = {"ink": "ink", "body": "body", "muted": "muted", "line": "line", "panel":
         "accent-text": "accent-text", "point": "muted"}
 CSS = """
 #ID .ctw-lay, #ID .ctw-sp { display:block; width:100%; height:auto; overflow:visible; font-family:var(--sans); }
+#ID .ctw-lay { max-width: 600px; margin: 0 auto; }  /* a concept sketch: smaller than the data figures */
 #ID .lay-edge { stroke: var(--line); stroke-width: 1; }
 #ID .lay-mid { fill: var(--panel); fill-opacity: 0.92; }
 #ID .lay-top { fill: var(--bg); fill-opacity: 0.94; }
