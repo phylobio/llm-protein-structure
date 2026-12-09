@@ -11,7 +11,7 @@ were also run with the instruction in experiments 1 and 14. "New" structures wer
 
 ## Findings in brief
 
-The write-up is the Phylo research post *Claude was trained on PDB files and learned 3D geometry* (Xinming Tu and
+The write-up is the Phylo research post *LLMs can learn PDB files and 3D geometry* (Xinming Tu and
 Xi Fu, December 2026). Its claims, with the numbers behind them:
 
 1. **Two models learned PDB.** Next-residue psi error, every structure rotated at random: Fable 5.2 3.8 degrees and
