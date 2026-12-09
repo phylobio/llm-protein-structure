@@ -50,9 +50,7 @@ CSS = """
 CAPTIONS = {
     "foundation": "Specialist models each compress one kind of data and stop at its edge. What neighboring kinds share "
                   "sits between them, and only a model that spans them all learns it. From Compressing the World.",
-    "layers": "Three ways a model can answer; one answer can use all three. Exact tools stay outside the model; a learned "
-              "tool, such as a structure predictor, is a compression of data that a general model can take in. From "
-              "Compressing the World.",
+    "layers": "Three ways a model can answer; one answer can use all three. From Compressing the World.",
 }
 TEXT = {"layers": [('<text x="384" y="284" class="lay-desc">in the weights, in one pass;</text>',
                      '<text x="384" y="284" class="lay-desc">principles learned by compressing data,</text>'),
