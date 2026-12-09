@@ -1,4 +1,5 @@
-"""blog/figs/app_equiv_all.html: does each model's next residue rotate with the protein? Free.
+"""blog/figs/app_equiv_all.html and app_equiv_err.html: does each model's next residue rotate with the protein, and how
+well does it continue the same files? Free.
 
 results/equivariance/scored.tsv (scripts/analysis/score_equivariance.py): per protein (71, PDB), the spread of the 8 psi
 answers (median pairwise difference) when the same file is sent 8 times and when the protein is rotated at random 8
@@ -51,15 +52,21 @@ rows.sort(key=lambda r: r["vals"][0][0])
 for r in rows:
     print(f'{r["label"]:20s} rotated {r["vals"][0]}  text {r["text"]}  error {r["vals"][1]}')
 assert max(abs(r["text"][0]) for r in rows) < 3
+common = {"left": 150, "rowh": 26, "xmax": 30, "ticks": [0, 5, 10, 15, 20, 25, 30]}
 write("app_equiv_all",
       "<span><b>Fable's answer moves with the protein; open-weight models' answers depend on the frame</b></span>"
-      "<span>ψ, degrees, lower is better</span>",
-      "Next residue, PDB, the first cut of each of 71 proteins. Extra spread: each protein sent 8 times as filed and rotated at random "
-      "8 times (answers rotated back); how much more the 8 answers differ when rotated, median over proteins with a 95% interval. "
-      "Near 0, the answer moves with the protein; far from 0, it depends on the frame. Rewriting only the text (serial numbers, "
-      "B-factors) changes this by less than 3° for every model. Next-residue error: the error of the answers to the file as filed. Gemini 4 Neon's "
-      "answers to the same file already differ by about 15°; Muse Spark 1.3, whose answers differ by about 96°, is left out. "
-      "Arrows: beyond 30°, value given.",
-      {"cols": [{"title": "Extra spread when rotated"}, {"title": "Next-residue error"}],
-       "rows": [{k: v for k, v in r.items() if k != "text"} for r in rows],
-       "left": 150, "rowh": 26, "xmax": 30, "ticks": [0, 5, 10, 15, 20, 25, 30]})
+      "<span>Extra spread of ψ when rotated, degrees; near 0, the answer moves with the protein</span>",
+      "Next residue, PDB, the first cut of each of 71 proteins, each sent 8 times as filed and rotated at random 8 times "
+      "(answers rotated back): how much more the 8 answers differ when rotated, median over proteins with a 95% interval. "
+      "Far from 0, the answer depends on the frame. Rewriting only the text (serial numbers, B-factors) changes this by less "
+      "than 3° for every model. Gemini 4 Neon's answers to the same file already differ by about 15°; Muse Spark 1.3, whose "
+      "answers differ by about 96°, is left out. Arrows: beyond 30°, value given.",
+      {"cols": [{"title": "Extra spread when rotated"}], "rows": [{**{k: v for k, v in r.items() if k != "text"}, "vals": r["vals"][:1]} for r in rows],
+       **common})
+write("app_equiv_err",
+      "<span><b>In the same order, the error mostly rises with the extra spread</b></span>"
+      "<span>Error in the next residue's ψ angle, files as filed, lower is better</span>",
+      "The same 71 proteins and answers as the extra spread, the files as filed; rows in that figure's order. "
+      "Median over proteins with a 95% interval. Arrows: beyond 30°, value given.",
+      {"cols": [{"title": "Next-residue error"}], "rows": [{**{k: v for k, v in r.items() if k != "text"}, "vals": r["vals"][1:]} for r in rows],
+       **common})
